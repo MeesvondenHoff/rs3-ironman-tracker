@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-03",
+  "note": "Een wapen draag je met het level van je stijl, armour met Defence. Tabellen voor melee, ranged en magic komen uit de ironmangidsen van de wiki en zijn grotendeels van voor de Combat Style Modernisation (maart 2026) en de Mid-Game Rebalance (juli 2026): de tiers en bronnen kloppen, maar toets een item op zijn eigen wikipagina voor je eraan begint.",
+  "styles": [
+    {
+      "id": "necromancy",
+      "label": "Necromancy",
+      "skill": "Necromancy",
+      "wiki": "https://runescape.wiki/w/Ironman_Mode/Guide/Necromancy",
+      "tiers": [
+        { "tier": 40, "item": "Death guard en Skull lantern, Deathwarden-robes (T20 tot T40)", "how": "Kili's Knowledge I en II in Um: soul urns vullen met troll- en undead-souls of lesser communion rituals; upgraden met ensouled bars en cloth.", "wear": { "Necromancy": 40, "Defence": 40 }, "stepId": "p2-03" },
+        { "tier": 50, "item": "T50 wapens en Deathwarden-robes", "how": "Kili's Knowledge III: 75 demon-souls of 10 lesser communion rituals, plus necromancer's flippers van mogres.", "wear": { "Necromancy": 50, "Defence": 50 } },
+        { "tier": 60, "item": "T60 wapens en Deathwarden-robes", "how": "Kili's Knowledge IV: ankou residue en 50 souls van monsters vanaf level 70, of 10 greater communion rituals.", "wear": { "Necromancy": 60, "Defence": 60 }, "stepId": "p4-02" },
+        { "tier": 70, "item": "T70 wapens, Deathwarden (tank) of Deathdealer (power)", "how": "Kili's Knowledge V. Tank: United Barrows necroplasm en 100 dragon-souls of 20 greater communion rituals. Power: 5 hideous moleskin (Giant Mole) en 5 royal chitin (Kalphite Queen).", "wear": { "Necromancy": 70, "Defence": 70 }, "requires": { "skills": { "Smithing": 65, "Crafting": 65 }, "quests": ["The Spirit of War"] }, "stepId": "p4-08" },
+        { "tier": 80, "item": "T80 wapens, Deathwarden (tank) of Deathdealer (power)", "how": "Kili's Knowledge VI. Tank: charged spiritbound hammer (een kill op alle vier GWD1-generaals) en 150 Slayer-souls of 30 greater communion rituals. Power: 5 Zaryte fragments (Nex) en 5 tortured soul essence (Queen Black Dragon).", "wear": { "Necromancy": 80, "Defence": 80 }, "requires": { "skills": { "Smithing": 75, "Agility": 70, "Constitution": 70, "Ranged": 70, "Strength": 70 }, "quests": ["The Spirit of War", "Troll Stronghold"] }, "stepId": "p5-10" }
+      ]
+    },
+    {
+      "id": "melee",
+      "label": "Melee",
+      "skill": "Attack",
+      "wiki": "https://runescape.wiki/w/Ironman_Mode/Guide/Melee",
+      "tiers": [
+        { "tier": 50, "item": "Rune armour +3 (tank) of rock-shell (power)", "how": "Zelf smeden, of bij Scavvo in de Champions' Guild; rock-shell van Dagannoth Rex of zelf craften.", "wear": { "Defence": 50 } },
+        { "tier": 60, "item": "Orikalkum +3 (tank)", "how": "Zelf smeden.", "wear": { "Defence": 60 } },
+        { "tier": 65, "item": "Superior rock-shell (power)", "how": "Wilderness shared loot table plus de Fremennik equipment patch.", "wear": { "Defence": 65 } },
+        { "tier": 70, "item": "Barrows (tank), Bandos (power)", "how": "Barrows-kisten; General Graardor.", "wear": { "Defence": 70 } },
+        { "tier": 75, "item": "Vanquish (wapen)", "how": "Bij May, vanaf 150 quest points.", "wear": { "Attack": 75 } },
+        { "tier": 80, "item": "Anima core of Zaros (power)", "how": "Vindicta & Gorvek (GWD2).", "wear": { "Defence": 80 } }
+      ]
+    },
+    {
+      "id": "ranged",
+      "label": "Ranged",
+      "skill": "Ranged",
+      "wiki": "https://runescape.wiki/w/Ironman_Mode/Guide/Ranged",
+      "tiers": [
+        { "tier": 50, "item": "Rune crossbow met off-hand, blue d'hide", "how": "Valaine (Champions' Guild) en Oziach; spined van dagannoths op Waterbirth.", "wear": { "Ranged": 50, "Defence": 50 } },
+        { "tier": 70, "item": "Armadyl (power)", "how": "Kree'arra (GWD1).", "wear": { "Defence": 70 } },
+        { "tier": 80, "item": "Anima core of Zamorak (power), royal bolts", "how": "Twin Furies (GWD2); royal bolts van de Queen Black Dragon.", "wear": { "Defence": 80 } }
+      ]
+    },
+    {
+      "id": "magic",
+      "label": "Magic",
+      "skill": "Magic",
+      "wiki": "https://runescape.wiki/w/Ironman_Mode/Guide/Magic",
+      "tiers": [
+        { "tier": 50, "item": "Blue mystic of skeletal", "how": "Marvellous Mysticism bij Oziach; skeletal van wallasalki.", "wear": { "Defence": 50 } },
+        { "tier": 60, "item": "Lunar equipment", "how": "Lunar Diplomacy.", "wear": { "Defence": 60 }, "requires": { "quests": ["Lunar Diplomacy"] } },
+        { "tier": 70, "item": "Robes of Subjugation (power)", "how": "K'ril Tsutsaroth (GWD1).", "wear": { "Defence": 70 } },
+        { "tier": 80, "item": "Anima core of Seren (power)", "how": "Helwyr (GWD2).", "wear": { "Defence": 80 } }
+      ]
+    }
+  ]
+}

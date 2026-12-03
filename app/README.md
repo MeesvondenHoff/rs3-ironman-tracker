@@ -14,7 +14,7 @@ Vanuit Claude Code start `.claude/launch.json` (configuratie `rs3-tracker`) deze
 
 ## Indeling
 
-Zes tabs (de laatst gekozen tab wordt onthouden; oude waarden `dashboard`, `snapshots` en `history` worden omgezet):
+Zeven tabs (de laatst gekozen tab wordt onthouden; oude waarden `dashboard`, `snapshots` en `history` worden omgezet):
 
 - **Vanavond**: de volgende stap als perkamenten opdrachtbrief (soort, actief/AFK, tijd, locatie, wat nog nodig is,
   je eigen notitie, een korte bosskaart als de stap een boss is, afvinken met ongedaan maken), daaronder het
@@ -27,12 +27,19 @@ Zes tabs (de laatst gekozen tab wordt onthouden; oude waarden `dashboard`, `snap
 - **Skills**: de skilltabel (stond eerst op het dashboard), met de doelen van de huidige fase bovenaan.
 - **Quests**: zoeken en filteren op status, eisen gehaald en route; per quest een link naar de Quick guide op de RS3-wiki (of de wikipagina).
 - **PvM**: de PvM-klaar-checklist per boss (zie hieronder), met bovenaan de boss die het dichtstbij is.
+- **Gids** (geïnspireerd op de tools van thersguide.com, eigen ontwerp en ironman-data): drie onderdelen.
+  *Trainen*: per skill de levelbanden uit de route (afgeleid van `completeWhen` in `route.json`, dus geen aparte bron),
+  met "jij zit hier" bij je huidige level en een link naar de ironmangids op de wiki; "methode" in de Skills-tab springt hierheen.
+  *Uitrusting*: gear-tijdlijn per stijl (`src/data/gear.json`) met de ironman-bron per tier, je beste draagbare tier,
+  de volgende upgrade en wat nog nodig is om die te maken. *Unlocks*: belangrijke unlocks (`src/data/unlocks.json`,
+  eisen gecontroleerd op de wiki) met de eisen automatisch afgevinkt, "bevestigd door de questlijst" of "afgevinkt door jou",
+  een filter "alleen wat nog ontbreekt" en de dichtstbijzijnde unlock bovenaan. Vinkjes in `rs3t:unlocks`, keuzes in `rs3t:guide`.
 - **Logboek**: XP-winst, alle snapshots (voorheen Snapshots en Geschiedenis) en back-up downloaden/terugzetten.
 
 Componenten: `src/components/` (`Dashboard`, `WeekRhythm`, `BossCard`, `RouteTrail`, `RouteView`, `SkillsView`,
-`QuestsView`, `PvmView`, `LogbookView`, `HistoryView`, gedeelde stukjes in `ui.tsx`, waaronder `LocationLine` en de lijntekens
+`QuestsView`, `PvmView`, `GuideView`, `LogbookView`, `HistoryView`, gedeelde stukjes in `ui.tsx`, waaronder `LocationLine` en de lijntekens
 `place`, `note`, `boss` en `week`). Logica in `src/lib/`: `route`, `repeatables`, `bosses`, `pvm`, `storage`, `snapshots`,
-`skills`, `api`, `questLinks`.
+`skills`, `api`, `questLinks`, `guide`.
 
 ## Thema
 
