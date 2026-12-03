@@ -9,6 +9,10 @@ export const KEYS = {
   tab: PREFIX + "tab",
   /** Handmatige vinkjes van de PvM-checklist: { "<boss>:<id>": true }. */
   pvm: PREFIX + "pvm",
+  /** Handmatige vinkjes van de unlocks in de Gids: { "<unlock>:done" | "<unlock>:<extra>": true }. */
+  unlocks: PREFIX + "unlocks",
+  /** Laatste keuze in de Gids: { view, skill, style }. */
+  guide: PREFIX + "guide",
 } as const;
 
 // Notities per stap: rs3t:note:<stap-id> = tekst (als JSON-string).

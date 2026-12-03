@@ -2,7 +2,7 @@ import type { AccountData } from "../lib/api";
 import { nextStep, type EvalContext, type LoadedRoute } from "../lib/route";
 import { baseFor7Days, diff, forAccount, type Snapshot } from "../lib/snapshots";
 import type { SkillRow } from "../lib/api";
-import { fmt, fmtSigned, maxLevel, progressFor, XP_TABLE } from "../lib/skills";
+import { fmt, fmtSigned, maxLevel, progressFor, XP_TABLE, type SkillName } from "../lib/skills";
 import { Bar, Icon, Nil } from "./ui";
 
 // Indeling zoals de RS3-wiki: combat, verzamelen (gathering), ambacht (artisan), ondersteuning (support).
@@ -20,9 +20,11 @@ interface Props {
   snapshots: Snapshot[];
   refresh: () => void;
   loading: boolean;
+  /** Opent de Gids op de trainingsmethode van deze skill. */
+  openTraining?: (skill: SkillName) => void;
 }
 
-export default function SkillsView({ data, route, ctx, snapshots, refresh, loading }: Props) {
+export default function SkillsView({ data, route, ctx, snapshots, refresh, loading, openTraining }: Props) {
   if (!data)
     return (
       <section className="empty">
@@ -106,6 +108,11 @@ export default function SkillsView({ data, route, ctx, snapshots, refresh, loadi
                       {s.source === "runemetrics" && <span className="src-mark" title="XP uit RuneMetrics, recenter dan de hiscores">*</span>}
                       {s.source === "plugin" && <span className="src-mark" title="XP uit de plugin-snapshot, recenter dan de hiscores">*</span>}
                       {goal && <span className="goal-tag">doel {goal}</span>}
+                      {openTraining && (
+                        <button type="button" className="linklike skill-guide-link" onClick={() => openTraining(s.name)}>
+                          methode<span className="sr-only"> voor {s.name} in de gids</span>
+                        </button>
+                      )}
                     </th>
                     <td className="num lvl">{s.level}<span className="of">/{maxLevel(s.name)}</span></td>
                     <td className="col-prog">

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "smoking-kills",
+    "title": "Volle Slayer-punten en Sumona",
+    "quest": "Smoking Kills",
+    "why": "Zonder deze quest krijg je de helft van de Slayer-punten. Daarna kun je taken halen bij Sumona in Pollnivneach.",
+    "requires": { "skills": { "Crafting": 25, "Slayer": 35 }, "quests": ["The Restless Ghost", "Icthlarin's Little Helper"] },
+    "stepId": "p5-04",
+    "wiki": "https://runescape.wiki/w/Smoking_Kills",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "salve",
+    "title": "Salve amulet",
+    "quest": "Haunted Mine",
+    "why": "Extra damage en accuracy tegen undead. Veel Necromancy-trainingsplekken (ghouls, zombies, bound skeletons) zijn undead.",
+    "requires": { "skills": { "Agility": 15, "Crafting": 35 }, "quests": ["Priest in Peril"] },
+    "stepId": "p3-09",
+    "wiki": "https://runescape.wiki/w/Haunted_Mine",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "salve-e",
+    "title": "Salve amulet (e)",
+    "quest": "Lair of Tarn Razorlor (miniquest)",
+    "why": "De sterkere versie van de salve amulet, voor dezelfde undead-plekken en later Slayer-taken.",
+    "requires": { "skills": { "Slayer": 40 }, "quests": ["Haunted Mine"] },
+    "stepId": "p5-12",
+    "wiki": "https://runescape.wiki/w/Lair_of_Tarn_Razorlor_(miniquest)",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "ancient-curses",
+    "title": "Ancient Curses",
+    "quest": "The Temple at Senntisten",
+    "why": "Het tweede prayerboek, met de prayers die bij bosses vanaf Prayer 50 het meest gebruikt worden.",
+    "requires": { "skills": { "Prayer": 50 }, "quests": ["Devious Minds", "Desert Treasure", "The Curse of Arrav"] },
+    "extra": [{ "id": "kudos", "label": "125 kudos in het Varrock Museum" }],
+    "wiki": "https://runescape.wiki/w/The_Temple_at_Senntisten",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "lunar",
+    "title": "Lunar-spellbook",
+    "quest": "Lunar Diplomacy",
+    "why": "Nuttige hulpspells voor een ironman, zoals NPC Contact en Cure Plant. Ook een stap richting While Guthix Sleeps.",
+    "requires": {
+      "skills": { "Crafting": 61, "Defence": 40, "Firemaking": 49, "Herblore": 5, "Magic": 65, "Mining": 60, "Woodcutting": 55 },
+      "quests": ["The Fremennik Trials", "Lost City"]
+    },
+    "wiki": "https://runescape.wiki/w/Lunar_Diplomacy",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "invention",
+    "title": "Invention",
+    "why": "Perks op je wapen en armour. Vraagt Crafting, Divination en Smithing 80, niet boostbaar. Vink af als je de tutorial hebt gedaan.",
+    "requires": { "skills": { "Crafting": 80, "Divination": 80, "Smithing": 80 } },
+    "wiki": "https://runescape.wiki/w/Invention",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "prifddinas",
+    "title": "Prifddinas",
+    "quest": "Plague's End",
+    "why": "De elfenstad, met veel skilling- en bankvoordelen. Een lange termijn-doel: tien skills op 75.",
+    "requires": {
+      "skills": { "Agility": 75, "Construction": 75, "Crafting": 75, "Dungeoneering": 75, "Herblore": 75, "Mining": 75, "Prayer": 75, "Ranged": 75, "Summoning": 75, "Woodcutting": 75 },
+      "quests": ["Within the Light", "Catapult Construction", "Making History"]
+    },
+    "wiki": "https://runescape.wiki/w/Plague%27s_End",
+    "checked": "2026-12-03"
+  },
+  {
+    "id": "gift-of-friendship",
+    "title": "Gift of Friendship (+1% XP)",
+    "quest": "Eclipse of the Heart",
+    "why": "Pas na deze quest kan een ironman de Gift of Friendship ontvangen. Late-game: vraagt Necromancy 90.",
+    "requires": { "skills": { "Agility": 65, "Necromancy": 90 }, "quests": ["Pharaoh's Folly"] },
+    "wiki": "https://runescape.wiki/w/Eclipse_of_the_Heart",
+    "checked": "2026-12-03"
+  }
+]

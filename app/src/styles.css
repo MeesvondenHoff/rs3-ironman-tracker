@@ -837,6 +837,73 @@ tr.goal-met .goal-tag { color: var(--moss); }
 .pvm-foot .boss-card { margin-left: 0; flex: 1 1 420px; min-width: 0; }
 .pvm-route { flex: none; }
 
+/* ---------- Gids: trainen, uitrusting, unlocks ---------- */
+
+.guide { display: grid; gap: var(--s3); }
+.guide .page-head { margin-bottom: 0; }
+.segmented { display: inline-flex; width: fit-content; max-width: 100%; padding: 3px; gap: 3px; border: 1px solid var(--rule-strong); border-radius: var(--r-ctl); background: var(--slate-well); }
+.seg { font: inherit; color: var(--muted); background: transparent; border: 0; border-radius: 4px; padding: 6px 16px; min-height: 36px; cursor: pointer; }
+.seg:hover { color: var(--text); }
+.seg[aria-selected="true"] { color: var(--ink, #2a2016); background: var(--gold); font-weight: 700; }
+.guide-body { display: grid; gap: var(--s2); }
+.skill-picker { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { font: inherit; font-size: var(--t-sm); color: var(--text); background: transparent; border: 1px solid var(--rule-strong); border-radius: 999px; padding: 4px 12px; min-height: 32px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.chip:hover { border-color: var(--gold); }
+.chip[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); background: rgb(214 174 92 / 0.1); }
+.chip-lvl { color: var(--muted); font-size: var(--t-xs); font-variant-numeric: lining-nums tabular-nums; }
+.other-skill select { min-height: 32px; padding: 2px 8px; font-size: var(--t-sm); }
+.guide-panel { padding: var(--s3); display: grid; gap: 12px; }
+.guide-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.guide-head h3 { font-size: var(--t-xl); color: var(--parchment); }
+.guide-level { color: var(--muted); }
+.guide-level strong { color: var(--gold); font-size: var(--t-lg); }
+.guide-now { max-width: 80ch; padding: 8px 12px; border-left: 3px solid var(--gold); background: rgb(214 174 92 / 0.06); border-radius: 0 var(--r-ctl) var(--r-ctl) 0; }
+.guide-wiki { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font-size: var(--t-sm); }
+.guide-wiki a { display: inline-flex; align-items: center; gap: 4px; }
+.guide-wiki .icon { width: 13px; height: 13px; }
+.guide-wiki-note { color: var(--muted); }
+.bands, .gear-line { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid var(--rule-strong); margin-left: 28px; }
+.band, .gear-tier { position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 4px 14px; padding: 12px 0 12px 0; margin-left: -30px; align-items: start; }
+.band + .band, .gear-tier + .gear-tier { border-top: 1px solid var(--rule); }
+.band-range, .gear-t { justify-self: center; min-width: 56px; text-align: center; padding: 2px 6px; border-radius: 999px; background: var(--slate-well); border: 1px solid var(--rule-strong); font-variant-numeric: lining-nums tabular-nums; font-size: var(--t-sm); color: var(--muted); }
+.band.is-current .band-range, .gear-tier.is-nu .gear-t { border-color: var(--gold); color: var(--gold); font-weight: 700; }
+.gear-tier.is-volgende .gear-t { border-color: var(--active); color: var(--active); }
+.band.is-done .band-range, .gear-tier.is-wearable .gear-t { color: var(--moss); border-color: rgb(147 186 126 / 0.5); }
+.band.is-done .band-title { color: var(--muted); }
+.band-main, .gear-main { display: grid; gap: 4px; min-width: 0; }
+.band-title, .gear-item { font-weight: 600; }
+.band-tag { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; font-size: var(--t-xs); font-weight: 700; background: var(--gold); color: #2a2016; vertical-align: 1px; }
+.band-tag.tag-next { background: var(--active); }
+.band-meta { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: var(--t-sm); }
+.btn-small { min-height: 32px; padding: 4px 10px; font-size: var(--t-sm); white-space: nowrap; }
+.gear-how { color: var(--muted); font-size: var(--t-sm); max-width: 80ch; }
+.gear-req { font-size: var(--t-sm); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; color: var(--muted); }
+.req { padding: 0 8px; border-radius: 999px; border: 1px solid var(--rule-strong); color: var(--text); }
+.req.met { color: var(--moss); border-color: rgb(147 186 126 / 0.45); }
+.gear-missing { color: var(--active); }
+.unlock-bar { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; }
+.unlock-bar strong { color: var(--gold); }
+.unlock-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--s2); }
+.unlock { padding: 18px; display: grid; gap: 8px; align-content: start; }
+.unlock.is-done { border-color: rgb(147 186 126 / 0.45); }
+.unlock-head { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; justify-content: space-between; }
+.unlock-head h3 { font-size: var(--t-lg); color: var(--parchment); display: flex; align-items: center; gap: 8px; }
+.unlock-head h3 .icon { color: var(--gold); }
+.unlock-status { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-sm); color: var(--muted); cursor: pointer; }
+.unlock-status.met { color: var(--moss); }
+.unlock-status .icon { width: 13px; height: 13px; }
+.unlock-why { max-width: 70ch; }
+.unlock-quest { font-size: var(--t-sm); color: var(--muted); }
+.unlock-open { font-size: var(--t-sm); color: var(--active); font-weight: 600; }
+.unlock.is-done .unlock-why { color: var(--muted); }
+.unlock .footnote { margin-top: 0; font-size: var(--t-xs); }
+.unlock-foot { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: var(--t-sm); padding-top: 8px; border-top: 1px solid var(--rule); }
+.unlock-foot a { display: inline-flex; align-items: center; gap: 4px; }
+.unlock-foot .icon { width: 13px; height: 13px; }
+.unlock-checked { color: var(--muted); font-size: var(--t-xs); }
+.unlock-foot .btn { margin-left: auto; }
+.skill-guide-link { margin-left: 8px; font-size: var(--t-xs); font-weight: 400; }
+
 /* ---------- Kleinere schermen ---------- */
 
 @media (max-width: 960px) {
@@ -848,6 +915,10 @@ tr.goal-met .goal-tag { color: var(--moss); }
 }
 
 @media (max-width: 720px) {
+  .band, .gear-tier { grid-template-columns: 56px minmax(0, 1fr); }
+  .band > .btn, .gear-tier > .btn { grid-column: 2; justify-self: start; }
+  .unlock-list { grid-template-columns: 1fr; }
+  .guide-panel { padding: 18px 14px; }
   .masthead { padding: var(--s3) 0 var(--s2); align-items: flex-start; flex-direction: column; gap: var(--s2); }
   .masthead::before { width: 90%; height: 200px; top: -10px; }
   .helm { width: 44px; height: 44px; }
