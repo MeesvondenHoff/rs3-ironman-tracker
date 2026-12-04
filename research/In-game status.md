@@ -4,6 +4,7 @@ Feiten die de hiscores en RuneMetrics niet laten zien. Datum erbij; nieuwste bov
 
 | Datum | Feit | Gevolg voor de route |
 | --- | --- | --- |
+| 2026-12-04 | Speler heet nu "redjohndeere". Traint Magic met Ancient Magicks (Desert Treasure af); doel Magic 69 (Vampyrism). Magic 60, Dung 57, Prayer 48; Bonecrusher en twisted bird skull necklace gekocht (circa 18.500 tokens over). Draagt Mystic met Mystic wand | Route gaat nog uit van Necromancy; plan van 4 december staat in de projectchat. Update 2 december 2026 verwerkt in Game-updates 2025-2026.md |
 | 2026-11-03 | Fort Forinthry gebouwd (Tier 1-gebouwen) en de Fort Forinthry-lodestone | Stap p2-08 (Murder on the Border, Town Hall T2) is direct speelbaar; Chapel-altaar (200% Prayer-XP) is beschikbaar voor stap p2-05 |
 | 2026-11-03 | Ironman: Double XP-events geven geen boost (RS3-wiki Double XP) | Geen DXP-planning in de route; DXP-tips uit guides en nieuws negeren |
 | 2026-11-03 | Ons Pap is een solo standaard Ironman (geen Hardcore, geen Group Ironman) | Alle groepsregels (GIM/CGIM) zijn niet van toepassing; route blijft solo gepland |
