@@ -55,6 +55,22 @@ Stand: 3 november 2026. Alleen RS3.
 
 Fase-uren: p1 18, p2 23 (was 22), p3 30, p4 41, p5 50 (was 52), p6 29. **Totaal 191** (was 192).
 
+## Aanvulling december 2026: Late-Game Rebalance en Return to RuneScape
+
+Gelezen op 2026-12-04: [Patch Notes: Late-Game Rebalance](https://rs.runescape.com/news/19727-patch-notes-late-game-rebalance) (23 november 2026), [December 2nd Mega-Patch Notes](https://rs.runescape.com/news/19751-december-2nd-mega-patch-notes), [Everything You Need To Know about Returning to RuneScape](https://rs.runescape.com/news/19750-everything-you-need-to-know-about-returning-to-runescape) en de wiki-kopie van Preview Round-up #3. Stand account op die dag: Magic als stijl (Ancients), Magic 60, Dung 57, Bonecrusher en twisted bird skull necklace gekocht.
+
+Wat ertoe doet voor dit account:
+
+1. **Daily Challenges zijn weg** (2 december, voor iedereen). p1-01, het weekritme in `Route Ons Pap.md` en `app/src/data/repeatables.json` noemen ze nog: bij de volgende routewijziging schrappen.
+2. **Pickpocketen geeft veel minder XP.** Per NPC herzien; op mid-levels ongeveer de helft (desert bandit 79,4 naar 40,8; Pollnivneach-bandit en knight 84,3 naar 43,7; Menaphos marketeer 66,6 naar 30,9; elfen in Prifddinas iets meer). Gullible tourist vraagt nu Thieving 48. Pickpocketen is daarmee geen goede AFK-XP meer; Heists blijven de beste Thieving-methode. Coins uit pickpocketen zijn niet genoemd als gewijzigd.
+3. **Magic-armour opnieuw getierd** (Crafting): Mystic is als hele set Crafting 50; **Splitbark is van T40 naar T60** gegaan en vraagt level 60 om te craften of te kopen; Carapace is magic-armour geworden (Crafting 40). Leren armour kost meer leer.
+4. **Quest Dice weg** (geen vervanging), **Vanquish en Armour of Trials alleen nog cosmetisch**, May's Quest Caravan met Bank Chest en Quest Portal weg; Quest Item Storage zit nu bij Diango.
+5. **Auto Revolution**: nieuwe combatmodus die de hoofd-action bar zelf vult op basis van wapen, levels en unlocks, met een keuze single- of multi-target. Standaard voor nieuwe spelers; bestaande spelers kunnen hem aanzetten in Combat Settings. Het klassieke combat-XP-venster is terug.
+6. **Slayer-masters**: Turael/Spria vragen combat 40 en geven 3 punten per taak; Jacquelyn geeft geen ghosts meer. Late-Game Rebalance: veel betere Slayer-drops op taak, lagere Slayer-eisen voor o.a. ganodermics (75), grifolapines (68), grifolaroos (62), Legiones (88); abyssal whip T75, dark bow T75, granite maul T65, bone blowpipe T70.
+7. **Overig**: Devotion vraagt Defence 37; boten naar Lumbridge en Daemonheim zijn weg (ring of kinship); Dungeoneering-tools koop je bij de Smuggler; Godsword-blade smeden vraagt Smithing 75 (was 80).
+
+Niet getoetst: de volledige routetabellen (die gaan nog uit van Necromancy als hoofdstijl). Ook de remaster van Dragon Slayer (p1-09) is niet nagelezen.
+
 ## Alle artikelen
 
 Telling: geen: 50, nieuwe stap: 1, stap wijzigen: 3, tekst aanpassen: 13.

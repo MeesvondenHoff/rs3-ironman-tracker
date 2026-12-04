@@ -249,7 +249,7 @@ De eerste tabel volgt de officiële restrictietabel op de wiki-pagina Ironman Mo
 **Basisregel**: ironmen mogen **alle gewone NPC-winkels** gebruiken, zowel kopen als verkopen.
 - De voorraad is **persoonlijk** per speler (sinds 2 september 2009).
 - Prijzen zijn **statisch** sinds 2012; kopen of verkopen verandert de prijs niet.
-- General stores kopen bijna alles op. Verkopen aan een winkel is de ironman-variant van de Daily Challenge "Grand Exchange".
+- General stores kopen bijna alles op. (Verkopen aan een winkel was de ironman-variant van de Daily Challenge "Grand Exchange"; Daily Challenges bestaan sinds 2 december 2026 niet meer.)
 
 Bronnen: Shop, Challenge System.
 
@@ -306,7 +306,7 @@ Bron: DailyScape Overhaul, Update: Patch Notes: Dailyscape Overhaul.
 | Bonus XP kopen (Radiant Stars), Vic, Treasure Hunter-sterren en -lampen | Nee | Hard | Radiant Star, Vic the trader, Treasure Hunter |
 | Lampen uit tijdelijke events | Meestal niet | Zacht | Ironman Mode |
 | Quest-XP en quest-lampen/tomes | Ja | - | Ironman Mode/Guide |
-| Daily Challenges | Ja. Sinds 16 maart 2026 zonder weektrack, extend of reroll; ironmen krijgen andere varianten (bijv. verkopen aan een winkel). | - | Challenge System |
+| Daily Challenges | **Verwijderd op 2 december 2026** (voor iedereen). Daarvoor sinds 16 maart 2026 zonder weektrack, extend of reroll. | - | Challenge System, December 2nd Mega-Patch Notes |
 | Penguin Hide and Seek, Herby Werby, Tears of Guthix, Circus, Troll Invasion, Giant Oyster, God Statues, Effigy Incubator | Ja | - | Ironman Mode/Guide, Ironman Mode/Guide/Repeatable events |
 | Agoroth (black pearl, bonus XP), Fort Forinthry Town Hall (rested XP, bonus XP) | Ja; geen ironman-uitzondering gevonden | - | Bonus experience |
 | Clan Citadel | 25% XP op plots; weekbonus onzeker | Zacht | Clan Citadel |
@@ -356,7 +356,7 @@ Instance-kosten zijn sinds 20 juli 2026 verdwenen. De zin "coins nodig voor inst
 | Vroeg | Rune arrows maken en aan general stores verkopen (153 coins per stuk, onbeperkt); gecraftte items verkopen | Ironman Mode/Guide |
 | Vroeg | Shooting Stars: 35.000 coins plus 70 cosmic, 30 astral en 40 gold stone spirits per star, sinds maart 2026 zonder dagcap | Ironman Mode/Guide, DailyScape Overhaul |
 | Vroeg | Pickpocketen van Menaphite marketeers of de gullible tourist (gift offerings van 25.000 tot 74.800 coins); corrupted scarabs; water filtration system | Ironman Mode/Guide |
-| Vroeg | Eenmalig: Magical Dice uit May's Quest Caravan (250.000 coins, tot 4 keer); Stronghold of Security en Stronghold of Player Safety (elk 10.000) | Ironman Mode/Guide |
+| Vroeg | Eenmalig: Stronghold of Security en Stronghold of Player Safety (elk 10.000). De Magical/Quest Dice uit May's Quest Caravan zijn op 2 december 2026 verwijderd, zonder vervanging. | Ironman Mode/Guide, December 2nd Mega-Patch Notes |
 | Mid | Slayer-drops alchen (salvage, battlestaves), gargoyles, adamant dragons | Ironman Mode/Guide |
 | Mid | Safecracking, Crux Eqal Knights (Thieving 83), Heists (Thieving 95+) | Ironman Mode/Guide |
 | Altijd | **High Level Alchemy** vroeg vrijspelen; Runecrafting 44 voor eigen nature runes. Niet alles alchen: sommige items leveren meer op bij een general store. | Ironman Mode/Guide |
@@ -399,7 +399,7 @@ Uitgangspunt van de ironman-guides: smithen en craften voor tank-gear, boss-drop
 | 65 | Superior rock-shell (power) | Wilderness shared loot table + Fremennik equipment patch | Ironman Mode/Guide/Melee |
 | 70 | Barrows (tank, augmentable), Bandos (power) | Barrows, General Graardor | Ironman Mode/Guide/Melee |
 | 74 / 79 | Necronium +4, Bane +4 (tank) | Smithing | Ironman Mode/Guide/Melee |
-| 75 / 78 | Vanquish, Sunspear (hybride wapens) | 150 quest points bij May; River of Blood | Ironman Mode/Guide |
+| 78 | Sunspear (hybride wapen); Vanquish is sinds 2 december 2026 alleen cosmetisch | River of Blood | Ironman Mode/Guide, December 2nd Mega-Patch Notes |
 | 80 | Anima core of Zaros (Vindicta & Gorvek), Torva (Nex) | Bossen | Ironman Mode/Guide/Melee |
 
 **Ranged**
@@ -408,7 +408,7 @@ Uitgangspunt van de ironman-guides: smithen en craften voor tank-gear, boss-drop
 |---|---|---|---|
 | 50 | Blue d'hide (Valaine en Oziach), Spined (Dagannoths op Waterbirth), Rune crossbow + off-hand (Valaine) | Winkels en drops | Ironman Mode/Guide/Ranged |
 | 60-70 | Red/black salamander (Hunter), Crystal bow/chakram, Blisterwood stakes, Armadyl (Kree'arra) | Hunter, quests, boss | Ironman Mode/Guide/Ranged |
-| 75 | Dinosaurhide (Big Game Hunter, Crafting 93), Undead dragonhide, Hand cannon, Vanquish | Diverse | Ironman Mode/Guide/Ranged |
+| 75 | Dinosaurhide (Big Game Hunter, Crafting 93), Undead dragonhide, Hand cannon (Vanquish is sinds 2 december 2026 cosmetisch) | Diverse | Ironman Mode/Guide/Ranged |
 | 78-80 | Sunspear, Chaotic crossbow (Dungeoneering-tokens), Anima Core of Zamorak (Twin Furies), Pernix (Nex), Royal bolts (QBD) | Quest, tokens, bossen | Ironman Mode/Guide/Ranged |
 
 **Magic**
@@ -416,6 +416,7 @@ Uitgangspunt van de ironman-guides: smithen en craften voor tank-gear, boss-drop
 | Tier | Item | Bron | Bron |
 |---|---|---|---|
 | 50 | Blue mystic (Marvellous Mysticism + Oziach), Skeletal (Wallasalki) | Winkel en drops | Ironman Mode/Guide/Magic |
+| 50 / 60 | Sinds 2 december 2026: Mystic craften op Crafting 50 (hele set); Splitbark is T60 geworden, craften of kopen op level 60 | Crafting | December 2nd Mega-Patch Notes |
 | 60 | Lunar equipment | Lunar Diplomacy | Ironman Mode/Guide/Magic |
 | 60 (wapen) | Guthix staff | Milestone-item in de guide | Ironman Mode/Guide |
 | 65 | Superior skeletal | Fremennik patches, Deathmatch of Wilderness-loot | Ironman Mode/Guide/Magic |
@@ -642,3 +643,5 @@ Alle pagina's geraadpleegd op **2026-11-03**, als ruwe wikitekst via `https://ru
 | Update:Patch Notes: Mid-Game Rebalance | 20 juli 2026 | https://runescape.wiki/w/Update:Patch_Notes:_Mid-Game_Rebalance |
 | Update:The Week Ahead: GE Improvements, Capes and the HCIM Leaderboards | 27 juli 2026 | https://runescape.wiki/w/Update:The_Week_Ahead:_GE_Improvements,_Capes_and_the_HCIM_Leaderboards |
 | Update:Havenhythe Part II out now! | 28 september 2026 | https://runescape.wiki/w/Update:Havenhythe_Part_II_out_now! |
+| Patch Notes: Late-Game Rebalance | 23 november 2026 | https://rs.runescape.com/news/19727-patch-notes-late-game-rebalance |
+| December 2nd Mega-Patch Notes | 2 december 2026 | https://rs.runescape.com/news/19751-december-2nd-mega-patch-notes |
