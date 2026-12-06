@@ -1,0 +1,106 @@
+# Augmented khopesh of Tumeken
+
+Bron: https://runescape.wiki/w/Augmented_khopesh_of_Tumeken (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37256787 · 2026-11-13
+Categorieën: Dyeable equipment
+
+{{Variant|off-hand=augmented khopesh of Elidinis|augmented=khopesh of Tumeken|barrows|blood|third age|shadow|ice|aurora|soul}}
+{{Infobox Item
+|version1 = charged
+|version2 = uncharged
+|name1 = Augmented khopesh of Tumeken
+|name2 = Augmented khopesh of Tumeken (uncharged)
+|image = 
+|image2 = 
+|release = 3 July 2017
+|update = The Magister - High-Level Slayer Boss
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|gimstorage = Yes
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|options1 = Wield, Check, Use, Destroy, Examine
+|options2 = N/A
+|options_equipped = Remove, Check, Examine
+|options_bank1 = Wield
+|options_bank2 = N/A
+|value = 1000000
+|destroy = You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.
+|kept = reclaimable
+|ikod = {{GEP|Khopesh of Tumeken}}
+|examine = The blade is detailed with inscriptions towards the God of the Sun.
+|weight = 0.453
+|configname1 = menaphos_slayer_khopesh_augmented
+|id1 = 40672
+|configname2 = menaphos_slayer_khopesh_augmented_uncharged
+|id2 = 40673
+}}
+
+The augmented khopesh of Tumeken is a tier 92 main hand melee weapon, made by using an augmentor on the khopesh of Tumeken.
+
+{{Augmented perks|type=mh}}
+
+{{Augmented degrade|level=92|slot=mh}}
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|attack|92}}
+|class = melee
+|slot = weapon
+|tier = 92
+|invtier = 92
+|damage = 883.2
+|accuracy = 2577
+|style = Stab
+|attack_range = 1
+|speed = 4
+|image = Augmented khopesh of Tumeken equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|discovery = Augmentor
+|skill1 = Invention
+|skill1lvl = 2
+|skill1boostable = 
+|skill1exp = 50
+|mat1 = Khopesh of Tumeken
+|mat2 = Augmentor
+|output1 = Augmented khopesh of Tumeken
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list|Augmented khopesh of Tumeken}}
+
+==Usage cost==
+{{Usage Cost Divine Charge|slot=main hand|tier=92}}
+
+==Disassembly==
+{{Disassembly
+|level=92
+|category=sword
+|special = Ecliptic[1]
+|special_guaranteed = Yes
+|augmented = yes
+}}
+
+{{Augmented levelling|92}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:Winter Patch Week - This Week In RuneScape|date=15 December 2025}}
+** Removed all visuals of invention cogs from augmented items.
+
+* {{UL|type=update|update=The Magister - High-Level Slayer Boss|date=3 July 2017}}
+** Added to game.
+}}
+
+{{Main hand stab weapons}}

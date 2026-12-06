@@ -1,0 +1,45 @@
+# Solite Inquisitor Hood
+
+Bron: https://runescape.wiki/w/Solite_Inquisitor_Hood (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36640543 · 2025-01-23
+
+{{Discontinued override|rereleased=yes}}
+{{Infobox Skin
+|name = Solite Inquisitor Hood
+|image = No
+|release = 7 August 2023
+|update = New Skill: Necromancy - This Week In RuneScape
+|members = No
+|sgs = No
+|recolour = No
+|dbrow_id = 10114
+|id = 48470
+}}
+
+Solite Inquisitor Hood is a head slot cosmetic override that is part of the Solite Inquisitor Regalia outfit.
+
+==Cosmetic override==
+{{Infobox Cosmetic override
+|slot = Head
+|maleimage = Solite Inquisitor Hood equipped (male).png
+|femaleimage = Solite Inquisitor Hood equipped (female).png
+}}
+
+==Drop sources==
+{{Drop sources|Solite Inquisitor Hood}}
+
+==Release history==
+{{RecurringTableHeader}}
+{{RecurringTableLine|start=12 October 2023|update=Ancient Awakening Launches - This Week in RuneScape|end=16 October 2023|content=Solstice Showdown}}
+{{RecurringTableLine|start=10 August 2023|update=New Skill: Necromancy - This Week In RuneScape|end=16 August 2023|content=Solstice Showdown}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New Skill: Necromancy - This Week In RuneScape|date=10 August 2023}}
+** Made available.
+
+* {{UL|type=update|update=New Skill: Necromancy - This Week In RuneScape|date=7 August 2023}}
+** Added to game cache.
+}}
+
+{{The Equinox}}

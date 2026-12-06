@@ -1,0 +1,37 @@
+# Master farmer outfit piece (blueprint)
+
+Bron: https://runescape.wiki/w/Master_farmer_outfit_piece_(blueprint) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36768699 · 2025-06-28
+
+{{Infobox Blueprint
+|name = Master farmer outfit piece
+|image = Master farmer outfit piece (blueprint).png
+|release = 3 September 2018
+|update = Player Owned Farm
+|description = Pieces of the master farmer outfit that give bonuses when a full outfit is worn.
+|type = Device
+|id = 139
+|dbrowid = 1291
+}}
+Master farmer outfit piece is a device blueprint of the master farmer outfit pieces. To start and complete the discovery of the blueprint on an inventor's workbench, the players require level 20 Invention. To craft the pieces, the player require level 20 Invention and 80 Farming. Master farmer fragments can be obtained after the player reaches level 70 Farming before discovery.
+
+==Invention info==
+{{Infobox Blueprint details
+|name = Master farmer outfit piece
+|image = Master farmer outfit piece (blueprint).png
+|level = 20
+}}
+
+==Shop locations==
+{{Shop locations list|Master farmer outfit piece (blueprint)}}
+
+==Achievements==
+* {{Achievement|Draught Includer}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player Owned Farm|date=3 September 2018}}
+** Added to game.
+}}
+
+{{Master farmer outfits}}
+{{Blueprints}}

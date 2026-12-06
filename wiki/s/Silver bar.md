@@ -1,0 +1,120 @@
+# Silver bar
+
+Bron: https://runescape.wiki/w/Silver_bar (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37239425 · 2026-11-13
+Categorieën: Silver, Crafting items
+
+{{External|rsc|os}}
+{{Infobox Item
+|name = Silver bar
+|image = 
+|release = 12 July 2001
+|update = Improved prayer system and more!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|noteable = Yes
+|disassembly = Yes
+|value = 150
+|destroy = Drop
+|kept = reclaimable
+|exchange = GEMW
+|examine = It's a bar of silver.
+|weight = 1.814
+|configname = silver_bar
+|id = 2355
+}}
+
+A silver bar is a bar refined through the Smithing skill by smelting a silver ore in a furnace, requiring level 20 Smithing and granting 3 Smithing experience.
+
+The primary use of silver bars is to create jewellery with the Crafting skill. To craft silver bars into jewellery, players must use a silver bar on a furnace with a proper mould in their inventory or on their tool belt. If players wish to craft jewellery with gems inset, the cut gems must be present in the player's inventory before crafting the jewellery. Unlike gold bars, which cannot be made into weapons, silver bars can be made into silver sickles.
+
+A silver bar is one of the materials required to create the blessed flask.
+
+==Smithing==
+{{Infobox Smithing
+|level = 20
+|object = Furnace
+|smithing = na
+|aug1 = no
+|smelting = 3
+}}
+
+==Smelting==
+{{Switch infobox
+|text1 = Furnace
+|item1 = 
+{{Infobox Recipe
+|members = No
+|ticks = 4
+|ticksnote = Superheat Form will reduce this by 1 tick.
+|facility = Furnace
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = 
+|skill1exp = 3
+|mat1 = Silver ore
+|output1 = Silver bar
+}}
+
+|text2 = Superheat Item
+|item2 = 
+{{Infobox Recipe
+|members = No
+|ticks = 3
+|ticksnote = Superheat Item has a cooldown of 3 ticks (1.8s). See Superheat Item for details.
+|process = Superheat Item
+|skill1 = Smithing
+|skill1lvl = 20
+|skill1boostable = 
+|skill1exp = 3
+|skill2 = Magic
+|skill2lvl = 43
+|skill2boostable = 
+|skill2exp = 53
+|mat1 = Silver ore
+|mat2 = Nature rune
+|mat3 = Fire rune
+|mat3qty = 4
+|output1 = Silver bar
+}}
+}}
+
+==Products==
+{{Uses material list|Silver bar|xp = true|profit=true}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Shop locations==
+{{Shop locations list}}
+
+==Money making guide==
+{{Mmgsection|Smelting silver bars}}
+
+==Disassembly==
+{{Disassembly
+|level = 20
+|category = bars
+}}
+
+==Gallery==
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Early-Game Rebalance|date=16 February 2026}}
+** A number of early-game mobs will once again drop actual armour, weapons, ores, and bars.
+
+* {{UL|type=patch|update=Patch Notes (25 February 2009)|date=25 February 2009}}
+** Quick Chat options were missing silver and gold bars in the Smithing section, this has been rectified.
+
+* {{UL|type=patch|update=Patch Notes (7 January 2019)|date=7 January 2019}}
+** With the release of the Mining and Smithing rework, Temple Trekking now rewards silver stone spirits in place of silver bars.
+
+* {{UL|type=update|update=Improved prayer system and more!|date=12 July 2001}}
+** Added to game.
+}}
+
+{{Bar}}
+{{Silver}}

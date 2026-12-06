@@ -1,0 +1,81 @@
+# Deathleaf shoes
+
+Bron: https://runescape.wiki/w/Deathleaf_shoes (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37265067 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Deathleaf shoes
+|name2 = Deathleaf shoes (b)
+|image = 
+|release = 11 May 2026
+|update = Dungeoneering Remastered: Dive in Today!
+|members = Yes
+|quest = No
+|restriction = dungeoneering
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|noteable1 = Yes
+|disassembly = restricted
+|value = 1280
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = Your item will be destroyed permanently and it may not be reclaimable.
+|options1 = Wear, Bind, Use, Drop, Examine
+|options2 = Wear, Use, Destroy, Examine
+|options_bank = Wear
+|kept = safe
+|examine = Shoes infused with the power of death. (Tier 3)
+|configname1 = rand_necro_boots_3
+|id1 = 61207
+|configname2 = rand_necro_boots_3_b
+|id2 = 61123
+}}
+
+Deathleaf shoes are tier 3 necromancy tank boots available in Daemonheim as part of the deathleaf armour set. They are made from ensouled blightleaf cloth and ensouled thread with level 22 Crafting.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|necromancy|20}}, {{sc|defence|20}}
+|class = necromancy
+|slot = feet
+|tier = 20
+|type = tank
+|armour = 15.8
+|life = 100
+|image = Deathleaf shoes equipped (male).png
+|altimage = Deathleaf shoes equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = crafting
+|skill1lvl = 22
+|skill1exp = 31.2
+|mat1 = Ensouled blightleaf cloth
+|mat1qty = 1
+|mat1cost = no
+|mat2 = Ensouled thread (Dungeoneering)
+|mat2qty = 1
+|mat2cost = no
+|output1 = Deathleaf shoes
+|output1cost = No
+}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Remastered: Dive in Today!|date=11 May 2026}}
+** Added to game.
+}}
+
+{{Deathleaf armour}}
+{{Dg necromancy shoes}}

@@ -1,0 +1,151 @@
+# Bane gauntlets
+
+Bron: https://runescape.wiki/w/Bane_gauntlets (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37258515 · 2026-11-13
+
+{{Variant|max+=4}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Bane gauntlets
+|name2 = Bane gauntlets
+|name3 = Broken bane gauntlets
+|image1 = 
+|image2 = 
+|image3 = 
+|release = 7 January 2019
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank2 = No
+|equipable = Yes
+|equipable3 = No
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|noteable2 = 
+|options = Wear, Check charges
+|options3 = None
+|options_equipped = Check charges
+|options_equipped3 = None
+|value = 6668
+|destroy = Drop
+|kept = reclaimable
+|exchange1 = gemw
+|exchange = no
+|examine1 = A pair of bane gauntlets.
+|examine2 = A used pair of bane gauntlets.
+|examine3 = A broken pair of bane gauntlets.
+|weight = 0.005
+|configname1 = bane_handguards
+|id1 = 45295
+|configname2 = bane_handguards_used
+|id2 = 45297
+|configname3 = bane_handguards_broken
+|id3 = 45298
+}}
+{{Synced switch
+|version1 = 
+|version3 = 
+}}
+Bane gauntlets are tier 75 melee hands armour. They require level 80 Defence to wear.
+
+They can be made at a forge and anvil using 1 bane bar, requiring 900 progress to complete, granting a total of 700 Smithing experience. They can be upgraded to bane gauntlets + 1 with another 1 bar.
+
+{{Degrades|type=broken|charges=10000|cost=40000|extra=msrework}}
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|defence|80}}
+|class = melee
+|slot = hands
+|tier = 75
+|type = tank
+|degrades = 10000
+|repair_cost = 40000
+|armour = 84.7
+|life = 375
+|reductionlevel = 75
+|image = Bane armour equipped (male).png
+|altimage = Bane armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = varies
+|ticksnote = See smithing page for details.
+|tool = Hammer
+|facility = Anvil
+|skill1 = Smithing
+|skill1lvl = 80
+|skill1boostable = Yes
+|skill1exp = 700.0
+|mat1 = Bane bar
+|output1 = Bane gauntlets
+}}
+
+===Upgrades===
+{| class="wikitable text-align-center align-left-1"
+! Item
+! Tier
+! Armour
+! Bars
+! Cumulative bars
+|-
+| {{plink|Bane gauntlets}} || 75 || 84.7 || 1 || 1
+|-
+| {{plink|Bane gauntlets + 1}} || 76 || 86.9 || 1 || 2
+|-
+| {{plink|Bane gauntlets + 2}} || 77 || 89.1 || 2 || 4
+|-
+| {{plink|Bane gauntlets + 3}} || 78 || 91.4 || 4 || 8
+|-
+| {{plink|Bane gauntlets + 4}} || 79 || 93.8 || 8 || 16
+|}
+
+==Products==
+{{Uses material list}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 10000
+|method1desc = Repair NPC, armour stand, whetstone
+|method1item1 = Coins
+|method1qty1 = 40000
+|method1smithing = true
+|method2desc = Reforge at Anvil (takes time)
+|method2item1 = Bane bar
+|method2qty1 = 1
+}}
+
+==Disassembly==
+{{Disassembly
+|level=80
+|category = melee gloves base
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=DailyScape Overhaul & Free Runemetrics for Members|date=16 March 2026}}
+** Equipment life point values of crafted armour are no longer offset, and now correctly match the tier of armour
+*** Life points bonus: 400 → 375
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 400 life points bonus.
+
+* {{UL|update=Game Update: Mining & Smithing Changes|date=3 February 2020}}
+** Adjusted disassembly to give 4 materials per bar used in creating the item from scratch
+
+* {{UL|type=patch|update=Patch Notes (28 January 2019)|date=28 January 2019}}
+** Certain inventory models for some of the new Mining & Smithing armours have been tweaked slightly.
+
+* {{UL|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to game.
+}}
+
+{{Bane equipment}}
+{{Melee gloves}}

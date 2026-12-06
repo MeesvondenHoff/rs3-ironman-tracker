@@ -1,0 +1,54 @@
+# Elder rune burial full helm
+
+Bron: https://runescape.wiki/w/Elder_rune_burial_full_helm (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37258584 · 2026-11-13
+
+{{Infobox Item
+|name = Elder rune burial full helm
+|image = 
+|release = 7 January 2019
+|update = Mining and Smithing Rework
+|members = No
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = N/A
+|actions = No
+|value = 1
+|destroy = Drop
+|kept = reclaimable
+|examine = A decorated elder rune full helm.
+|weight = 0.16
+|configname = elder_rune_full_helm_burial
+|id = 45685
+}}
+
+{{Burial items info}}
+
+Completing this item requires 1,600 progress.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = varies
+|ticksnote = See smithing page for details.
+|tool = Hammer
+|facility = Burial Anvil
+|skill1 = Smithing
+|skill1lvl = 90
+|skill1boostable = Yes
+|skill1exp = 32000.0
+
+|mat1 = Elder rune full helm + 5
+|output1 = Elder rune burial full helm
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to game.
+}}
+
+{{burial equipment}}
+{{Elder rune equipment}}

@@ -1,0 +1,42 @@
+# Magic lamp
+
+Bron: https://runescape.wiki/w/Magic_lamp (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37241833 · 2026-11-13
+Categorieën: One of a Kind
+
+{{Otheruses|the reward for One of a Kind}}
+{{Infobox Item
+|name = Magic lamp
+|image = 
+|release = 10 March 2014
+|update = One of a Kind
+|members = Yes
+|quest = One of a Kind
+|restriction = quest
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Rub, Destroy
+|value = 1
+|alchable = No
+|destroy = You can reclaim this by talking to Mr Mordaut at the Varrock Museum.
+|kept = always
+|examine = I wonder what happens if I rub it.
+|weight = 0.1
+|configname = ooak_magic_lamp
+|id = 30946
+}}
+
+A Magic lamp is given as a reward for completing One of a Kind. The lamp may be rubbed to gain 90,000 Magic experience.
+
+Contrary to the destroy message, it CANNOT be reclaimed.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=One of a Kind|date=10 March 2014}}
+** Added to game.
+}}
+
+{{Quest experience lamps}}
+{{One of a Kind}}

@@ -1,0 +1,94 @@
+# Divine yew tree
+
+Bron: https://runescape.wiki/w/Divine_yew_tree (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37249647 · 2026-11-13
+
+{{Discontinued content|update=DailyScape Overhaul & Free Runemetrics for Members}}
+{{Infobox Item
+|name = Divine yew tree
+|image = 
+|release = 20 August 2013
+|update = Divination Skill - Now Live
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Place, Check limit, Destroy
+|value = 3030
+|destroy = You will have to create another to get this object back. Divine locations can only be created once per day.
+|kept = reclaimable
+|examine = Place this to chop yew logs. Others may use your tree, and have a chance to give you additional yew logs in noted form when they do. Chopping requires a minimum Woodcutting level of {{sic|60}}.
+|weight = 0.5
+|configname = div_woodcutting5
+|id = 29308
+|leagueRegion = no
+|calcvalue = {GETotalqty¦name1=Lustrous energy¦qty1=30¦name2=Yew logs¦qty2=20}
+}}
+
+The divine yew tree is a yew tree that could be created at level 71 Divination, using 30 lustrous energy and 20 yew logs. It can then be chopped by anyone with a Woodcutting level of 70 for yew logs. If anyone other than the owner chops it, the owner can randomly be awarded noted yew logs. Cutting a divine yew tree does not count toward a challenge. Yew logs cut from the divine tree will count as one resource towards the daily divine location limit.
+
+Woodcutting from divine yew trees yields up to {{NoCoins|{{GEP|Yew logs|250}}|c}} per day with a total level of at least 2500, without the use of vis wax. While utilising vis wax to double your divine locations gathering limit, players can get 87,500 Woodcutting XP/day, plus any additional experience from bonus experience or bonus experience items.
+
+==Woodcutting info==
+{{Woodcutting info
+|name = Divine yew tree
+|level = 70
+|xp = 
+|tool = Hatchet
+|time = No
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Divination
+|skill1lvl = 71
+|skill1boostable = 
+|skill1exp = 15
+|mat1 = Lustrous energy
+|mat1img = Lustrous energy 1.png
+|mat1qty = 30
+|mat2 = Yew logs
+|mat2qty = 20
+|output1 = Divine yew tree
+|output1cost = No
+|bucket = No
+}}
+
+==Rewards==
+{{DropsTableHead|level=yes}}
+{{DropsLineWC|name=Yew logs|level=70|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 62
+|category = divination
+|special = 
+|calcvalue = {#expr:{{GEP|Lustrous energy|30}} + {{GEP|Yew logs|20}}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The ability to create new divine locations was removed.
+
+* {{UL|type=patch|update=Beneath Scabaras' Sands Quest Launch - This Week In RuneScape|date=13 January 2025}}
+** Updated the level requirements for the divine Woodcutting locations to make them reflect their current Woodcutting counterparts:
+*** The Divination level requirement to make this item has been increased from 62 to 71.
+*** This item's recipe now uses lustrous energy instead of vibrant energy.
+*** The Divination experience awarded for making this item has been increased from 13.2 to 15.
+
+* {{UL|type=hidden|update=Reduced Death Costs & Raptor's Rampage Event! - This Week In RuneScape|date=9 January 2023}}
+** This item can now be reclaimed upon death.
+
+* {{UL|type=update|update=Divination Skill - Now Live|date=20 August 2013}}
+** Added to game.
+}}
+
+{{Divine locations}}

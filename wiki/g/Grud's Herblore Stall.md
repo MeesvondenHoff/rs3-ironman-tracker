@@ -1,0 +1,36 @@
+# Grud's Herblore Stall
+
+Bron: https://runescape.wiki/w/Grud's_Herblore_Stall (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37120820 · 2026-07-25
+Categorieën: Gu'Tanoth, Herblore
+
+{{External|os=Grud's Herblore Stall.|rsc=Grud's herblaw stall}}
+{{Infobox Shop
+|name = Grud's Herblore Stall
+|image = Grud's Herblore Stall.png
+|release = 7 May 2003
+|update = New - Watch Tower Quest!
+|members = Yes
+|location = Gu'Tanoth
+|owner = Ogre merchant
+|type = herbalist
+|map = {{Map|mtype=square|x=2527|y=3048|r=7}}
+|leagueRegion = Kandarin
+}}
+Grud's Herblore Stall is a herbalist that sells Herblore supplies. It is run by Grud. It is located in the centre of Gu'Tanoth.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Vial|stock=10|sell=5|buy=1}}
+{{StoreLine|name=Vial pack|stock=6|sell=250|buy=N/A|pack=Vial}}
+{{StoreLine|name=Pestle and mortar|stock=10|sell=4|buy=1}}
+{{StoreLine|name=Eye of newt|stock=10|sell=3|buy=1}}
+{{StoreLine|name=Eye of newt pack|stock=20|sell=150|buy=N/A|pack=Eye of newt}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New - Watch Tower Quest!|date=7 May 2003}}
+** Added to game.
+}}
+
+{{Feldip Hills shops}}

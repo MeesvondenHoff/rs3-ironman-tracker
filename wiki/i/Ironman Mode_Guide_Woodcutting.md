@@ -1,0 +1,64 @@
+# Ironman Mode/Guide/Woodcutting
+
+Bron: https://runescape.wiki/w/Ironman_Mode/Guide/Woodcutting (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37297236 · 2026-11-26
+Categorieën: Ironman Mode
+
+{{External|os=Ironman Guide/Woodcutting}}
+{{Incomplete|It has been marked as incomplete since 2022.}}
+
+== Overview ==
+Woodcutting training on an ironman is very similar to training on an unrestricted account. Generally all the information from the main Woodcutting Guide applies. The primary difference for ironman accounts is that woodcutting has some strong synergies with other skills that should be considered for overall efficiency. For example, some slower methods like Elder Trees should be considered since the logs are needed for certain kinds of arrows, Enchanted Notepaper and constructing Fort Forinthry buildings.
+
+== Levels 1-10: Regular trees ==
+At level 1 Woodcutting, players should begin training on regular trees. Between level 1 and 15 Woodcutting, players can gain experience at a rate equivalent to 14,500 experience per hour cutting regular trees. A player starting with no Woodcutting experience can expect to achieve level 10 after around 10 minutes of training. This experience rate assumes the player is using a dwarven army axe to gain additional Woodcutting experience. Regular trees are located throughout RuneScape, but they are one of the few types of tree that are cut down after only one log has been obtained from them. To avoid having to wait for trees to respawn while training, players should train in locations with many regular trees available (such as south-west of the Grand Exchange in Varrock, west of the Cooks' Guild). Players wishing to obtain more logs could use a Seers' headband 1 (or better) which gives a chance of obtaining two logs at once when cutting regular trees, though this does not give any additional experience. The Seers' headband is obtained from completing the easy Seers' Village achievements.
+
+== Levels 10-20: Oak trees ==
+At level 10 Woodcutting players can start training on oak trees. Between level 15 and 30 Woodcutting, players can gain experience at a rate equivalent to 19,000 experience per hour at oak trees. This experience rate assumes that the player is using a dwarven army axe between levels 10-30 and then using a mithril hatchet at level 30 onwards. Oak trees are found in many locations. Examples for good locations include east of Draynor bank, south-west of Varrock west bank and north of the Yanille lodestone.
+
+== Levels 20-30: Willow trees ==
+At level 20 Woodcutting players should begin training on willow trees. Between level 30 and 35 Woodcutting players can gain around 27,000 experience per hour cutting willow trees. One of the best locations to cut willow trees is just south-west of the bank in Draynor Village, where a large group of willow trees can be found on the coastline.
+
+== Levels 30-35/40: Teak trees ==
+At level 30 Woodcutting players are able to start training on teak trees. Between 41,000 and 49,000 experience can be gained per hour training at teak trees with level 35-48 Woodcutting. The best place to cut teak trees is the Hardwood Grove near Tai Bwo Wannai on Karamja. The hardwood grove contains 9 teak trees and has no requirements to access, except a payment of 100 trading sticks each time the grove is entered. Players with a combat level of 10 or less will be attacked by level 5 snakes within the grove while woodcutting here. Players not able or not wanting to use trading sticks can train at the four Teak trees at Musa point; these have no requirements to access.
+
+Players can drop teak logs as they are cut by adding teak logs to their action bar and then right-clicking the icon to drop the logs. As opposed to dropping logs directly from the inventory, dropping logs via the action bar does not interrupt woodcutting. While woodcutting teak logs players have a 2.5% chance of obtaining a special teak log, granting the same amount of experience as woodcutting regular teak logs. Special teak logs are untradeable items that can be used in the Construction skill to convert teak logs into teak planks in place of the usual fee or traded to the Sawmill Operator for 1,300 coins each. Special teak logs have a right-click option to destroy the logs rather than to drop them and so they cannot be removed from the player's inventory in this way. Instead, players can right click special teak logs in their inventory to destroy them using the "destroy all" option.
+
+Players with at least level 6 Divination could alternatively use signs of the porter to bank their teak logs (see this calculator to calculate the cost of using signs of porter to send teak logs to the bank). Signs of the porter cannot be used to bank special teak logs but will send bird's nests to a player's bank if the player picks them up. Players should be aware that, as logs are obtained at a frequent rate when woodcutting teak trees, they may need to often leave the hardwood grove to get more signs of the porter. This is especially the case if the player has a high Woodcutting level, is using a low tier of sign of the porter or has reduced inventory space due to using items such as woodcutting urns. Additionally, players cannot use log-splitting scrimshaws at the same time as using signs of the porter, as both items must be equipped in the pocket slot.
+
+Players who are wishing to bank teak logs should cut teak logs on Ape Atoll as completion of Deadliest Catch unlocks a deposit box near to the group of three teak trees on the south-eastern part of Ape Atoll, which players can use to bank teak logs more efficiently than it is possible at the hardwood grove. Starting the Monkey Madness quest is a requirement to access Ape Atoll.
+
+== Levels 50+: Acadia trees ==
+With at least level 50 Woodcutting, players may begin to cut acadia trees. This gives between 55,000 experience an hour at level 50 and 92,000 experience an hour at level 99. 
+
+While cutting acadia trees within Menaphos, players will gain Menaphos reputation, which unlocks rewards within the city. At rank 2 reputation for the Imperial District, you can use a nearby bank deposit box. Until rank 2 has been achieved, it is advised to place the acadia logs in the action bar and drop them from there (you must still right click the action bar slot, but dropping them in this fashion does not interrupt cutting the tree, even if the animation pauses momentarily).
+
+The VIP skilling area within the Menaphos Imperial district is unlocked at tier 7 overall reputation; acadia trees in this area deplete at half the rate of trees within the imperial district. At tier 8 Imperial District reputation, the player's success chance while cutting acadia trees is increased.
+
+Crystallise and Light Form can be used on acadia trees after unlocking them through completing The Light Within quest, which has level 80 Woodcutting as a requirement. Be sure to wear prayer-boosting gear to lengthen Light Form, and to have a full inventory so you don't accidentally deplete the acadia tree resource. Note that a log-splitting scrimshaw will not provide a bonus while using this method given that you are not actually receiving any logs.
+
+Players with level 83 Archaeology should consider using the Always Adze relic power while cutting acadia trees. This offers fast Firemaking XP and eliminates the need to bank/drop acquired logs.
+
+==Level 68-94: Choking Ivy==
+
+At level 68 Woodcutting, players should begin chopping ivy, found growing on walls in multiple locations including Varrock Palace, Falador, Yanille, Woodcutters' Grove, and the Crwys Clan of Prifddinas. Starting at level 68, players can expect up to 86,000 base experience. This can increase to up to 126,000 base experience at level 99 Woodcutting. 
+
+Cutting ivy requires less effort and attention than cutting most other trees and so proves popular with some players. Cutting ivy doesn't provide any logs but still gives a chance to find bird's nests.
+
+Ivy can be found in several locations in RuneScape, though players who have access to Prifddinas are recommended to train at the ivy located in the Crwys district to take advantage of the Voice of Seren effect. Ivy can be found on the walls inside the greenhouse where Coeden is located. When the Voice of Seren is active in the Crwys district, base experience gained from Woodcutting ivy there will be increased by 20%. Level 75 Woodcutting is required for Plague's End to unlock Prifddinas and chop ivy there.
+
+== Levels 85+ ==
+At level 85 Woodcutting, players who have partially completed Heralds of Crimson can begin chopping Petrified bark in the Fenmoor Totems activity for around 190,000-250,000+ Woodcutting experience per hour. After speaking to Mossteeth for a brief tutorial, players can choose either to burn the bark they collect for Firemaking experience, or to fletch it into Mollusc totems at the bark totem frame on the outskirts of Linbog Village for Fletching experience and totem reward bundles. Players taking part in this activity should consider using World 16 for the convenience of Dry Heat being contributed to swamp braziers by other players. This is a relatively high-intensity activity, as collected bark cannot be deposited into a wood box, and must be carried to the nearby Totem deposit pile or burned on-site. 
+
+At level 94 Woodcutting, players wishing to AFK may begin chopping Crystal trees for around 210,000 base experience per hour. Alternatively, players interested in less intensive methods may choose to chop Fenn ivy starting from level 103 Woodcutting. This is not recommended, however, as Crystal Trees and Fenn ivy do not provide enough vital resources for ironman players.  
+
+At level 100 Woodcutting, ironmen should consider chopping Eternal magic trees in the Piscatoris hunter area for around 375,000 experience per hour. This is the only way to obtain Eternal magic logs and Eternal planks, which are incredibly useful for Fletching and Construction training respectively. Players wishing to complete Construction Contracts from levels 100 to 120 Construction will require in excess of 46,000 Eternal planks.  
+
+From level 105 Woodcutting, players who have collected sufficient eternal magic logs may opt to return to Fenmoor Totems to begin chopping Petrified wood.
+
+==Tips==
+* Woodcutting urns provide +20% XP.
+* A wood box can store hundreds of logs per trip.
+* The player should use the highest tier hatchet they can smith.
+** Augmentable hatchets are 3 tiers higher than their equivalent smithable hatchet and can have tool perks added to them, but are harder to obtain. These should be used when possible.
+
+{{Training guides}}

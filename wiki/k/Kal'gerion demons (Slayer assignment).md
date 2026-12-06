@@ -1,0 +1,19 @@
+# Kal'gerion demons (Slayer assignment)
+
+Bron: https://runescape.wiki/w/Kal'gerion_demons_(Slayer_assignment) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36054277 · 2023-05-02
+Categorieën: Slayer assignments
+
+Kal'gerion demons are a type of Slayer assignment.
+
+==Slayer Masters==
+The following Slayer Masters assign Kal'gerion demons:
+{{Slayer Masters who assign Slayer category|Kal'gerion demons}}
+
+==Eligible monsters==
+===Surface===
+The following monsters count as Kal'gerion demons for Slayer assignments:
+{{Monsters in Slayer category|Kal'gerion demons}}
+
+===Minigames===
+The following monsters in minigames count as Kal'gerion demons for Slayer assignments:
+{{Monsters in Slayer category|Kal'gerion demons|minigame}}

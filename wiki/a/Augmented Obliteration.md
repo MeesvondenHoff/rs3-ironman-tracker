@@ -1,0 +1,113 @@
+# Augmented Obliteration
+
+Bron: https://runescape.wiki/w/Augmented_Obliteration (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37256090 · 2026-11-13
+Categorieën: Weapons that have special attacks
+
+{{Variant|augmented=Obliteration}}
+{{Infobox Item
+|version1 = charged
+|version2 = uncharged
+|name1 = Augmented Obliteration
+|name2 = Augmented Obliteration (uncharged)
+|image1 = 
+|image2 = 
+|release = 14 November 2016
+|update = Bounty Hunter Returns - Gemstone Golem & Rune Ethereal Outfits through Skilling
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|gimstorage = Yes
+|equipable = Yes
+|stackable = No
+|destroy = You must augment another one using an augmentor. In addition, you will lose all the item's XP and gizmos.
+|disassembly = Yes
+|options = Wield, Check, Disassemble
+|options_equipped = Check	
+|value = 1250000
+|kept = reclaimable
+|ikod = {{GEP|Obliteration}}
+|examine = A mage weapon of incredible power.
+|weight = 1.814
+|configname1 = dmbh_weapon_magic_augmented
+|id1 = 39232
+|configname2 = dmbh_weapon_magic_augmented_uncharged
+|id2 = 39233
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+}}
+Augmented Obliteration is a tier 87 two-handed magic weapon created by using an augmentor on Obliteration. It must be augmented when it is in it’s tradeable state. It retains the special attack of Obliteration.
+
+Weapon gizmos charged with perks can be used to enhance the armour's abilities. As a two-handed item, Augmented Obliteration can hold 2 gizmos, allowing up to 4 perks (2 on each).
+
+Using this weapon in combat can gain experience to increase its level. Levelling the weapon will have no effect on its ability in combat, but it will improve the experience and materials gained for disassembling it.
+
+{{Augmented degrade|level=87|slot=2h}}
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = charged
+|requirements = {{sc|magic|87}}
+|class = magic
+|slot = 2h
+|tier = 87
+|invtier = 87
+|damage = 0.0
+|accuracy = 2287
+|style = spell
+|attack_range = 8
+|speed = 6
+|image = Augmented Obliteration equipped.png
+}}
+
+==Special attack==
+{{:Devour}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|discovery = Augmentor
+|skill1 = Invention
+|skill1lvl = 2
+|skill1boostable = 
+|skill1exp = 
+|mat1 = Obliteration
+|mat2 = Augmentor
+|output1 = Augmented Obliteration
+|output1cost = no
+}}
+
+==Usage cost==
+{{Usage Cost Divine Charge|slot=2h|tier=87}}
+
+==Disassembly==
+{{Disassembly
+|level = 87
+|category = staff
+|augmented = yes
+}}
+
+{{Augmented levelling|87}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:Winter Patch Week - This Week In RuneScape|date=15 December 2025}}
+** Removed all visuals of invention cogs from augmented items.
+
+* {{UL|type=patch|update=Patch Notes (22 January 2018)|date=22 January 2018}}
+** Augmented Bounty Hunter weapons no longer show item charge.
+
+* {{UL|type=patch|update=Patch Notes (23 October 2017)|date=23 October 2017}}
+** Augmented Obliteration, Annihilation and Decimation no longer leave a copy of the item after keepsaking.
+
+* {{UL|type=patch|update=Patch Notes (6 February 2017)|date=6 February 2017}}
+** Augmented variants of the Decimation, Annihilation, and Obliteration will now clear their special attack effects when switching weapons.
+
+* {{UL|type=update|update=Bounty Hunter Returns - Gemstone Golem & Rune Ethereal Outfits through Skilling|date=14 November 2016}}
+** Added to game.
+}}
+
+{{Staff}}

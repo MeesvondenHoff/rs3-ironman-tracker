@@ -1,0 +1,59 @@
+# Unstable memory device
+
+Bron: https://runescape.wiki/w/Unstable_memory_device (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37264726 · 2026-11-13
+
+{{Infobox Item
+|name = Unstable memory device
+|image = 
+|release = 16 March 2026
+|update = Patch Notes: Dailyscape Overhaul
+|members = No
+|quest = No
+|restriction = surface
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|value = 1
+|alchable = No
+|destroy = No message
+|options = Throw, Use, Destroy, Examine
+|kept = always
+|examine = A device full of unstable memories. I wonder if this will distract the Ancient Automatons?
+|weight = 0.000
+|configname = divdnd_unstable_memory_bomb
+|id = 60291
+}}
+
+An unstable memory device is an item that can be thrown onto a selected area on the ground inside a Guthixian Cache by selecting its Throw option and then selecting any NPC, player, or empty space. When thrown, the device bursts and creates a 9×9 area centred around the selected tile (similar to a bomb potion), temporarily attracting nearby ancient automatons into the centre and distracting them away from players carrying memories. This does not count towards 'automatons subdued' or earn any points in the cache.
+
+The devices can be created by harvesting unstable energy and memories from unstable wisps and then selecting the Weave option on either item, requiring two memories and four energy to create one device. Attempting to destroy an unstable memory device will instantly destroy all unstable energy, memories, and memory devices in the backpack without a confirmation prompt.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 0
+|facility = Backpack
+|skill1 = Divination
+|skill1lvl = 35
+|skill1boostable = No
+|skill1exp = 0.0
+|misc1 = {{scm|Divination|35}} Divination is required to enter a Guthixian Cache
+|mat1 = Unstable memory
+|mat1qty = 2
+|mat1cost = no
+|mat2 = Unstable energy
+|mat2qty = 4
+|mat2cost = no
+|output1 = Unstable memory device
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** Added to game.
+}}
+
+{{Guthixian Cache}}

@@ -1,0 +1,35 @@
+# Bone Chain
+
+Bron: https://runescape.wiki/w/Bone_Chain (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37269536 · 2026-11-13
+
+{{Infobox Scenery
+|version1 = Up
+|version2 = Down
+|name = Bone Chain
+|image1 = 
+|image2 = 
+|release = 4 July 2006
+|update = Security and free-to-play update - the Stronghold of Security
+|members = No
+|quest = No
+|location = Stronghold of Security
+|actions1 = Climb-up
+|actions2 = Climb-down
+|examine1 = A chain of bones leading up.
+|examine2 = A chain of bones leading down.
+|map1 = {{Object map|objectname=Bone Chain|objectid:16048,x:2350,y:5215|x:2309,y:5240|mapID=-1|group=1}}
+|map2 = {{Object map|objectname=Bone Chain|objectid:16174,x:2309,y:5240|x:2309,y:5240|mapID=-1|group=1}}
+|configname1 = sos_death_rope_up
+|id1 = 16048
+|configname2 = sos_death_rope_down
+|id2 = 16174
+}}
+Bone Chains can be found on the third level of the Stronghold of Security, the Sepulchre of Death. The chains leading up can be used to return to Barbarian Village. The chains leading down are not accessible in-game.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Security and free-to-play update - the Stronghold of Security|date=4 July 2006}}
+** Added to game.
+}}
+
+{{Stronghold of Security}}

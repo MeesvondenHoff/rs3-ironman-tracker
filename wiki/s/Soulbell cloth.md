@@ -1,0 +1,61 @@
+# Soulbell cloth
+
+Bron: https://runescape.wiki/w/Soulbell_cloth (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245494 · 2026-11-13
+Categorieën: Soulbell, Crafting items, Dungeoneering items
+
+{{Infobox Item
+|name = Soulbell cloth
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|options = Craft
+|value = 3560
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = Perfect for mage armour. Used in Crafting (60).
+|weight = 1
+|configname = rand_cloth_7
+|id = 17480
+}}
+
+A soulbell cloth is an item in the Dungeoneering skill that is made by spinning soulbell on a spinning wheel. It can be made into soulbell equipment using a needle and thread starting at 60 Crafting.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 2
+|facility = Spinning wheel (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 60
+|skill1boostable = 
+|skill1exp = 7.5
+|mat1 = Soulbell
+|mat1cost = dung
+|output1 = Soulbell cloth
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:September_Patch_Week#Dungeoneering_Remastered|date=1 September 2026}}
+** Updated examines for all Daemonheim items to remove outdated references to tiers.
+*** Previous examine: Perfect for mage armour. (Tier 7)
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering cloths}}
+{{Soulbell equipment}}

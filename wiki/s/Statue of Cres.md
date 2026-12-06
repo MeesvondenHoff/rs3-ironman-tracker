@@ -1,0 +1,26 @@
+# Statue of Cres
+
+Bron: https://runescape.wiki/w/Statue_of_Cres (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36495337 · 2024-08-21
+
+{{Infobox Scenery
+|name = Statue of Cres
+|image = Statue of Cres.png
+|release = 27 October 2014 
+|update = Broken Home & Guthixian Caches 
+|location = Guthixian Cache
+|quest = No
+|members = Yes
+|examine = A statue of one of Guthix's guardians. 
+|actions = Transform
+|map = {{Object map|objectname=Statue of Cres|mapID=688|plane=3|objectid:93482,x:5773,y:5809|objectid:93483,x:5810,y:5809|objectid:93484,x:5809,y:5773|objectid:93485,x:5773,y:5774}}
+|id = 93482,93483,93484,93485
+}}
+Statues of Cres are interactive scenery found during Guthixian Cache. Each corner of the cache has a statue. A player may use a statue to become an automaton and assume the Powers of Cres where they are able to subdue Ancient, Confused and Enraged automatons. This form lasts for a minute only; after which, a cooldown of a further minute is required if the player wishes to become an automaton again. As their moniker suggests, they are a statue of the Guardian of Guthix Cres. The appearance on which the player takes when they are an automaton is also very similar to that of Cres.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Broken Home & Guthixian Caches|date=27 October 2014}}
+** Added to game.
+}}
+
+{{Guthixian Cache}}

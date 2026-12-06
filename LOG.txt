@@ -1,0 +1,140 @@
+[15:10:49] 95 Bucket-tabellen gevonden
+[15:10:56]   achievement: 4406 rijen, 12 velden
+[15:11:01]   achievement_id: 4406 rijen, 1 velden
+[15:11:02]   achievement_notes: 643 rijen, 1 velden
+[15:11:05]   achievement_requirement: 2948 rijen, 6 velden
+[15:11:06]   boss_collection_log: 64 rijen, 2 velden
+[15:11:07]   charm_drops: 53 rijen, 1 velden
+[15:11:09]   clue: 1698 rijen, 15 velden
+[15:11:10]   combat_mastery: 0 rijen, 9 velden
+[15:13:23]   coordinates: 131572 rijen, 5 velden
+[15:13:26]   dbrow: 3423 rijen, 2 velden
+[15:13:28]   dependency_list: 1006 rijen, 2 velden
+[15:13:41]   disassembly: 12084 rijen, 14 velden
+[15:15:47]   dropsline: 124255 rijen, 4 velden
+[15:15:48]   equilibrium_league_task: 1152 rijen, 10 velden
+[15:15:56]   feedback: 7109 rijen, 5 velden
+[15:17:48]   file_ids: 110239 rijen, 4 velden
+[15:17:48]   fishingspotlocline: 339 rijen, 1 velden
+[15:17:49]   furniture: 739 rijen, 3 velden
+[15:17:50]   infobox_ability: 204 rijen, 8 velden
+[15:17:51]   infobox_animal: 141 rijen, 12 velden
+[15:17:52]   infobox_appearance: 451 rijen, 7 velden
+[15:17:53]   infobox_artefact: 244 rijen, 6 velden
+[15:17:54]   infobox_blueprint: 160 rijen, 4 velden
+[15:18:05]   infobox_bonuses: 10492 rijen, 23 velden
+[15:18:07]   infobox_buff: 1121 rijen, 3 velden
+[15:18:08]   infobox_buff_details: 927 rijen, 1 velden
+[15:18:09]   infobox_collection: 81 rijen, 11 velden
+[15:18:10]   infobox_collection_artefacts: 520 rijen, 3 velden
+[15:18:11]   infobox_collection_log: 13 rijen, 2 velden
+[15:18:17]   infobox_cosmetic_override: 5925 rijen, 2 velden
+[15:18:18]   infobox_event: 219 rijen, 5 velden
+[15:18:19]   infobox_excavation_cache: 0 rijen, 1 velden
+[15:18:20]   infobox_excavation_hotspot: 149 rijen, 10 velden
+[15:18:21]   infobox_excavation_hotspot_location: 93 rijen, 3 velden
+[15:18:22]   infobox_excavation_site: 83 rijen, 3 velden
+[15:18:23]   infobox_familiar: 174 rijen, 12 velden
+[15:18:24]   infobox_incantation: 11 rijen, 8 velden
+[15:19:00]   infobox_item: 34136 rijen, 27 velden
+[15:19:01]   infobox_location: 1234 rijen, 13 velden
+[15:19:02]   infobox_material_cache: 0 rijen, 3 velden
+[15:19:03]   infobox_merchandise: 695 rijen, 5 velden
+[15:19:04]   infobox_mine_location: 219 rijen, 4 velden
+[15:19:12]   infobox_monster: 6385 rijen, 52 velden
+[15:19:23]   infobox_npc: 11490 rijen, 10 velden
+[15:19:24]   infobox_ore: 104 rijen, 5 velden
+[15:19:26]   infobox_person: 1085 rijen, 1 velden
+[15:19:27]   infobox_pop_resource: 7 rijen, 1 velden
+[15:19:28]   infobox_prayer: 101 rijen, 5 velden
+[15:19:29]   infobox_quest: 397 rijen, 18 velden
+[15:19:30]   infobox_research: 72 rijen, 2 velden
+[15:19:31]   infobox_research_details: 72 rijen, 3 velden
+[15:19:55]   infobox_scenery: 22929 rijen, 13 velden
+[15:19:55]   infobox_seed: 145 rijen, 26 velden
+[15:19:56]   infobox_shop: 679 rijen, 6 velden
+[15:19:57]   infobox_skin: 0 rijen, 2 velden
+[15:19:58]   infobox_spell: 282 rijen, 10 velden
+[15:19:59]   infobox_summoning_trade_in: 313 rijen, 4 velden
+[15:20:00]   infobox_title: 850 rijen, 4 velden
+[15:20:01]   infobox_urn: 57 rijen, 11 velden
+[15:20:02]   infobox_weapon_special_attack: 79 rijen, 7 velden
+[15:20:37]   item_id: 34113 rijen, 1 velden
+[15:20:54]   logs: 16356 rijen, 2 velden
+[15:20:55]   maintenance_templates: 49 rijen, 2 velden
+[15:20:56]   map: 57 rijen, 4 velden
+[15:20:59]   media: 2263 rijen, 1 velden
+[15:21:01]   money_making_guide: 878 rijen, 5 velden
+[15:21:02]   music: 1431 rijen, 15 velden
+[15:21:03]   music_versions: 659 rijen, 4 velden
+[15:21:21]   npc_id: 17261 rijen, 1 velden
+[15:21:44]   object_id: 22085 rijen, 1 velden
+[15:21:45]   quest: 396 rijen, 9 velden
+[15:21:46]   quest_id: 383 rijen, 1 velden
+[15:21:47]   quest_rewards: 393 rijen, 6 velden
+[15:22:05]   recipe: 16151 rijen, 16 velden
+[15:23:49]   release_date: 103298 rijen, 5 velden
+[15:23:54]   removal_date: 5845 rijen, 5 velden
+[15:23:55]   research_notes: 72 rijen, 1 velden
+[15:23:56]   resource_locations: 153 rijen, 7 velden
+[15:23:57]   resources: 0 rijen, 13 velden
+[15:23:58]   ritual_component: 29 rijen, 1 velden
+[15:24:02]   sound_id: 3357 rijen, 1 velden
+[15:24:03]   soundtrack: 19 rijen, 13 velden
+[15:24:09]   sprite_id: 5755 rijen, 1 velden
+[15:24:25]   storeline: 14579 rijen, 18 velden
+[15:24:32]   struct_id: 7099 rijen, 1 velden
+[15:24:33]   test: 0 rijen, 1 velden
+[15:24:34]   tilemarkerpreset: 120 rijen, 6 velden
+[15:24:38]   transcript: 3985 rijen, 3 velden
+[15:24:44]   update: 5139 rijen, 5 velden
+[15:24:47]   usage_cost: 2100 rijen, 2 velden
+[15:24:48]   var_state: 748 rijen, 2 velden
+[15:24:51]   varbit: 2071 rijen, 4 velden
+[15:24:52]   varbit_state: 0 rijen, 2 velden
+[15:24:53]   varplayer: 42 rijen, 3 velden
+[15:24:57]   voice: 3662 rijen, 1 velden
+[15:27:44] 83075 pagina's in de wiki
+[15:27:45] 83075 pagina's op te halen (nieuw of gewijzigd)
+[15:28:25]   2000/83075 opgehaald
+[15:29:05]   4000/83075 opgehaald
+[15:29:45]   6000/83075 opgehaald
+[15:30:25]   8000/83075 opgehaald
+[15:31:04]   10000/83075 opgehaald
+[15:31:44]   12000/83075 opgehaald
+[15:32:25]   14000/83075 opgehaald
+[15:33:05]   16000/83075 opgehaald
+[15:33:45]   18000/83075 opgehaald
+[15:34:25]   20000/83075 opgehaald
+[15:35:05]   22000/83075 opgehaald
+[15:35:45]   24000/83075 opgehaald
+[15:36:25]   26000/83075 opgehaald
+[15:37:05]   28000/83075 opgehaald
+[15:37:45]   30000/83075 opgehaald
+[15:38:25]   32000/83075 opgehaald
+[15:39:05]   34000/83075 opgehaald
+[15:39:45]   36000/83075 opgehaald
+[15:40:25]   38000/83075 opgehaald
+[15:41:05]   40000/83075 opgehaald
+[15:41:45]   42000/83075 opgehaald
+[15:42:25]   44000/83075 opgehaald
+[15:43:05]   46000/83075 opgehaald
+[15:43:45]   48000/83075 opgehaald
+[15:44:25]   50000/83075 opgehaald
+[15:45:05]   52000/83075 opgehaald
+[15:45:45]   54000/83075 opgehaald
+[15:46:25]   56000/83075 opgehaald
+[15:47:05]   58000/83075 opgehaald
+[15:47:45]   60000/83075 opgehaald
+[15:48:25]   62000/83075 opgehaald
+[15:49:05]   64000/83075 opgehaald
+[15:49:45]   66000/83075 opgehaald
+[15:50:25]   68000/83075 opgehaald
+[15:51:05]   70000/83075 opgehaald
+[15:51:45]   72000/83075 opgehaald
+[15:52:25]   74000/83075 opgehaald
+[15:53:05]   76000/83075 opgehaald
+[15:53:45]   78000/83075 opgehaald
+[15:54:25]   80000/83075 opgehaald
+[15:55:05]   82000/83075 opgehaald
+[15:55:27] Klaar

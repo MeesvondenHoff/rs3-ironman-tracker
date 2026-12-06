@@ -1,0 +1,30 @@
+# Elven Ranger Armour
+
+Bron: https://runescape.wiki/w/Elven_Ranger_Armour (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37085748 · 2026-07-04
+
+{{Infobox Skin
+|name = Elven Ranger Armour
+|image = No
+|release = 29 September 2014
+|update = Solomon's General Store – Elven Riches
+|members = No
+|recolour = Yes
+|dbrow_id = 
+|id = 
+}}
+Elven Ranger Armour is a torso slot cosmetic override that is part of the Elven Ranger set.
+
+==Cosmetic override==
+{{Infobox Cosmetic override
+|slot = Torso
+|maleimage = Elven Ranger Armour equipped (male).png
+|femaleimage = Elven Ranger Armour equipped (female).png
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Solomon's General Store – Elven Riches|date=29 September 2014}}
+** Added to game.
+}}
+
+{{Solomon's General Store}}

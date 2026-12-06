@@ -1,0 +1,77 @@
+# Plank maker
+
+Bron: https://runescape.wiki/w/Plank_maker (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37315692 · 2026-12-02
+
+{{otheruses|the plank maker in Rimmington|for other sawmill operators|Sawmill operator (disambiguation)}}
+{{otheruses|def=no|the machine|Plank maker (machine)}}
+{{Infobox NPC
+|name = Plank maker
+|image = Plank maker.png
+|release = 19 November 2013
+|update = Your Community Features
+|race = Human
+|members = No
+|quest = There's No Place Like Home...
+|location = Rimmington
+|shop = Sawmill Co. - A 'G.H.A' Subsidiary
+|gender = Male
+|actions = Buy plank, Talk to, Trade, Examine
+|examine = He changes the shape of wood.
+|map = {{NPC map|npcname=Plank maker|npcid=18560|mapID=28|plane=0|x=2954|y=3231|mtype=pin}}
+|leagueRegion = Asgarnia
+|configname = omge_poh_sawmill_opp
+|id = 18560
+}}
+
+The plank maker can be found just south-east of the player-owned house portal in Rimmington. After completed the quest There's No Place Like Home..., the plank maker will turn logs into planks for a fee.
+
+He can be reached using the Port Sarim lodestone and running west, or by using the House Teleport spell or tablet if the player's house is in Rimmington.
+
+==Buy plank==
+{{Sawmill facility|name=the plank maker}}
+
+===Buying special logs===
+{{StoreTableHead|hidestock=yes|hidesell=yes|hidege=yes|hideresale=yes}}
+{{StoreLine|name=Special teak log|sell=N/A|stock=0|buy=1300|gemw=No}}
+{{StoreLine|name=Special mahogany log|sell=N/A|stock=0|buy=3900|gemw=No}}
+{{StoreTableEnd}}
+
+==Products==
+{{Uses facility list}}
+
+==Dialogue==
+{{Hasdialogue|npc}}
+
+==Mentioned==
+{{MentionedIn}}
+
+==Update history==
+{{Update history|
+* {{UL|type=update|update=Player Owned Housing Rework Out Now!|date=13 July 2026}}
+** Added "Shop" option.
+
+* {{UL|type=patch|update=Update:Community Hitlist and Necromancy Embargo - This Week In RuneScape|date=22 January 2024}}
+** Making planks via NPCs and the Elite Skilling outfit is now more streamlined.
+
+* {{UL|type=update|update=Update:September Mobile Update|date=2 September 2019}}
+** Burthorpe and Taverley are being made into more distinct places, and both have undergone a thorough spring cleaning to reduce visual clutter and make them less overwhelming for new players.
+*** The plank maker was moved from Taverley to Rimmington.
+
+* {{UL|type=patch|update=Patch Notes (6 August 2018)|date=6 August 2018}}
+** The sawmill operator's shop (including the operator in Taverley) is now available to F2P.
+
+* {{UL|type=patch|update=Patch Notes (22 January 2018)|date=22 January 2018}}
+** Players can no longer interact with some of the sawmill operators from further away than intended.
+
+* {{UL|type=ninja|update=Patch Notes (9 October 2017)|date=9 October 2017}}
+** Conversation options on sawmill operators have been rewritten to loop back to the start of chat.
+
+* {{UL|type=update|update=Your Community Features|date=19 November 2013}}
+** Added to game.
+}}
+
+==Trivia==
+* He looks exactly the same as the Court Cases version of the sawmill operator.
+
+{{Rimmington}}
+{{There's No Place Like Home...}}

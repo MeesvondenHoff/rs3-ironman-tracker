@@ -1,0 +1,44 @@
+# Yolk Breaker top
+
+Bron: https://runescape.wiki/w/Yolk_Breaker_top (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37024203 · 2026-04-19
+
+{{Discontinued override|rereleased=yes}}
+{{Infobox Skin
+|name = Yolk Breaker top
+|image = 
+|release = 6 April 2023
+|update = Spring Festival & Frank's Free Chest 2 - This Week In RuneScape
+|members = No
+|sgs = No
+|recolour = No
+|dbrow_id = 10068
+|id = 47513
+}}
+Yolk Breaker top is a torso slot cosmetic override that is part of the Yolk Breaker Outfit. It is unlocked by completing 9 Egg Hunts during the Egg Hunt promotion from Treasure Hunter.
+
+==Cosmetic override==
+{{Infobox Cosmetic override
+|slot = Torso
+|maleimage = Yolk Breaker top equipped (male).png
+
+}}
+
+==Drop sources==
+{{Drop sources|Yolk Breaker top}}
+
+==Release history==
+{{RecurringTableHeader}}
+{{RecurringTableLine|start=28 March 2024|update=Cookbook And Progression Wrapup Update - This Week In RuneScape|end=3 April 2024|content=Egg Hunt (Treasure Hunter promotion){{!}}Egg Hunt}}
+{{RecurringTableLine|start=6 April 2023|update=Spring Festival & Frank's Free Chest 2 - This Week In RuneScape|end=12 April 2023|content=Egg Hunt (Treasure Hunter promotion){{!}}Egg Hunt}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Spring Festival & Frank's Free Chest 2 - This Week In RuneScape|date=6 April 2023}}
+** Made available.
+
+* {{UL|type=update|update=Spring Festival & Frank's Free Chest 2 - This Week In RuneScape|date=3 April 2023}}
+** Added to game cache.
+}}
+
+{{Egg Hunt}}

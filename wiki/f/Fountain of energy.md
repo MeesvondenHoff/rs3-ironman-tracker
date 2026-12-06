@@ -1,0 +1,36 @@
+# Fountain of energy
+
+Bron: https://runescape.wiki/w/Fountain_of_energy (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37267649 · 2026-11-13
+
+{{Infobox Scenery
+|version1 = Standard
+|version2 = Before investigating
+|name = Fountain of energy
+|image1 = Fountain of energy.png
+|image2 = Fountain of energy (Before).png
+|release = 9 January 2017
+|update = Memorial to Guthix - Vic the Trader Returns
+|location = Memorial to Guthix
+|quest = No
+|members = Yes
+|options1 = Direct, Prestige, Unlock-Selection
+|options2 = Investigate
+|examine = This appears to be a font of control for all the energy stored here.
+|map = {{Object map|objectname=Fountain of energy|objectid=106252|x=2268|y=3553}}
+|configname1 = hog_ruins_fountain
+|id1 = 106253
+|configname2 = hog_ruins_fountain_inactive
+|id2 = 106254
+}}
+The fountain of energy is found at the Memorial to Guthix, where players may unlock and activate up to five buffs simultaneously. It can also be used to prestige in the Distraction and Diversion. 1,000 memory strands can be used to reset the selection cooldown of prestige perks by using the "Unlock-Selection" option.
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Memorial to Guthix - Vic the Trader Returns|date=9 January 2017}}
+** Added to game.
+}}
+
+{{Memorial to Guthix}}

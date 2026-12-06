@@ -1,0 +1,90 @@
+# Novite dagger
+
+Bron: https://runescape.wiki/w/Novite_dagger (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245043 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Variant|off-hand}}
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Novite dagger
+|name2 = Novite dagger (b)
+|image1 = 
+|image2 = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|actions1 = Wield, Bind
+|actions2 = Wield, Destroy
+|value1 = 350
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|examine = Short but pointy.
+|weight = 0.453
+|configname1 = rand_dagger_1
+|id1 = 16757
+|configname2 = rand_dagger_1_b
+|id2 = 15848
+|leagueRegion = Wilderness
+}}
+
+The novite dagger is a main-hand weapon located in the depths of Daemonheim. It can only be obtained and used while training Dungeoneering. It requires levels 1 Attack to wield. It can be created at level 1 Smithing from one novite bar. Alternately it can be found as a monster drop or picked up from the table in the starting room.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|attack|1}}
+|class = melee
+|slot = weapon
+|tier = 5
+|damage = 48.0
+|accuracy = 150
+|style = Stab
+|attack_range = 1
+|speed = 4
+|image = Novite dagger equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 2
+|tool = Hammer (Dungeoneering)
+|facility = Anvil (Dungeoneering)
+|skill1 = Smithing
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 10
+|mat1 = Novite bar
+|mat1cost = calcvalue
+|output1 = Novite dagger
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources|Novite dagger}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:September_Patch_Week#Dungeoneering_Remastered|date=1 September 2026}}
+** Updated examines for all Daemonheim items to remove outdated references to tiers.
+*** Previous examine: Short but pointy. (Tier 1)
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering main hand melee weapons}}
+{{Novite equipment}}

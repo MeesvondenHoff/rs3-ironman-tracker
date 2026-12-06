@@ -1,0 +1,61 @@
+# Musketeer outfit
+
+Bron: https://runescape.wiki/w/Musketeer_outfit (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36958624 · 2026-03-06
+
+{{Otheruses|the item set|the cosmetic override set|Musketeer}}
+The musketeer outfit is an outfit that can be reclaimed from the Loyalty Programme Shop once the Musketeer cosmetic override set has been purchased from Solomon's General Store.
+
+{| class="wikitable" style="text-align: center;"
+|+ Variants
+! colspan="5" |Male
+!
+! colspan="5" |Female
+|-
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+!
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+| style="width: 40px;" | 
+|-
+|Blue
+|Red
+|Black
+|Green
+|Orange
+!
+|Blue
+|Yellow
+|Green
+|Red
+|Purple
+|-
+|
+|
+|
+|
+|
+!
+|
+|
+|
+|
+|
+|}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (13 August 2013)|date=13 August 2013}}
+** All loyalty outfits can now be reclaimed when stored in a dragon keepsake box.
+
+* {{UL|type=update|update=Loyalty Programme - Batch 3|date=6 December 2011}}
+** Added to game.
+}}
+
+{{Musketeer outfit}}
+{{Members Loyalty Programme}}

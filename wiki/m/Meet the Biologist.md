@@ -1,0 +1,35 @@
+# Meet the Biologist
+
+Bron: https://runescape.wiki/w/Meet_the_Biologist (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36749371 · 2025-06-08
+
+{{Infobox POP Voyage
+|name = Meet the Biologist
+|release = 11 December 2012
+|update = Player-Owned Ports
+|type = story
+|distance_req = 0
+|distance_gain = 2500
+|adventurers = The Biologist
+|morale = 0
+|combat = 0
+|seafaring = 1200
+|speed = 400
+|description = A biologist from Varrock Museum is interested in the East. Bring her some samples of plant and animal life to see if there is value in sending an expedition.
+|success_text = Your crew has brought a number of samples back from the Arc region, along with rumours of where more can be found.
+|id = 16737
+}}
+Meet the Biologist is a player-owned port story voyage that takes place in the Arc. When successfully completed, it rewards 2 story progress. This voyage can only be successfully completed once.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Story progress|quantity=2|rarity=Once|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports|date=11 December 2012}}
+** Added to game.
+}}

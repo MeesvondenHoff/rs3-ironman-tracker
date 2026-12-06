@@ -1,0 +1,110 @@
+# Orikalkum kiteshield + 1
+
+Bron: https://runescape.wiki/w/Orikalkum_kiteshield_%2B_1 (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37258836 · 2026-11-13
+
+{{Variant|max+=3}}
+{{Infobox Item
+|name = Orikalkum kiteshield + 1
+|image = 
+|release = 7 January 2019
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|tradeable = Yes
+|lendable = Yes
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|actions = Wear
+|value = 6668
+|destroy = Drop
+|kept = reclaimable
+|exchange = gemw
+|examine = An orikalkum kiteshield which has been upgraded once.
+|weight = 0.01
+|configname = orikalkum_kiteshield_upgrade_1
+|id = 46633
+}}
+
+An orikalkum kiteshield + 1 is tier 61 melee shield. It requires level 60 Defence to wear. It is an  orikalkum kiteshield that has been upgraded once.
+
+It can be made at a forge and anvil using 2 orikalkum bars and an  orikalkum kiteshield, requiring 1,120 progress to complete, granting a total of 700 Smithing experience. It can be upgraded to an  orikalkum kiteshield + 2 with another 4 bars.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|defence|60}}
+|class = melee
+|slot = off-hand
+|tier = 61
+|type = shield
+|armour = 232.8
+|life = 0
+|reductionlevel = 61
+|image = Orikalkum kiteshield + 1 equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = varies
+|ticksnote = See smithing page for details.
+|tool = Hammer
+|facility = Anvil
+|skill1 = Smithing
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 700.0
+|mat1 = Orikalkum bar
+|mat1qty = 2
+|mat2 = Orikalkum kiteshield
+|output1 = Orikalkum kiteshield + 1
+}}
+
+===Upgrades===
+{| class="wikitable text-align-center align-left-1"
+! Item
+! Tier
+! Armour
+! Bars
+! Cumulative bars
+|-
+| {{plink|Orikalkum kiteshield}} || 60 || 226.4 || 2 || 2
+|-
+| {{plink|Orikalkum kiteshield + 1}} || 61 || 232.8 || 2 || 4
+|-
+| {{plink|Orikalkum kiteshield + 2}} || 62 || 239.4 || 4 || 8
+|-
+| {{plink|Orikalkum kiteshield + 3}} || 63 || 246.0 || 8 || 16
+|}
+
+==Products==
+{{Uses material list}}
+
+==Item sources==
+{{Drop sources|Orikalkum kiteshield + 1}}
+
+==Disassembly==
+{{Disassembly research offcut and manufactured}}
+{{Disassembly
+|special=manufactured
+|alwaysgivesaspecialmaterial=
+|level=60
+|category = melee shield + 1
+}}
+
+==Update history==
+{{UH|
+* {{UL|update=Game Update: Mining & Smithing Changes|date=3 February 2020}}
+** Adjusted disassembly to give 4 materials per bar used in creating the item from scratch
+
+* {{UL|type=patch|update=Patch Notes (28 January 2019)|date=28 January 2019}}
+** Certain inventory models for some of the new Mining & Smithing armours have been tweaked slightly.
+
+* {{UL|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to game.
+}}
+
+{{Orikalkum equipment}}
+{{Melee shields}}

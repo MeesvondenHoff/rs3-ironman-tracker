@@ -1,0 +1,101 @@
+# Death ethereal legs
+
+Bron: https://runescape.wiki/w/Death_ethereal_legs (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37312653 · 2026-12-01
+Categorieën: Reclaimable from Diango, Items that contribute to a set bonus
+
+{{Infobox Item
+|version1 = backpack
+|version2 = worn
+|name = Death ethereal legs
+|image1 = 
+|image2 = 
+|release = 18 October 2014
+|update = Treasure Hunter – Rune Ethereals
+|members = No
+|quest = No
+|tradeable1 = Restricted
+|tradeable2 = No
+|stacksinbank = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|options1 = Wear, Combine, Use, Destroy, Examine
+|options2 = N/A
+|options_equipped1 = N/A
+|options_equipped2 = Remove, Examine
+|options_bank1 = Wear
+|options_bank2 = N/A
+|value = 0
+|convert = 5000
+|alchable = No
+|destroy = Are you sure you want to destroy this item? You can reclaim it from Diango in Draynor or via the bank interface.
+|kept = alwaysinclwild
+|examine = The legs of a death rune ethereal.
+|weight1 = 0
+|weight2 = -8
+|configname1 = trh33_ethereal_legs_death
+|id1 = 32354
+|configname2 = trh33_ethereal_legs_death_worn
+|id2 = 32580
+}}
+
+The death ethereal legs are part of the death ethereal outfit. They can be created from 3,600 rune ethereal fragments with level 80 Runecrafting and 20 Invention.
+
+They can be traded, but only for other rune ethereal outfit pieces.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = worn
+|tier = n/a
+|requirements = None
+|slot = legs
+|class = None
+|image = Death ethereal outfit equipped (male).png
+|altimage = Death ethereal outfit equipped (female).png
+}}
+
+==Set effects==
+{{Rune ethereal outfit set effects}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|discovery = Rune ethereal outfit piece
+|skill1 = Invention
+|skill1lvl = 20
+|skill1boostable = 
+|skill1exp = 1
+|skill2 = Runecrafting
+|skill2lvl = 80
+|skill2boostable = yes
+|skill2exp = 0
+|mat1 = Rune ethereal fragments
+|mat1qty = 3600
+|mat1cost = no
+|output1 = Death ethereal legs
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list|Death ethereal legs}}
+
+==Item sources==
+{{Drop sources|Death ethereal legs}}
+
+===Shop locations===
+{{Shop locations list|Death ethereal legs}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Treasure Hunter – Rune Ethereals|date=18 October 2014}}
+** Made available.
+
+* {{UL|type=hidden|update=Ironman & Drop Table Reworks|date=13 October 2014}}
+** Added to game cache.
+}}
+
+{{Rune ethereal outfits}}
+{{Weight}}

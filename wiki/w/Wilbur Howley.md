@@ -1,0 +1,26 @@
+# Wilbur Howley
+
+Bron: https://runescape.wiki/w/Wilbur_Howley (runescape.wiki, CC BY-NC-SA 3.0) · revisie 35593365 · 2021-10-08
+
+{{Infobox Character
+|name = Wilbur Howley
+|image = No
+|race = Unknown
+|gender = Male
+|status = Unknown
+|religion = 
+|faction = 
+|features = Author of Beneath the Waves
+}}
+Wilbur Howley is the author of Beneath the Waves.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=Beneath the Waves - By Wilbur Howley}} In the journal, he details his experiences of studying the mwanu in the Cursed Archipelago for months.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=There are creatures that dwell along the Cursed Archipelago. Monstrous things. Horrors born out of my deepest nightmares. Twisted and alien things. Like brutish apes whose fur has fallen off due some dread plague. I found them fascinating. [...] I studied them for weeks that blurred into months.}}
+
+One day, three mwanu, bewitched by the black stone they prayed to, headed into the sea and drowned.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=I saw them pray, if prayer it could be called, to the broken remains of what may once have been a shrine. A single object, black stone with great hands rising out of the ground, it was the centre of their half-remembered religion. Something about it both unnerved and enthralled me. It was as though the black stone was singing to me, but the sound was felt on my skin rather than heard. A siren song that whispered of the promise of salvation and immortality beneath the waves. Each note an invitation, a drowned promise. As I slept I heard its song in my dreams. They heard it too.}}{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=I watched as three of the creatures simply dropped their weapons and walked with dread purpose straight into the ocean. I watched as they refused to fight back against the waves. I cringed as they gasped for breath but let themselves drown. In horror I saw their heads disappear beneath the surface of the dark sea and I knew that they would not return. Oh, how I was wrong.}} Three days later, one of them returned, warped.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=Three days later, on a moonless night, the first one of them returned. She rose majestically out of the water, with purpose and a newfound clarity. She walked upright, not the hunched stance of the natives, a rekindled intelligence shone from her eyes. [...] Where once there were powerful, ape-like legs, now there emerged a mass of monstrous writhing tentacles.}} She preached to the mwanu.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=The creatures, these ape-like horrors, flocked to her, not in violence, but in awe. As they stood around her, she would preach to them. Preach to them in some alien tongue that they seemed to understand, if not speak themselves. At times, I felt she was preaching to me as well.}} Eventually, the other two drowned mwanu returned as well, each in a more twisted form than the last.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=[...] the oceans rippled and another creature began to rise. I was immediately filled with horror as this creature rose from the depths. Her face had gone. Instead a horrific gaping maw remained, a terrible mouth full of row upon row of misshapen teeth. [..] Though the two priests kept the horrors inline, either by their seductive words or simply by instilling in them a terrible, primal fear.}}{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=But still there were some of the horrors that could not hear. That began to retreat back to their caves and dens, escaping the dark sermons of these strange priestesses. So, once again, the waters provided a solution. What rose from the waters may have once resembled one of the horrors, but no longer. It was like some terrible spider, or crab, where the limbs were formed by twisting and stretching a horror's body across some alien frame. The spindly legs were all formed around one central mass. But rather than the abdomen of a spider, or the shell of a crab, all they formed around was one enormous eye.}} Between promises of knowledge, power and immortality, Wilbur Howley also became enthralled. He left his journal as a "map" to his location and headed into the ocean.{{CiteText |text=Blasphemous journal |author=Wilbur Howley |quote=Between the three of them, the horrors were corralled. Each of them whispered words from a dark and alien sermon. Each of them promised knowledge. Each of them promised power. Each of them promised immortality. All just beneath the waves. So, if you are looking for me, let this journal be a map. For I will join them in eternity. If you're looking for me, you just need the ocean guide you to me. I'll be waiting, beneath the waves.}}
+
+==Works==
+{{Worksby}}
+
+==Trivia==
+* Wilbur Howley is a reference to Wilbur Whateley, a character in {{WP|H. P. Lovecraft}}'s horror novella {{WP|The Dunwich Horror}}. This work is set in the {{WP|Cthulhu Mythos}}, a shared fictional universe which is the inspiration behind Xau-Tak, the entity associated with black stone.
+
+==References==
+{{Reflist}}

@@ -1,0 +1,238 @@
+# Wise Old Man/Tasks
+
+Bron: https://runescape.wiki/w/Wise_Old_Man/Tasks (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37138552 · 2026-08-04
+
+{{External|os=Wise Old Man tasks}}
+{{Infobox Lore activity
+|name = Wise Old Man tasks
+|image = Wise Old Man tasks.png
+|release = 6 June 2005
+|update = Seeds, Bankspace And Advisors
+|members = Yes
+}}
+The Wise Old Man in Draynor Village will assign various tasks on member worlds, and give small rewards in return. The tasks can only be offered before players become eligible to receive a Quest Cape.
+
+==Tasks==
+The tasks assigned fall into three categories. 
+
+There are 59 tasks in total that can be assigned, each of which is allotted an equal weight.{{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1202266972387520514|date=4 December 2019|archiveurl=https://web.archive.org/web/20191204164517/https://twitter.com/JagexAsh/status/1202266972387520514|archivedate=4 December 2019|quote=Each task has the same chance, assuming you've got the stats to make any items he's requesting (which you probably do). It's a list of about 59 entries.}} That said, the Wise Old Man will not request an item if the player lacks the skill to create it themselves.
+
+===Item delivery===
+The most common tasks are to fetch between 3 and 15 of one of the following items (this list may not be exhaustive). They can be brought in more than one load. The Wise Old Man will not accept bank notes, asking what use they would be to him. In addition, the Wise Old Man will only give tasks that match the player's current level. For example, he will not assign the player to fetch 15 anchovies if the player does not have level 15 Fishing.
+
+===Easy task===
+There are 34 easy item delivery tasks.
+
+{| class="wikitable"
+!colspan="9"|Items
+|-
+|{{plinkt|Anchovies}}
+!rowspan="12" style="padding:1px"|
+|{{plinkt|Beer}}
+!rowspan="12" style="padding:1px"|
+|{{plinkt|Beer glass}}
+|-
+|{{plinkt|Bones}}
+|{{plinkt|Bronze arrow}}
+|{{plinkt|Bronze bar}}
+|-
+|{{plinkt|Bronze dagger}}
+|{{plinkt|Bronze hatchet}}
+|{{plinkt|Bronze mace}}
+|-
+|{{plinkt|Bronze med helm}}
+|{{plinkt|Bronze spear}}
+|{{plinkt|Bronze sword}}
+|-
+|{{plinkt|Cadava berries}}
+|{{plinkt|Cooked chicken}}
+|{{plinkt|Cooked meat}}
+|-
+|{{plinkt|Copper ore}}
+|{{plinkt|Cowhide}}
+|{{plinkt|Egg}}
+|-
+|{{plinkt|Feather}}
+|{{plinkt|Iron bar}}
+|{{plinkt|Iron mace}}
+|-
+|{{plinkt|Iron ore}}
+|{{plinkt|Leather}}
+|{{plinkt|Leather gloves}}
+|-
+|{{plinkt|Logs}}
+|{{plinkt|Molten glass}}
+|{{plinkt|Raw potato}}
+|-
+|{{plinkt|Raw rat meat}}
+|{{plinkt|Rune essence}}{{Refn|group=e|Requires completion of Rune Mysteries.}}<br/>(pure accepted)
+|{{plinkt|Shrimps}}
+|-
+|{{plinkt|Silk}}
+|{{plinkt|Soft clay}}
+|{{plinkt|Tin ore}}
+|-
+|{{plinkt|Wheat}}
+|colspan="2"|
+|colspan="2"|
+|}
+{{Reflist|group=e}}
+
+===Hard task===
+There are 17 hard item delivery tasks.
+
+{| class="wikitable"
+!colspan="9"|Items
+|-
+|{{plinkt|Ball of wool}}
+!rowspan="12" style="padding:1px"|
+|{{plinkt|Bowstring}}
+!rowspan="12" style="padding:1px"|
+|{{plinkt|Bread}}
+|-
+|{{plinkt|Bronze arrowheads}}
+|{{plinkt|Bronze knife}}
+|{{plinkt|Bronze warhammer}}
+|-
+|{{plinkt|Bronze wire}}
+|{{plinkt|Headless shaft}}
+|{{plinkt|Iron arrowheads}}
+|-
+|{{plinkt|Iron knife}}
+|{{plinkt|Iron warhammer}}
+|{{plinkt|Leather boots}}
+|-
+|{{plinkt|Leather cowl}}
+|{{plinkt|Pie dish (unfired)}}
+|{{plinkt|Pot of flour}}
+|-
+|{{plinkt|Pot (unfired)}}
+|{{plinkt|Swamp paste}}
+|colspan="2"|
+|}
+
+===Letter delivery===
+Some tasks require the player to deliver a letter to one of the following NPCs. In these cases the recipient will reward the player, rather than the Wise Old Man. The player can read the letter before delivering it.
+
+* Abbot Langley in the Edgeville Monastery
+* Father Aereck of Lumbridge Church
+* Father Lawrence in Varrock
+* The High Priest of Entrana
+* The Oracle on Ice Mountain
+* Reldo, librarian of Varrock
+* Thurgo, south of Port Sarim
+
+===The thing under the bed===
+Finally the Wise Old Man will occasionally ask the player to investigate the thing under his bed; the player must then defeat it in combat.
+
+==Rewards==
+The task reward for killing the thing under the bed is 280-300 Constitution experience. Upon completing a delivery task, the player will receive a random reward from the lists below whereas completing an item task the player will receive either Prayer experience or a random reward from the lists below.
+
+{{Skill info
+|name = Killing the 'thing under the bed'
+|skill1name = Constitution
+|skill1lvl = 1
+|skill1exp = 280-300
+|type = Reward
+}}
+
+===Prayer experience===
+If a player has at least level 3 Prayer, they will be awarded Prayer experience 43.75% of the time. Players receive between 185-215 experience for an easy task and between 370-430 experience for a hard task.
+
+{{Skill info
+|version1 = Easy tasks
+|version2 = Hard tasks
+|name = Wise Old Man tasks
+|skill1name = Prayer
+|skill1lvl = 3
+|skill1exp1 = 185-215
+|skill1exp2 = 370-430
+|type = Reward
+}}
+
+===Coins===
+An easy task will reward 185-215 coins, and a hard task will award 990-1020. If the player has less than level 3 Prayer, the rate for coins is 9/16.
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Coins|quantity=180-220|rarity=2/16}}
+{{DropsLineReward|name=Coins|quantity=990-1020|rarity=2/16}}
+{{DropsTableBottom}}
+
+===Gems===
+The gem table is rolled 6.25% of the time.
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Uncut sapphire|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Uncut opal|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Uncut red topaz|quantity=1|rarity=2/25|citations={{CiteTwitter|author=Mod Ash|url=https://twitter.com/JagexAsh/status/1711293401956602053|date=9 October 2023|archiveurl=https://archive.ph/g0rJH|archivedate=9 October 2023|quote=I think he'd have a 2/25 chance of a red topaz from that task. Which isn't all that high. At the time when the tasks were written, those breakable gems didn't seem so desirable, tbh.}}}}
+{{DropsLineReward|name=Uncut emerald|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Uncut ruby|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Uncut jade|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Uncut diamond|quantity=1|rarity=Rare}}
+{{DropsTableBottom}}
+
+===Runes===
+The runes table is rolled 12.5% of the time. An easy task will reward up to 10 sets of runes, and a hard task will reward up to 25. A "set of runes" may consist of one of the following: 1 chaos, 1 nature, 1 law, 1 fire, 2 mind, 2 body, 2 earth, 2 water, 3 air runes. Each set is equally likely.
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Air rune|quantity=3-75|rarity=Common}}
+{{DropsLineReward|name=Water rune|quantity=2-50|rarity=Common}}
+{{DropsLineReward|name=Earth rune|quantity=2-50|rarity=Common}}
+{{DropsLineReward|name=Body rune|quantity=2-50|rarity=Common}}
+{{DropsLineReward|name=Mind rune|quantity=2-50|rarity=Common}}
+{{DropsLineReward|name=Fire rune|quantity=1-25|rarity=Common}}
+{{DropsLineReward|name=Law rune|quantity=1-25|rarity=Common}}
+{{DropsLineReward|name=Nature rune|quantity=1-25|rarity=Common}}
+{{DropsLineReward|name=Chaos rune|quantity=1-25|rarity=Common}}
+{{DropsTableBottom}}
+
+===Herbs===
+The herb table is rolled 12.5% of the time. An easy task will reward up to 3 herbs and a hard task will reward up to 10 herbs.
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Grimy guam|quantity=1-10 (noted)|rarity=Common}}
+{{DropsLineReward|name=Grimy marrentill|quantity=1-10 (noted)|rarity=Common}}
+{{DropsLineReward|name=Grimy tarromin|quantity=1-10 (noted)|rarity=Common}}
+{{DropsLineReward|name=Grimy ranarr|quantity=1-10 (noted)|rarity=Common}}
+{{DropsLineReward|name=Grimy harralander|quantity=1-10 (noted)|rarity=Common}}
+{{DropsTableBottom}}
+
+===Seeds===
+The seeds table is rolled 12.5% of the time.
+{{DropsTableHead|leagueRegion=Misthalin}}
+{{DropsLineReward|name=Potato seed|quantity=1-9|rarity=Common}}
+{{DropsLineReward|name=Onion seed|quantity=1-6|rarity=Common}}
+{{DropsLineReward|name=Tomato seed|quantity=1-4|rarity=Common}}
+{{DropsLineReward|name=Cabbage seed|quantity=1-3|rarity=Common}}
+{{DropsLineReward|name=Marigold seed|quantity=1-2|rarity=Common}}
+{{DropsLineReward|name=Yanillian seed|quantity=1-6|rarity=Uncommon}}
+{{DropsLineReward|name=Cactus seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Cadavaberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Hammerstone seed|quantity=1-9|rarity=Uncommon}}
+{{DropsLineReward|name=Jangerberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Barley seed|quantity=1-13|rarity=Uncommon}}
+{{DropsLineReward|name=Nasturtium seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Strawberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Jute seed|quantity=1-9|rarity=Uncommon}}
+{{DropsLineReward|name=Woad seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Guam seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Marrentill seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Tarromin seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Toadflax seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Harralander seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Watermelon seed|quantity=2|rarity=Uncommon}}
+{{DropsLineReward|name=Rosemary seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Krandorian seed|quantity=1-4|rarity=Uncommon}}
+{{DropsLineReward|name=Redberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Dwellberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Asgarnian seed|quantity=1-7|rarity=Uncommon}}
+{{DropsLineReward|name=Sweetcorn seed|quantity=2|rarity=Uncommon}}
+{{DropsLineReward|name=Whiteberry seed|quantity=1|rarity=Uncommon}}
+{{DropsLineReward|name=Wildblood seed|quantity=3|rarity=Uncommon}}
+{{DropsLineReward|name=Limpwurt seed|quantity=1|rarity=Rare}}
+{{DropsLineReward|name=Snape grass seed|quantity=1|rarity=Rare}}
+{{DropsTableBottom}}
+
+==Trivia==
+* When prayer experience is rewarded, the player is told to click the flashing prayer icon in their stats tab, even though the icon does not flash unless the player levels up. This is most likely due to a glitch.
+* He refers to bronze swords as "bronze shortswords". This is what they were called before an update and also in RuneScape Classic.
+* He gives runes as for rewards, despite claiming to be low on runes.
+
+==References==
+{{Reflist}}

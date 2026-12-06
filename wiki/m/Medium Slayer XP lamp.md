@@ -1,0 +1,50 @@
+# Medium Slayer XP lamp
+
+Bron: https://runescape.wiki/w/Medium_Slayer_XP_lamp (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37255565 · 2026-11-13
+
+{{Infobox Item
+|name = Medium Slayer XP lamp
+|image = 
+|release = 25 July 2016
+|update = The Arc & Uncharted Isles - Invention XP - Flourishing Fairy Outfit
+|members = Yes
+|quest = Spiritual Enlightenment (miniquest)
+|restriction = quest
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|options = Rub, Destroy
+|value = 1
+|alchable = No
+|destroy = If you destroy this item, you cannot reclaim it.
+|kept = always
+|store = 
+|examine = I wonder what happens if I rub it.
+|weight = 0.1
+|configname = elr1_lamp_medium_slayer
+|id = 37829
+|leagueRegion = Asgarnia
+}}
+
+A medium Slayer XP lamp is a reward for completing the Spiritual Enlightenment miniquest. When rubbed, it gives 50% more experience than a medium XP lamp (Slayer). It can also be purchased from the Hunter mark shop for 25 hunter marks.
+
+==Experience==
+The following is an XP table detailing the experience received from this lamp at various levels:
+{{LampXP|cols=3|multiplier=3}}
+
+==Shop locations==
+{{Shop locations list|Medium Slayer XP lamp}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Arc & Uncharted Isles - Invention XP - Flourishing Fairy Outfit|date=25 July 2016}}
+** Added to game.
+}}
+
+==Trivia==
+* The lamp bought from the hunter mark shop shows as a yellow colour instead of silver.
+
+{{Spiritual Enlightenment (miniquest)}}
+{{Quest experience lamps}}

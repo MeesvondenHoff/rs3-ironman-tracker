@@ -1,0 +1,35 @@
+# A Joint Acquisition (Tengu Archipelago) (The Assassin, The Convict)
+
+Bron: https://runescape.wiki/w/A_Joint_Acquisition_(Tengu_Archipelago)_(The_Assassin,_The_Convict) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36749095 · 2025-06-08
+
+{{Infobox POP Voyage
+|name = A Joint Acquisition
+|release = 7 January 2014
+|update = Player-Owned Ports - The Next Journey
+|type = resources
+|distance_req = 4100000
+|distance_gain = 80000
+|adventurers = The Assassin, The Convict
+|morale = 0
+|combat = 35625
+|seafaring = 0
+|speed = 3500
+|description = The Assassin and Convict report that a Gu of Tengu Archipelago is transporting a shipment of azure. Help the duo secure the resource.
+|id = 26123
+}}
+A Joint Acquisition is a player-owned port voyage that takes place in the Shield. When successfully completed, it rewards 720 azure and 6830 chimes.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Azure|quantity=720|rarity=Always|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsLineRW|name=Chimes (player-owned port)|quantity=6830|rarity=Always|raritynotes={{DropNote|name=success}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports - The Next Journey|date=7 January 2014}}
+** Added to game.
+}}

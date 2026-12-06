@@ -1,0 +1,55 @@
+# Polished giant bat wing
+
+Bron: https://runescape.wiki/w/Polished_giant_bat_wing (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37246145 · 2026-11-13
+Categorieën: Polished bones
+
+{{External|os}}
+{{Infobox Item
+|name = Polished giant bat wing
+|image = 
+|release = 10 April 2006
+|update = Rag and Bone Man
+|members = Yes
+|quest = Rag and Bone Man
+|restriction = quest
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|value = 1
+|destroy = Drop
+|kept = always
+|seller = No
+|examine = This belongs in a museum!
+|weight = 0.907
+|configname = rag_polished_giant_bat_bone
+|id = 7829
+}}
+
+The polished giant bat wing is given after polishing a giant bat wing by putting the bone in a pot of vinegar and boiling it next to the Odd Old Man with the pot boiler.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 20
+|facility = Pot boiler
+|skill = No
+|mat1 = Bone in vinegar (Giant bat wing)
+|mat1cost = no
+|output1 = Polished giant bat wing
+|output1cost = no
+}}
+
+==Disassembly==
+{{Disassembly
+|level=1
+|category=default
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Rag and Bone Man|date=10 April 2006}}
+** Added to game.
+}}
+
+{{Rag and Bone Man}}

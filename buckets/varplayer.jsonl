@@ -1,0 +1,42 @@
+{"content": "Adrenaline", "index": 679, "name": "SA_ENERGY", "page_name": "VarPlayer/SA ENERGY"}
+{"content": "Clock (interface)", "index": 11489, "name": "CLOCK_TIME_DATE_MINUTES", "page_name": "VarPlayer/CLOCK TIME DATE MINUTES"}
+{"content": "Cook's Assistant", "index": 2492, "name": "COOKQUEST", "page_name": "VarPlayer/COOKQUEST"}
+{"content": "Fenmoor Totems", "index": 13669, "name": "FENMOOR_TUTORIAL_STATE", "page_name": "VarPlayer/FENMOOR TUTORIAL STATE"}
+{"content": "Hairstyles", "index": 261, "name": "MTXMGT_HAIRSTYLE", "page_name": "VarPlayer/MTXMGT HAIRSTYLE"}
+{"content": "Halloween event", "index": 13726, "name": "HALLOWEEN26_PERM_1", "page_name": "VarPlayer/HALLOWEEN26 PERM 1"}
+{"content": "Halloween event", "index": 13727, "name": "HALLOWEEN26_PERM_2", "page_name": "VarPlayer/HALLOWEEN26 PERM 2"}
+{"content": "Halloween event", "index": 13727, "name": "HALLOWEEN_HUB_PERM_7", "page_name": "VarPlayer/HALLOWEEN HUB PERM 7"}
+{"content": "Interface", "index": 3814, "name": "TOPLEVEL_V2_SKINS_VARP", "page_name": "VarPlayer/TOPLEVEL V2 SKINS VARP"}
+{"content": "Interface", "index": 7624, "name": "TOPLEVEL_V2_TRANSPARENCY", "page_name": "VarPlayer/TOPLEVEL V2 TRANSPARENCY"}
+{"content": "Interface", "index": 94, "name": "XPDISPLAY_BASE_VAR", "page_name": "VarPlayer/XPDISPLAY BASE VAR"}
+{"content": "Jagex Moderator", "index": 10719, "name": "ROTTEN_POTATO_LAST_KNOWN_INV_LOCATION", "page_name": "VarPlayer/ROTTEN POTATO LAST KNOWN INV LOCATION"}
+{"content": "Life points", "index": 13655, "name": "LIFEPOINTS", "page_name": "VarPlayer/LIFEPOINTS"}
+{"content": "Life points", "index": 13656, "name": "MAXLIFEPOINTS", "page_name": "VarPlayer/MAXLIFEPOINTS"}
+{"content": "Nemi Forest", "index": 5781, "name": "RAID1_FOREST_PLAYER_PERM_VARP1", "page_name": "VarPlayer/RAID1 FOREST PLAYER PERM VARP1"}
+{"content": "Olaf's Quest", "index": 2419, "name": "OLAF_VAR", "page_name": "VarPlayer/OLAF VAR"}
+{"content": "One Small Favour", "index": 2673, "name": "FAVOUR_KEYRING", "page_name": "VarPlayer/FAVOUR KEYRING"}
+{"content": "Player-owned port", "index": 3439, "name": "POP_PORT_GOODS_1", "page_name": "VarPlayer/POP PORT GOODS 1"}
+{"content": "Player-owned port", "index": 3440, "name": "POP_PORT_GOODS_2", "page_name": "VarPlayer/POP PORT GOODS 2"}
+{"content": "Player-owned port", "index": 3441, "name": "POP_PORT_RESOURCE_1", "page_name": "VarPlayer/POP PORT RESOURCE 1"}
+{"content": "Player-owned port", "index": 3442, "name": "POP_PORT_RESOURCE_2", "page_name": "VarPlayer/POP PORT RESOURCE 2"}
+{"content": "Player-owned port", "index": 3443, "name": "POP_PORT_RESOURCE_3", "page_name": "VarPlayer/POP PORT RESOURCE 3"}
+{"content": "Player-owned port", "index": 3444, "name": "POP_PORT_RESOURCE_4", "page_name": "VarPlayer/POP PORT RESOURCE 4"}
+{"content": "Player-owned port", "index": 3445, "name": "POP_PORT_RESOURCE_5", "page_name": "VarPlayer/POP PORT RESOURCE 5"}
+{"content": "Player-owned port", "index": 3446, "name": "POP_PORT_RESOURCE_6", "page_name": "VarPlayer/POP PORT RESOURCE 6"}
+{"content": "Player-owned port", "index": 3447, "name": "POP_PORT_RESOURCE_7", "page_name": "VarPlayer/POP PORT RESOURCE 7"}
+{"content": "Player-owned port", "index": 4036, "name": "POP_ISLAND_TRACKER", "page_name": "VarPlayer/POP ISLAND TRACKER"}
+{"content": "Player-owned port", "index": 4038, "name": "POP_PORT_RESOURCE_8", "page_name": "VarPlayer/POP PORT RESOURCE 8"}
+{"content": "Player-owned port", "index": 4039, "name": "POP_PORT_RESOURCE_9", "page_name": "VarPlayer/POP PORT RESOURCE 9"}
+{"content": "Prayer points", "index": 3274, "name": "PRAYER_POINTS_VAR", "page_name": "VarPlayer/PRAYER POINTS VAR"}
+{"content": "Slayer", "index": 183, "name": "SLAYER_COUNT", "page_name": "VarPlayer/SLAYER COUNT"}
+{"content": "Slayer", "index": 185, "name": "SLAYER_TARGET", "page_name": "VarPlayer/SLAYER TARGET"}
+{"content": "Special moves", "index": 1787, "name": "LORE_SPELL_POINTS", "page_name": "VarPlayer/LORE SPELL POINTS"}
+{"content": "Stealing Creation", "index": 1606, "name": "SC_MAIN", "page_name": "VarPlayer/SC MAIN"}
+{"content": "Summoning familiars", "index": 5194, "name": "LORE_NPC_HEALTH", "page_name": "VarPlayer/LORE NPC HEALTH"}
+{"content": "The Fremennik Trials", "index": 2264, "name": "VIKINGNAME", "page_name": "VarPlayer/VIKINGNAME"}
+{"content": "The Giant Dwarf", "index": 2676, "name": "GIANTDWARF_MAIN", "page_name": "VarPlayer/GIANTDWARF MAIN"}
+{"content": "Thieving", "index": 12611, "name": "THIEVING_CONSECUTIVE_COUNT", "page_name": "VarPlayer/THIEVING CONSECUTIVE COUNT"}
+{"content": "Thieving", "index": 12612, "name": "THIEVING_CONSECUTIVE_NPC_UID", "page_name": "VarPlayer/THIEVING CONSECUTIVE NPC UID"}
+{"content": "Trinks", "index": 5788, "name": "RAID1_REPEATABLE_CONTENT", "page_name": "VarPlayer/RAID1 REPEATABLE CONTENT"}
+{"content": "Unlockable content", "index": 5050, "name": "MTXMGT_UNLOCK_BITSET_0", "page_name": "VarPlayer/MTXMGT UNLOCK BITSET 0"}
+{"content": "Voice of Seren", "index": 4783, "name": "ELFCITY_TEMP_2", "page_name": "VarPlayer/ELFCITY TEMP 2"}

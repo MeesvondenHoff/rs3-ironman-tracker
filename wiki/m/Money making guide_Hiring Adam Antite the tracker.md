@@ -1,0 +1,124 @@
+# Money making guide/Hiring Adam Antite the tracker
+
+Bron: https://runescape.wiki/w/Money_making_guide/Hiring_Adam_Antite_the_tracker (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37325187 · 2026-12-05
+Categorieën: MMG/Recurring, MMG/Combat
+
+{{Mmgtable recurring
+|Activity = Hiring Adam Antite the tracker
+|Image = 
+|Activity Time = 1
+|Recurrence Time = 6 hours
+|Skill = None
+|Item = None
+|Quest = None
+|Other = None
+|Other Benefits = None
+|Exclude = Yes
+|Input1 = Coins
+|Input1value = 1
+|Input1num = 318.96*100 
+|Output1         = Rooster (unchecked)
+|Output1num      = 109000/1001001
+|Output2         = Common brown rabbit (unchecked)
+|Output2num      = 105000/1001001
+|Output3         = Piscatorian cottontail rabbit (unchecked)
+|Output3num      = 100000/1001001
+|Output4         = Rellekkan cream rabbit (unchecked)
+|Output4num      = 100000/1001001
+|Output5         = Bull (unchecked)
+|Output5num      = 59000/1001001
+|Output6         = White ewe (unchecked)
+|Output6num      = 40000/1001001
+|Output7         = White ram (unchecked)
+|Output7num      = 40000/1001001
+|Output8         = Common white hen (unchecked)
+|Output8num      = 31000/1001001
+|Output9         = Bandosian bantam hen (unchecked)
+|Output9num      = 26000/1001001
+|Output10        = Oomlie hen (unchecked)
+|Output10num     = 26000/1001001
+|Output11        = Varrockian red hen (unchecked)
+|Output11num     = 26000/1001001
+|Output12        = Grey chinchompa (unchecked)
+|Output12num     = 20000/1001001
+|Output13        = Kandarin cow (unchecked)
+|Output13num     = 18500/1001001
+|Output14        = Black ewe (unchecked)
+|Output14num     = 18000/1001001
+|Output15        = Black ram (unchecked)
+|Output15num     = 18000/1001001
+|Output16        = Chocolate cow (unchecked)
+|Output16num     = 13500/1001001
+|Output17        = Strawberry cow (unchecked)
+|Output17num     = 13500/1001001
+|Output18        = Vanilla cow (unchecked)
+|Output18num     = 13500/1001001
+|Output19        = Azure chinchompa (unchecked)
+|Output19num     = 10000/1001001
+|Output20        = Carnivorous chinchompa (unchecked)
+|Output20num     = 10000/1001001
+|Output21        = Cobalt chinchompa (unchecked)
+|Output21num     = 10000/1001001
+|Output22        = Crimson chinchompa (unchecked)
+|Output22num     = 10000/1001001
+|Output23        = Viridian chinchompa (unchecked)
+|Output23num     = 10000/1001001
+|Output24        = Zombie spider egg (unchecked)
+|Output24num     = 10000/1001001
+|Output25        = Fever spider egg (unchecked)
+|Output25num     = 10000/1001001
+|Output26        = Giant spider egg (unchecked)
+|Output26num     = 10000/1001001
+|Output27        = Ice spider egg (unchecked)
+|Output27num     = 10000/1001001
+|Output28        = Night spider egg (unchecked)
+|Output28num     = 10000/1001001
+|Output29        = Spider egg (unchecked)
+|Output29num     = 10000/1001001
+|Output30        = Fallfaced ewe (unchecked)
+|Output30num     = 8000/1001001
+|Output31        = Fallfaced ram (unchecked)
+|Output31num     = 8000/1001001
+|Output32        = Springsheared ewe (unchecked)
+|Output32num     = 8000/1001001
+|Output33        = Springsheared ram (unchecked)
+|Output33num     = 8000/1001001
+|Output34        = Summerdown ewe (unchecked)
+|Output34num     = 8000/1001001
+|Output35        = Summerdown ram (unchecked)
+|Output35num     = 8000/1001001
+|Output36        = Winterwold ewe (unchecked)
+|Output36num     = 8000/1001001
+|Output37        = Winterwold ram (unchecked)
+|Output37num     = 8000/1001001
+|Output38        = Fremennik yak (unchecked)
+|Output38num     = 7500/1001001
+|Output39        = Spirit yak (unchecked)
+|Output39num     = 7500/1001001
+|Output40        = Crystal chinchompa (unchecked)
+|Output40num     = 5000/1001001
+|Output41        = Arcspore zygomite (unchecked)
+|Output41num     = 5000/1001001
+|Output42        = Daemoncap zygomite (unchecked)
+|Output42num     = 5000/1001001
+|Output43        = Gloomshroom zygomite (unchecked)
+|Output43num     = 5000/1001001
+|Output44        = Zanarian zygomite (unchecked)
+|Output44num     = 5000/1001001
+|Output45        = Green dragon egg (unchecked)
+|Output45num     = 3200/1001001
+|Output46        = Blue dragon egg (unchecked)
+|Output46num     = 2600/1001001
+|Output47        = Red dragon egg (unchecked)
+|Output47num     = 2200/1001001
+|Output48        = Black dragon egg (unchecked)
+|Output48num     = 2000/1001001
+|Location = {{NPC map|npcname = Adam Antite|npcid = 8944|mapID = 28|plane = 0|x = 2656|y = 3358}}
+|Category = Collecting
+|Intensity = Low
+|Members = Yes
+|Details = 
+Adam Antite is a trapper farmhand who can be sent to retrieve a random unchecked animal for the player. He can be hired for 5,000 beans and requires a payment of 100 beans per usage - {{Coins|{{fe|{{GEP|Chicken egg (unchecked)}}/25 round 2}}*100}}. After purchase, he can be found inside the farm house. He can be sent off for a retrieval every 6 hours.
+
+Overall sending Adam away is breakeven and can be a useful way of completing the Animal breeding log for Ironman or players not wanting to buy unchecked animals through the GE/other players.
+}}

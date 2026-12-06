@@ -1,0 +1,37 @@
+# Runecrafting skillcape (shop)
+
+Bron: https://runescape.wiki/w/Runecrafting_skillcape_(shop) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37120571 · 2026-07-25
+
+{{Infobox Shop
+|name = Runecrafting skillcape
+|image = File:Runecrafting skillcape (shop).png 
+|release = 5 April 2011
+|update = Livid Farm
+|members = Yes
+|location = Runecrafting Guild
+|leagueRegion = Misthalin
+|owner = Larriar
+|type = skillcape
+|icon = No
+|map = {{NPC map|npcname=Larriar|npcid=13632|mapID=109|plane=0|x=1693|y=5464}}
+}}
+Runecrafting skillcape is a shop run by Larriar, who is inside the Runecrafting Guild at the top of the Wizards' Tower.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Runecrafting cape;Runecrafting hood|sell=99000|stock=Infinite|buy=N/A|gemw=No}}
+{{StoreLine|name=Runecrafting cape (t);Runecrafting hood|sell=99000|stock=Infinite|buy=N/A|gemw=No}}
+{{StoreLine|name=Runecrafting master cape|sell=120000|stock=Infinite|buy=N/A|gemw=No}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=This Week In RuneScape: Ninja Strike 27 - Autumn Strike|date=4 October 2021}}
+** Master Firemaking, Fletching, Thieving, Ranged, RuneCrafting and Magic Capes can also now be bought from their respective Skill Masters' stores.
+
+* {{UL|type=update|update=Livid Farm|date=4 April 2011}}
+** Added to game.
+}}
+
+{{Misthalin shops}}
+{{Runecrafting Guild}}

@@ -1,0 +1,1006 @@
+{"load_data": ["Module:Abilities/data", "Module:NPC races", "Module:NPC races/Slayer", "Module:Prayers/data", "Module:Weakness clickpic/data"], "page_name": "Module:Infobox Monster", "require": ["Module:Addcommas", "Module:Attack speed bar", "Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Slayer assignments", "Module:Slayer assignments/disambig", "Module:Yesno"]}
+{"load_data": ["Module:Abilities/data", "Module:NPC races", "Module:NPC races/Slayer", "Module:Prayers/data", "Module:Weakness clickpic/data"], "page_name": "Module:Infobox Monster/sandbox", "require": ["Module:Addcommas", "Module:Attack speed bar", "Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Slayer assignments", "Module:Slayer assignments/disambig", "Module:Yesno"]}
+{"load_data": ["Module:Abilities/data", "Module:NPC races", "Module:NPC races/Slayer", "Module:Prayers/data", "Module:Weakness clickpic/data"], "page_name": "Module:Sandbox/User:CephHunter/Infobox Monster", "require": ["Module:Array", "Module:Attack speed bar", "Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Slayer assignments", "Module:Slayer assignments/disambig", "Module:Yesno"]}
+{"load_data": ["Module:Abilities/data", "Module:Spells/data"], "page_name": "Module:Ability rotation", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Abilities/data"], "page_name": "Module:Ability clickpic", "require": ["Module:Array"]}
+{"load_data": ["Module:Animal species data/data"], "page_name": "Module:Animal species data", "require": ["libraryUtil"]}
+{"load_data": ["Module:Animal species data/data"], "page_name": "Module:Infobox Animal", "require": ["Module:Addcommas", "Module:Currencies", "Module:Infobox", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno", "libraryUtil", "strict"]}
+{"load_data": ["Module:Archaeology Data"], "page_name": "Module:Archaeology rate calculator", "require": ["Module:Experience"]}
+{"load_data": ["Module:Augmented skilling xp/data"], "page_name": "Module:Augmented skilling xp", "require": ["Module:Addcommas"]}
+{"load_data": ["Module:Brackets/data"], "page_name": "Module:Brackets"}
+{"load_data": ["Module:Catalyst League/Tasks/completion.json", "Module:DropsLine/itemData.json", "Module:Equilibrium League/Tasks/completion.json", "Module:Exchange/Abyssal whip/annotations.json", "Module:GEHighAlchs/data.json", "Module:GEIDs/data.json", "Module:GELimits/data.json", "Module:GELowAlchs/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEPricesByIDs/data.json", "Module:GEPricesFSW/data.json", "Module:GEValues/data.json", "Module:GEVolumes/data.json", "Module:GEVolumesFSW/data.json", "Module:LastPrices/data.json", "Module:LastPricesFSW/data.json", "Module:Map coordinates/transform-data.json", "Module:Music table/sort keys.json", "Module:QuestDetails/LeagueRegions.json", "Module:RF2026/terms.json", "Module:Sandbox/User:Artoire/1.json", "Module:Sandbox/User:MrDew/TestStuff/stuff.json", "Module:Sandbox/User:Nayfaan/data.json"], "page_name": "Module:DataLoader"}
+{"load_data": ["Module:Catalyst League/Tasks/completion.json"], "page_name": "Module:CLTaskRow"}
+{"load_data": ["Module:Catalyst League/Tasks/completion.json"], "page_name": "Module:LeagueTaskRow"}
+{"load_data": ["Module:Catalyst League/Tasks/completion.json"], "page_name": "Module:Sandbox/User:Bicep/TaskRow"}
+{"load_data": ["Module:CiteGodLetter/data", "Module:CitePostbag/data"], "page_name": "Module:References", "require": ["Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:CiteGodLetter/data", "Module:CitePostbag/data"], "page_name": "Module:References/sandbox", "require": ["Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:CiteGodLetter/data", "Module:CitePostbag/data"], "page_name": "Module:Sandbox/User:Ironclod MkV/luaregex", "require": ["Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:CiteGodLetter/data", "Module:CitePostbag/data"], "page_name": "Module:Sandbox/User:ThetaZero/Lua/Module1", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:CitePodcast/data"], "page_name": "Module:CitePodcast", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Clue solution/data"], "page_name": "Module:Clue solution", "require": ["Module:Mainonly", "Module:Map", "Module:Mw.html extension", "Module:Plink"]}
+{"load_data": ["Module:Clue solution/data"], "page_name": "Module:Clue solution/Sandbox", "require": ["Module:Mainonly", "Module:Map", "Module:Mw.html extension", "Module:Plink"]}
+{"load_data": ["Module:Collections table/data"], "page_name": "Module:Collections table/sandbox", "require": ["Module:Addcommas", "Module:Currency short", "Module:Exchange", "Module:Skill clickpic"]}
+{"load_data": ["Module:Collections table/data"], "page_name": "Module:Infobox Artefact/sandbox", "require": ["Module:Array", "Module:Infobox", "Module:Mainonly", "strict"]}
+{"load_data": ["Module:Component costs/data", "Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly material calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Component costs", "require": ["Module:Arguments", "Module:Break Isolation", "Module:Calcvalue", "Module:Currency", "Module:PriceUtil", "Module:Store price"]}
+{"load_data": ["Module:Component costs/data"], "page_name": "Module:Component costs/desc", "require": ["Module:Component costs", "Module:Currency", "Module:Plink"]}
+{"load_data": ["Module:Construction contracts/data", "Module:GEPrices/data.json"], "page_name": "Module:Construction contracts", "require": ["Module:Currency short"]}
+{"load_data": ["Module:Cooking urn/Data", "Module:Divination urn/Data", "Module:Fishing urn/Data", "Module:Hunter urn/Data", "Module:Mining urn/Beta", "Module:Mining urn/Data", "Module:Runecrafting urn/Data", "Module:Sandbox/User:Betsan/Beta smelting data", "Module:Smelting urn/Data", "Module:Woodcutting urn/Data"], "page_name": "Module:Sandbox/User:Betsan", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Cooking urn/Data", "Module:Divination urn/Data", "Module:Fishing urn/Data", "Module:Hunter urn/Data", "Module:Mining urn/Data", "Module:Runecrafting urn/Data", "Module:Smelting urn/Data", "Module:Smithing urn/Data", "Module:Woodcutting urn/Data"], "page_name": "Module:Urn table", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Round"]}
+{"load_data": ["Module:Currency Image/data"], "page_name": "Module:Currencies", "require": ["Module:Currency Image"]}
+{"load_data": ["Module:Currency Image/data"], "page_name": "Module:Currency Image", "require": ["libraryUtil"]}
+{"load_data": ["Module:Data/%", "Module:Schema/%"], "page_name": "Module:DataAggregation", "require": ["Module:Addcommas"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:Disassembly material calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Disassembly material calculator", "require": ["Module:Addcommas", "Module:Coins", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:Disassembly material calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Disassembly material calculator/sandbox", "require": ["Module:Addcommas", "Module:Coins", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:Disassembly material calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Sandbox/Mejrs/Component cost", "require": ["Module:Addcommas", "Module:Coins", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:Disassembly material calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Kollybot/Effective Disassembly", "require": ["Module:Addcommas", "Module:Coins", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/matinfo", "Module:Disassemble/mats", "Module:Disassembly material calculator/data"], "page_name": "Module:Disassemble", "require": ["Module:Calcvalue formatter", "Module:ExchangeLite", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Tooltip", "Module:User error", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/mats", "Module:Disassembly category calculator/data"], "page_name": "Module:Sandbox/User:Gaz Lloyd/inv", "require": ["Module:Coins", "Module:ExchangeLite"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/mats", "Module:Disassembly material calculator/data"], "page_name": "Module:Disassemble/categories", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/mats", "Module:Disassembly material calculator/data"], "page_name": "Module:Disassemble/sandbox", "require": ["Module:ExchangeLite", "Module:Infobox", "Module:Mainonly", "Module:Tooltip", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/mats", "Module:Disassembly material calculator/data"], "page_name": "Module:Sandbox/User:Riblet15/Disassemble", "require": ["Module:ExchangeLite", "Module:Infobox", "Module:Mainonly", "Module:Tooltip", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassemble/mats"], "page_name": "Module:Sandbox/User:Fearthe1337/Smithvention", "require": ["Module:Addcommas"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassembly category calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Disassembly junk calculator", "require": ["Module:Addcommas", "Module:Currency", "Module:Mw.html extension", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassembly category calculator/data"], "page_name": "Module:Disassembly category calculator", "require": ["Module:Addcommas", "Module:Coins", "Module:ExchangeLite", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/data", "Module:Disassembly material calculator/data"], "page_name": "Module:Sandbox/User:Gaz Lloyd/Disassembly experience calculator", "require": ["Module:Component costs", "Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:Disassemble/data"], "page_name": "Module:Disassemble/list"}
+{"load_data": ["Module:Disassemble/matinfo"], "page_name": "Module:Disassembly material calculator/data"}
+{"load_data": ["Module:Disassemble/matinfo"], "page_name": "Module:Disassembly material calculator/data/sandbox"}
+{"load_data": ["Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:GEIDs/data.json", "Module:GELimits/data.json", "Module:GEVolumes/data.json", "Module:Sandbox/User:Nayfaan/data.json"], "page_name": "Module:Sandbox/User:Nayfaan/Disassembly material calculator new", "require": ["Module:Calcvalue formatter", "Module:Component costs", "Module:Currency", "Module:Disassemble/categories", "Module:Mw.html extension", "Module:Smuggler price", "Module:Store price", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Disassembly category calculator/data", "Module:GELimits/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Disassembly material calculator new", "require": ["Module:Calcvalue formatter", "Module:Component costs", "Module:Currency", "Module:Disassemble/categories", "Module:Mw.html extension", "Module:Smuggler price", "Module:Store price", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Disassembly material calculator/data", "Module:Skill calc/Archaeology/data"], "page_name": "Module:Sandbox/User:Crazyspade101", "require": ["Module:Addcommas", "Module:Array", "Module:Currency", "Module:Exchange", "Module:TableTools"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:Perk suggestions", "require": ["Module:Component costs", "Module:Currency", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:Perk suggestions/sandbox", "require": ["Module:Calcvalue", "Module:Component costs", "Module:Currency", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:Sandbox/Lua/User:ThetaZero", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats", "Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:Sandbox/User:Gaz Lloyd/Perk suggestions", "require": ["Module:Component costs", "Module:Currency", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"load_data": ["Module:Disassemble/mats"], "page_name": "Module:Calcvalue formatter", "require": ["Module:TemplateUtil"]}
+{"load_data": ["Module:Disassemble/mats"], "page_name": "Module:Component costs/perkcalc", "require": ["Module:Component costs"]}
+{"load_data": ["Module:Effigies/data"], "page_name": "Module:Effigies", "require": ["Module:Addcommas", "Module:Experience", "Module:Yesno"]}
+{"load_data": ["Module:Equilibrium League/Tasks/completion.json"], "page_name": "Module:ELTaskRow", "require": ["Module:ELTasks"]}
+{"load_data": ["Module:Equilibrium League/Tasks/completion.json"], "page_name": "Module:ELTaskRow/Sandbox", "require": ["strict"]}
+{"load_data": ["Module:Equilibrium League/Tasks/completion.json"], "page_name": "Module:ELTasks", "require": ["Module:Mw.html extension", "strict"]}
+{"load_data": ["Module:Exchange/%", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:UberHarm", "require": ["Module:Addcommas", "Module:Exchange", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Exchange", "require": ["Module:Addcommas", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:ExchangeDefault", "require": ["Module:Exchange", "Module:ExchangeData", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:ExchangeFSW", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:GETable", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:Exchange", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/Sevto/exchange", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:ExchangeDefault", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:Doktor/Mining", "require": ["Module:Currency", "Module:ExchangeLite", "Module:Skill clickpic"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:Doktor/Smithing", "require": ["Module:Currency"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:ExE Boss/Module:Exchange", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:Qing", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:ExchangeDefault", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:Qing/ExchangeInv", "require": ["Module:Addcommas", "Module:ChangePerDay", "Module:ExchangeDefault", "Module:Number", "Module:TimeAgo", "Module:Yesno"]}
+{"load_data": ["Module:Exchange/%"], "page_name": "Module:Sandbox/User:Vipperscolt"}
+{"load_data": ["Module:Experience/data", "Module:Experience/dataunr", "Module:Experience/elitedata", "Module:Experience/elitedataunr"], "page_name": "Module:Experience", "require": ["Module:Addcommas", "Module:Yesno"]}
+{"load_data": ["Module:Experience/data", "Module:Silverhawks/data"], "page_name": "Module:Silverhawks", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency short", "Module:ExchangeLite", "strict"]}
+{"load_data": ["Module:Experience/dataunr", "Module:Experience/elitedataunr"], "page_name": "Module:Chart data/xp chart", "require": ["Module:Chart data"]}
+{"load_data": ["Module:Family tree/data"], "page_name": "Module:Family tree"}
+{"load_data": ["Module:Farm Data"], "page_name": "Module:Farming rate calculator", "require": ["Module:Currency", "Module:ExchangeLite", "Module:Experience"]}
+{"load_data": ["Module:Fishing chance calculator/data", "Module:GEPrices/data.json"], "page_name": "Module:Fishing chance calculator", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GEIDs/data.json", "Module:GELimits/data.json", "Module:GELowAlchs/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEValues/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Oo00oo00oO/profitable3"}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GEIDs/data.json", "Module:GELimits/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json", "Module:LastPrices/data.json"], "page_name": "Module:Sandbox/User:Oo00oo00oO/shops", "require": ["Module:DPLlua", "Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GEIDs/data.json", "Module:GEPrices/data.json", "Module:GEValues/data.json"], "page_name": "Module:Sandbox/User:Lev97/1"}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GELimits/data.json", "Module:GELowAlchs/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Profitable alchemy", "require": ["Module:Yesno"]}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GELimits/data.json", "Module:GELowAlchs/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Oo00oo00oO/profitable2", "require": ["Module:Sandbox/User:Oo00oo00oO/conditionalWikiTable", "Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GELimits/data.json", "Module:GELowAlchs/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Purple Nerd", "require": ["Module:Yesno"]}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GELimits/data.json", "Module:GEMembers/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:52584x"}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Devilchat"}
+{"load_data": ["Module:GEHighAlchs/data.json", "Module:GEPrices/data.json"], "page_name": "Module:DropsLine", "require": ["Module:Array", "Module:Coins image", "Module:Currency Image", "Module:Exchange", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Round", "Module:Yesno"]}
+{"load_data": ["Module:GEIDs/data.json"], "page_name": "Module:ExchangeData", "require": ["Module:Exchange"]}
+{"load_data": ["Module:GELimits/data.json", "Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Tinwerume/trainingOpt", "require": ["Module:Arguments", "Module:Experience", "Module:Skill calc/recipeUtils"]}
+{"load_data": ["Module:GELimits/data.json", "Module:GEPrices/data.json"], "page_name": "Module:Mushy Magnolia value", "require": ["Module:Currency", "Module:Mw.html extension", "Module:Plink"]}
+{"load_data": ["Module:GELimits/data.json"], "page_name": "Module:GELimits"}
+{"load_data": ["Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:ExchangeLite"}
+{"load_data": ["Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Mmgtable", "require": ["Module:Calcvalue formatter json", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Crolut/test1", "require": ["Module:Calcvalue formatter json", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Icejash18/Test3", "require": ["Module:Calcvalue formatter json", "Module:Clean image", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:GEVolumes/data.json"], "page_name": "Module:Sandbox/User:Varied2350/Responsive MMG/Mmgtable", "require": ["Module:Calcvalue formatter json", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:Potion price/data"], "page_name": "Module:Potion price", "require": ["Module:Number", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:Sandbox/User:Lapis/Porter/data"], "page_name": "Module:Sandbox/User:Lapis/Porter"}
+{"load_data": ["Module:GEPrices/data.json", "Module:Sandbox/User:Rseding91/Tree cost calculator/data"], "page_name": "Module:Sandbox/User:Rseding91/Tree cost calculator", "require": ["Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:SkillUtils/HatchetData", "Module:SkillUtils/TreeData"], "page_name": "Module:Woodcutting chance calculator", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Round", "Module:SkillUtils", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:Thieving chance calculator/data"], "page_name": "Module:Thieving chance calculator", "require": ["Module:Average drop value", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:SkillUtils", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json", "Module:Woodcutting chance calculator/sandbox/data"], "page_name": "Module:Woodcutting chance calculator/sandbox", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Archaeology calculator materials data"}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Average drop value/sandbox", "require": ["Module:Array", "Module:Currency", "Module:DPLlua"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Bakriminel bolts profit calculator", "require": ["Module:Currency", "Module:Mw.html extension", "Module:TableTools"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Calculator/Divination/Transmutation", "require": ["Module:Clean image", "Module:Currency", "Module:Mw.html extension"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:GEMW/Most expensive", "require": ["Module:Array", "Module:Coins", "Module:ExchangeData", "Module:GETable"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:GEMinMax", "require": ["Module:Currency"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Lantadyme incense calculator", "require": ["Module:Currency", "Module:Potion price"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Multiple runes", "require": ["Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Porter calc", "require": ["Module:Coins", "Module:Mw.html extension", "Module:Porter items/data"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Rotations/Thalmund", "require": ["Module:Array", "Module:Calcvalue", "Module:Mw.html extension", "Module:Purge", "Module:Rotations/Thalmund/data", "Module:StoreLine", "Module:StoreTableHead"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Rune Goldberg Machine prediction", "require": ["Module:Currency", "Module:Mw.html extension", "Module:Purge", "Module:Rotations/RsRandom"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Rune Goldberg Machine/prices"}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Ajmalloc/Rune Goldberg Machine prices", "require": ["Module:Item Price"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Coledude0", "require": ["Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Elessar2/Test"}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:F0r F0x Sake/calctest", "require": ["Module:Currency", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Gaz Lloyd/exherbs", "require": ["Module:Currency", "Module:Yesno"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Robert571/RC calc", "require": ["Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Sandbox/User:Robert571/UsageCost", "require": ["Module:Array", "Module:Calcvalue", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Plink", "Module:TableTools", "Module:Tables", "Module:UsageCost/data", "strict"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:Summoning pouches row", "require": ["Module:Currency", "Module:Mw.html extension", "Module:Plink"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:UsageCost", "require": ["Module:Array", "Module:Calcvalue", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Plink", "Module:Pop resource cost", "Module:TableTools", "Module:Tables", "Module:UsageCost/data", "strict"]}
+{"load_data": ["Module:GEPrices/data.json"], "page_name": "Module:UsageCost/sandbox", "require": ["Module:Array", "Module:Calcvalue", "Module:Currency", "Module:Mainonly", "Module:Mw.html extension", "Module:Number", "Module:Paramtest", "Module:Plink", "Module:TableTools", "Module:Tables", "Module:UsageCost/data", "strict"]}
+{"load_data": ["Module:GEVolumes/data.json"], "page_name": "Module:GEMW/Most traded", "require": ["Module:GETable"]}
+{"load_data": ["Module:Get drop info/rewards"], "page_name": "Module:Get drop info", "require": ["Module:Currency Image", "Module:LeagueRegion", "Module:Paramtest", "Module:Purge", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Get drop info/rewards"], "page_name": "Module:Get drop info/Sandbox", "require": ["Module:Currency Image", "Module:Paramtest", "Module:Purge", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Globals/data", "Module:User stats/data"], "page_name": "Module:Sandbox/User:Sparta142/Tears of Guthix", "require": ["Module:Arguments", "Module:Experience", "Module:Hiscores", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Globals/data"], "page_name": "Module:Globals", "require": ["Module:Arguments", "Module:Utils", "strict"]}
+{"load_data": ["Module:Globals/data"], "page_name": "Module:Sandbox/User:Onyxsink/pvm/data", "require": ["Module:Component costs", "Module:ExchangeLite", "Module:Paramtest", "Module:Sandbox/User:Onyxsink/pvm/perks"]}
+{"load_data": ["Module:Hotspot artefacts/otheruses", "Module:Hotspot artefacts/research"], "page_name": "Module:Hotspot artefacts", "require": ["Module:Mw.html extension", "Module:Yesno", "strict"]}
+{"load_data": ["Module:IPA symbol/data"], "page_name": "Module:IPA symbol", "require": ["Module:Category handler", "Module:Yesno"]}
+{"load_data": ["Module:IPAc-en/data"], "page_name": "Module:IPAc-en", "require": ["Module:Category handler"]}
+{"load_data": ["Module:IPAc-en/phonemes", "Module:IPAc-en/pronunciation"], "page_name": "Module:IPAc-en/documentation"}
+{"load_data": ["Module:Infobox Blueprint/data"], "page_name": "Module:Infobox Blueprint details", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Skill clickpic"]}
+{"load_data": ["Module:Infobox Blueprint/data"], "page_name": "Module:Infobox Blueprint", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"load_data": ["Module:Infobox Blueprint/data"], "page_name": "Module:Sandbox/User:CephHunter/Infobox Blueprint details", "require": ["Module:Sandbox/User:CephHunter/Infobox", "Module:Skill clickpic"]}
+{"load_data": ["Module:Infobox Blueprint/data"], "page_name": "Module:Sandbox/User:CephHunter/Infobox Blueprint", "require": ["Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Infobox Recipe", "require": ["Module:Achievement description", "Module:Addcommas", "Module:Array", "Module:Calcvalue formatter", "Module:Coins", "Module:Coins image", "Module:Component costs", "Module:Currencies", "Module:Edit button", "Module:ExchangeLite", "Module:Mainonly", "Module:Paramtest", "Module:Plink", "Module:Pop resource cost", "Module:Skill clickpic", "Module:Smuggler price", "Module:Store price", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Infobox Recipe/sandbox", "require": ["Module:Achievement description", "Module:Addcommas", "Module:Array", "Module:Calcvalue formatter", "Module:Coins", "Module:Coins image", "Module:Component costs", "Module:Currencies", "Module:Edit button", "Module:ExchangeLite", "Module:Mainonly", "Module:Paramtest", "Module:Plink", "Module:Skill clickpic", "Module:Smuggler price", "Module:Store price", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Production output list", "require": ["Module:Addcommas", "Module:Array", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Production output list/sandbox", "require": ["Module:Addcommas", "Module:Array", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Uses material list", "require": ["Module:Addcommas", "Module:Array", "Module:Exchange", "Module:ExchangeLite", "Module:Paramtest", "Module:Plink", "Module:Purge", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Recipe/data"], "page_name": "Module:Uses material list/sandbox", "require": ["Module:Addcommas", "Module:Array", "Module:ExchangeLite", "Module:Paramtest", "Module:Plink", "Module:Purge", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Infobox Research/data"], "page_name": "Module:Infobox Research details", "require": ["Module:Addcommas", "Module:Array", "Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Skill clickpic", "Module:Yesno"]}
+{"load_data": ["Module:Infobox Research/data"], "page_name": "Module:Infobox Research", "require": ["Module:Addcommas", "Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"load_data": ["Module:JackOfTrades/data"], "page_name": "Module:JackOfTrades", "require": ["Module:Addcommas", "Module:Experience", "Module:Yesno"]}
+{"load_data": ["Module:Lamp/data", "Module:Necromancy/rituals/data", "Module:Sandbox/User:Hoppingmad9/Necromancy/rituals/disturbance data"], "page_name": "Module:Sandbox/User:Hoppingmad9/Necromancy/rituals/calculator", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Math/ulp"]}
+{"load_data": ["Module:Lamp/data", "Module:Necromancy/rituals/data"], "page_name": "Module:Necromancy/rituals/calculator", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Math/ulp"]}
+{"load_data": ["Module:Lamp/data", "Module:Necromancy/rituals/data"], "page_name": "Module:Sandbox/User:Snoozbuster/Necromancy/rituals/calculator", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Math/ulp"]}
+{"load_data": ["Module:Lamp/data", "Module:Necromancy/rituals/data"], "page_name": "Module:User/Patrik.belgian/RitualCalc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Math/ulp"]}
+{"load_data": ["Module:Lamp/data"], "page_name": "Module:Archaeology collection costs", "require": ["Module:Currency", "Module:Exchange", "Module:Mw.html extension", "strict"]}
+{"load_data": ["Module:Lamp/data"], "page_name": "Module:Lamp", "require": ["Module:Addcommas", "Module:Arguments", "Module:Experience", "Module:Tables", "strict"]}
+{"load_data": ["Module:Lamp/data"], "page_name": "Module:Pylon battery"}
+{"load_data": ["Module:MS Data", "Module:Protean Data", "Module:Silverhawks/data"], "page_name": "Module:Oddment calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Experience", "Module:Globals", "Module:Hiscores", "Module:Lamp", "Module:Oddment calc/data", "Module:Star", "Module:Tables", "strict"]}
+{"load_data": ["Module:MS Data"], "page_name": "Module:Calculator/Smithing/Smelting levelling", "require": ["Module:Currency", "Module:Experience", "Module:Mw.html extension", "Module:Plink", "Module:Round"]}
+{"load_data": ["Module:MS Data"], "page_name": "Module:MS Tables"}
+{"load_data": ["Module:MS Data"], "page_name": "Module:MasterworkCalc", "require": ["Module:Coins", "Module:ExchangeLite"]}
+{"load_data": ["Module:MS Data"], "page_name": "Module:Mining Rate Calculator Module", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:ExchangeLite", "Module:Experience"]}
+{"load_data": ["Module:MS Data"], "page_name": "Module:Smithing rate calculator", "require": ["Module:Currency", "Module:Exchange", "Module:Experience", "Module:Mw.html extension"]}
+{"load_data": ["Module:MS Data"], "page_name": "Module:Smithing rates overview calculator", "require": ["Module:ExchangeLite"]}
+{"load_data": ["Module:Magic tablet calculator/data"], "page_name": "Module:Magic tablet calculator", "require": ["Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:Map clickpic/data"], "page_name": "Module:Map clickpic"}
+{"load_data": ["Module:Map coordinates/transform-data.json"], "page_name": "Module:Map coordinates"}
+{"load_data": ["Module:Map coordinates/transform-data.json"], "page_name": "Module:Sandbox/User:Icejash18/Test8"}
+{"load_data": ["Module:Map/icons", "Module:Map/versions"], "page_name": "Module:Map", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Map/icons", "Module:Map/versions"], "page_name": "Module:Map/sandbox", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Map/icons"], "page_name": "Module:Advanced maps", "require": ["Module:Map", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Map/icons"], "page_name": "Module:Advanced maps/sandbox", "require": ["Module:Map", "Module:Paramtest"]}
+{"load_data": ["Module:Map/icons"], "page_name": "Module:Map/Icon list"}
+{"load_data": ["Module:Mining urn/Data"], "page_name": "Module:Sandbox/User:Betsan/miningurn", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:MiningPicks/Data"], "page_name": "Module:MiningPicks", "require": ["Module:Yesno"]}
+{"load_data": ["Module:NPC races"], "page_name": "Module:Infobox NPC", "require": ["Module:Addcommas", "Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Yesno"]}
+{"load_data": ["Module:NPC races"], "page_name": "Module:Infobox NPC/sandbox", "require": ["Module:Addcommas", "Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"load_data": ["Module:NPC races"], "page_name": "Module:Races", "require": ["Module:Mainonly"]}
+{"load_data": ["Module:NPC races"], "page_name": "Module:Sandbox/User:CephHunter/Infobox Area", "require": ["Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"load_data": ["Module:NPC races"], "page_name": "Module:Sandbox/User:CephHunter/Infobox NPC", "require": ["Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"load_data": ["Module:Necromancy/rituals/data"], "page_name": "Module:Necromancy/lesser necroplasm ink/calculator", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Math/ulp"]}
+{"load_data": ["Module:Perk calculator/mats", "Module:Perk calculator/perk"], "page_name": "Module:Perk calculator", "require": ["Module:Cursedsort"]}
+{"load_data": ["Module:Perks/data", "Module:Perks/materials", "Module:Perks/materials/historical"], "page_name": "Module:PerkCreation", "require": ["Module:Mw.html extension"]}
+{"load_data": ["Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:PerkList"}
+{"load_data": ["Module:Perks/data", "Module:Perks/materials"], "page_name": "Module:Perks"}
+{"load_data": ["Module:Perks/data"], "page_name": "Module:Perk link", "require": ["Module:Paramtest", "Module:StringUtil", "Module:Yesno"]}
+{"load_data": ["Module:Ports resources/data"], "page_name": "Module:Ports resources"}
+{"load_data": ["Module:Ports resources/data"], "page_name": "Module:Sandbox/User:Gaz Lloyd", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Potion price/data"], "page_name": "Module:Calcvalue formatter json", "require": ["Module:StringUtil", "Module:TemplateUtil"]}
+{"load_data": ["Module:Prismatic dyes/data"], "page_name": "Module:Prismatic dyes", "require": ["Module:Color convert"]}
+{"load_data": ["Module:Pronunciation/data"], "page_name": "Module:Pronunciation", "require": ["Module:Array"]}
+{"load_data": ["Module:Protean Data"], "page_name": "Module:Protean Tables", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"load_data": ["Module:QuestDetails/LeagueRegions.json"], "page_name": "Module:Sandbox/User:ThaFrenchFry/QuestDetails", "require": ["Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Questreq", "Module:Yesno", "strict"]}
+{"load_data": ["Module:Questreq/data", "Module:Skill clickpic/data"], "page_name": "Module:Mmgtable/req", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Questreq", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Questreq/json"}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:RecursiveQuestSkillReq", "require": ["Module:Skill clickpic", "strict"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:RecursiveQuestreq", "require": ["Module:Questreq", "Module:Skill clickpic", "strict"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Required for completing", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:4madness/Questreq table", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:Alsang/Necronly", "require": ["Module:Skill clickpic"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:Andmcadams/Questreq"}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:Ironclod MkV/Required for completing", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:RTheory"}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:Salix"}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Sandbox/User:Simsarmy/Module:Questreq"}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:Skill rewards", "require": ["Module:Addcommas", "Module:LeagueRegion", "Module:Skill clickpic", "strict"]}
+{"load_data": ["Module:Questreq/data"], "page_name": "Module:User:Yak Pee/QuestCalc"}
+{"load_data": ["Module:Revolution AADPT/bardb/data"], "page_name": "Module:Revolution AADPT/bardb", "require": ["Module:Revolution AADPT", "Module:Revolution AADPT/combinatorics"]}
+{"load_data": ["Module:Revolution AADPT/data"], "page_name": "Module:Revolution AADPT", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Rocks"], "page_name": "Module:Sandbox/User:Lego6245/InfoboxOre", "require": ["Module:Coins", "Module:ExchangeLite"]}
+{"load_data": ["Module:Rotations/Merchant/data"], "page_name": "Module:Rotations/Merchant", "require": ["Module:Array", "Module:Currency", "Module:Purge", "Module:Rotations", "Module:Rotations/RsRandom", "Module:StoreLine"]}
+{"load_data": ["Module:Rotations/Penguins/data"], "page_name": "Module:Rotations/Penguins", "require": ["Module:Mw.html extension", "Module:Purge", "Module:Rotations/RsRandom", "strict"]}
+{"load_data": ["Module:Sandbox/Cqm/SwitchInfobox/monster"], "page_name": "Module:Sandbox/Cqm/SwitchInfobox"}
+{"load_data": ["Module:Sandbox/Feyindrell/Smithing profit calculator/Data"], "page_name": "Module:Sandbox/Feyindrell/Smithing profit calculator", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"load_data": ["Module:Sandbox/Sevto/testa/data"], "page_name": "Module:Sandbox/Sevto/testa"}
+{"load_data": ["Module:Sandbox/User:95 D9/Event calendar data"], "page_name": "Module:Sandbox/User:95 D9/Event calendar"}
+{"load_data": ["Module:Sandbox/User:Brubsby/Div Loc Data"], "page_name": "Module:Sandbox/User:Brubsby", "require": ["Module:Addcommas", "Module:Currency", "Module:ExchangeLite", "Module:Experience", "Module:Plink", "Module:Skill clickpic"]}
+{"load_data": ["Module:Sandbox/User:Crolut/New skill calc/Skill calc/specialRules", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data"], "page_name": "Module:Sandbox/User:Crolut/New skill calc/Skill calc", "require": ["Module:Arguments", "Module:Experience", "Module:Sandbox/User:Crolut/New skill calc/Skill calc/bonusGenerator", "Module:Sandbox/User:Crolut/New skill calc/Skill calc/priceGenerator", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Sandbox/User:Crolut/Skill calc/Cooking/data", "Module:Sandbox/User:Crolut/Skill calc/Divination/data", "Module:Sandbox/User:Crolut/Skill calc/Farming/data", "Module:Sandbox/User:Crolut/Skill calc/Fishing/data", "Module:Sandbox/User:Crolut/Skill calc/Hunter/data", "Module:Sandbox/User:Crolut/Skill calc/Runecrafting/data", "Module:Sandbox/User:Crolut/Skill calc/Woodcutting/data", "Module:Sandbox/User:Crolut/Skill calc/elts", "Module:Silverhawks/data", "Module:Skill calc/Slayer/Assignments/data"], "page_name": "Module:Sandbox/User:Crolut/Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Crolut/Skill calc/Cooking/data", "Module:Sandbox/User:Crolut/Skill calc/Divination/data", "Module:Sandbox/User:Crolut/Skill calc/Farming/data", "Module:Sandbox/User:Crolut/Skill calc/Fishing/data", "Module:Sandbox/User:Crolut/Skill calc/Hunter/data", "Module:Sandbox/User:Crolut/Skill calc/Runecrafting/data", "Module:Sandbox/User:Crolut/Skill calc/Woodcutting/data", "Module:Sandbox/User:Crolut/bonusGenerator", "Module:Sandbox:User:Crolut/Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Sandbox/User:Echoes Of Fate/AgilityCalculator/data"], "page_name": "Module:Sandbox/User:Echoes Of Fate/AgilityCalculator", "require": ["Module:Addcommas", "Module:Experience", "Module:Round", "Module:Silverhawks/data"]}
+{"load_data": ["Module:Sandbox/User:Echoes Of Fate/SlayerCalculator/data"], "page_name": "Module:Sandbox/User:Echoes Of Fate/SlayerCalculator", "require": ["Module:Addcommas", "Module:Experience", "Module:Lamp"]}
+{"load_data": ["Module:Sandbox/User:Hoppingmad9/Statsreq/data"], "page_name": "Module:Sandbox/User:Hoppingmad9/Statreq"}
+{"load_data": ["Module:Sandbox/User:LegendOfBrian/Database"], "page_name": "Module:Sandbox/User:LegendOfBrian", "require": ["Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Onyxsink/pvm/perks/data"], "page_name": "Module:Sandbox/User:Onyxsink/pvm/perks", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Sandbox/User:Onyxsink/pvm/weapons/data"], "page_name": "Module:Sandbox/User:Onyxsink/pvm/weapons", "require": ["Module:Component costs", "Module:Currency short", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Paramtest", "Module:Perk link", "Module:Sandbox/User:Onyxsink/pvm/perks"]}
+{"load_data": ["Module:Sandbox/User:Prince Caleb/Leagues thieving/targets"], "page_name": "Module:Sandbox/User:Prince Caleb/Leagues thieving"}
+{"load_data": ["Module:Sandbox/User:Suity/msdata"], "page_name": "Module:Sandbox/User:Suity/MasterworkCalc", "require": ["Module:Coins", "Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Suity/msdata"], "page_name": "Module:Sandbox/User:Suity/MiningCalc", "require": ["Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Suity/msdata"], "page_name": "Module:Sandbox/User:Suity/SmeltingCalc", "require": ["Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Suity/msdata"], "page_name": "Module:Sandbox/User:Suity/SmithingCalc", "require": ["Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Suity/msdata"], "page_name": "Module:Sandbox/User:Suity/mstables", "require": ["Module:Coins", "Module:ExchangeLite"]}
+{"load_data": ["Module:Sandbox/User:Tinwerume/Skill calc/Crafting/data", "Module:Silverhawks/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/elts"], "page_name": "Module:Sandbox/User:Tinwerume/Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Tinwerume/Skill calc/Crafting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Sandbox/User:TyBraniff/Module:Skill calc/Construction/data", "Module:Sandbox/User:TyBraniff/Module:Skill calc/Slayer/Assignments/data", "Module:Silverhawks/data", "Module:Skill calc/elts"], "page_name": "Module:Sandbox/User:TyBraniff/Module:Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:TyBraniff/Module:Skill calc/Construction/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/elts"], "page_name": "Module:Sandbox/User:ThaFrenchFry/Module:Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/elts"], "page_name": "Module:Sandbox/User:Umlaught/Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/elts"], "page_name": "Module:Skill calc", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Tables", "Module:Yesno", "libraryUtil"]}
+{"load_data": ["Module:Silverhawks/data"], "page_name": "Module:Sandbox/User:Crolut/New skill calc/Skill calc/bonusGenerator", "require": ["Module:Experience", "Module:Sandbox/User:Crolut/New skill calc/Calculator/Experience Buffs", "Module:Sandbox/User:Crolut/New skill calc/Skill calc/buffFilters", "Module:Sandbox/User:Crolut/New skill calc/Skill calc/common", "libraryUtil"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Archaeology Hotspot Calculator Module", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Round", "Module:Skill clickpic"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Archaeology restore calc", "require": ["Module:Addcommas", "Module:Currency", "Module:Currency Image", "Module:Exchange"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Archaeology soil calculator", "require": ["Module:Currency", "Module:ExchangeLite", "Module:Form calculator", "Module:Yesno"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Restoration profit", "require": ["Module:Addcommas", "Module:Array", "Module:Calcvalue", "Module:Component costs", "Module:Currency", "Module:Exchange", "Module:MinMax", "Module:Mw.html extension", "Module:Plink", "Module:TableTools"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Sandbox/User:Dragonborn99/Collection profit", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Sandbox/User:Lego6245/ArchCollectionsWithMats"}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Skill calc/Archaeology", "require": ["Module:Addcommas", "Module:Currency", "Module:Currency Image", "Module:Exchange", "Module:Experience", "Module:TableTools"]}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:Skill calc/Archaeology/chronotes"}
+{"load_data": ["Module:Skill calc/Archaeology/data"], "page_name": "Module:User:Yak Pee/ArchCalc", "require": ["Module:Addcommas", "Module:Calcvalue", "Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:Skill calc/Herblore/data"], "page_name": "Module:Sandbox/User:LoadData/Testing"}
+{"load_data": ["Module:Skill calc/Herblore/data"], "page_name": "Module:Sandbox/User:Umlaught/Skill calc/Herblore", "require": ["Module:Addcommas", "Module:Array", "Module:Calcvalue", "Module:Component costs", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Smuggler price"]}
+{"load_data": ["Module:Skill calc/Herblore/data"], "page_name": "Module:Skill calc/Herblore", "require": ["Module:Addcommas", "Module:Array", "Module:Calcvalue", "Module:Component costs", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Smuggler price"]}
+{"load_data": ["Module:Skill calc/Herblore/data"], "page_name": "Module:Skill calc/Herblore/sandbox", "require": ["Module:Addcommas", "Module:Array", "Module:Calcvalue", "Module:Component costs", "Module:Currency", "Module:Exchange", "Module:Experience", "Module:Smuggler price"]}
+{"load_data": ["Module:Skill clickpic/data"], "page_name": "Module:Sandbox/User:Loaf/Skill clickpic"}
+{"load_data": ["Module:Skill clickpic/data"], "page_name": "Module:Skill clickpic", "require": ["Module:Addcommas", "Module:Mw.html extension", "Module:Paramtest", "Module:User error", "Module:Yesno"]}
+{"load_data": ["Module:Slayer assignments/Chaeldar", "Module:Slayer assignments/Duradel", "Module:Slayer assignments/Jacquelyn", "Module:Slayer assignments/Kuradal", "Module:Slayer assignments/Laniakea", "Module:Slayer assignments/Mandrith", "Module:Slayer assignments/Mazchna", "Module:Slayer assignments/Morvran", "Module:Slayer assignments/Sumona", "Module:Slayer assignments/The Raptor", "Module:Slayer assignments/Turael", "Module:Slayer assignments/Vannaka", "Module:Slayer assignments/normalise"], "page_name": "Module:Slayer assignments"}
+{"load_data": ["Module:Slayer assignments/Chaeldar"], "page_name": "Module:Slayer weightings/Chaeldar", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Duradel"], "page_name": "Module:Slayer weightings/DuradelLapalok", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Jacquelyn"], "page_name": "Module:Slayer weightings/Jacquelyn", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Kuradal"], "page_name": "Module:Slayer weightings/Kuradal", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Laniakea"], "page_name": "Module:Slayer weightings/Laniakea", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Mandrith"], "page_name": "Module:Slayer weightings/Mandrith", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Mazchna"], "page_name": "Module:Slayer weightings/MazchnaAchtryn", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Morvran"], "page_name": "Module:Slayer weightings/Morvran", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Sumona"], "page_name": "Module:Slayer weightings/Sumona", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/The Raptor"], "page_name": "Module:Slayer weightings/The Raptor", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Turael"], "page_name": "Module:Slayer weightings/TuraelSpria", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer assignments/Vannaka"], "page_name": "Module:Slayer weightings/Vannaka", "require": ["Module:Slayer weightings/util"]}
+{"load_data": ["Module:Slayer weightings/Chaeldar", "Module:Slayer weightings/DuradelLapalok", "Module:Slayer weightings/Jacquelyn", "Module:Slayer weightings/Kuradal", "Module:Slayer weightings/Laniakea", "Module:Slayer weightings/Mandrith", "Module:Slayer weightings/MazchnaAchtryn", "Module:Slayer weightings/MonsterData", "Module:Slayer weightings/Morvran", "Module:Slayer weightings/Sumona", "Module:Slayer weightings/The Raptor", "Module:Slayer weightings/TuraelSpria", "Module:Slayer weightings/Vannaka", "Module:Slayer weightings/util"], "page_name": "Module:Sandbox/User:Andmcadams"}
+{"load_data": ["Module:Slayer weightings/Chaeldar", "Module:Slayer weightings/DuradelLapalok", "Module:Slayer weightings/Jacquelyn", "Module:Slayer weightings/Kuradal", "Module:Slayer weightings/Laniakea", "Module:Slayer weightings/Mandrith", "Module:Slayer weightings/MazchnaAchtryn", "Module:Slayer weightings/MonsterData", "Module:Slayer weightings/Morvran", "Module:Slayer weightings/Sumona", "Module:Slayer weightings/The Raptor", "Module:Slayer weightings/TuraelSpria", "Module:Slayer weightings/Vannaka", "Module:Slayer weightings/util"], "page_name": "Module:Slayer weightings", "require": ["Module:Addcommas", "Module:Experience", "Module:Paramtest", "Module:Slayer weightings/MonsterData"]}
+{"load_data": ["Module:Smithing profit calculator/Data"], "page_name": "Module:Smithing profit calculator", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"load_data": ["Module:Spells/data"], "page_name": "Module:Spells", "require": ["Module:Paramtest"]}
+{"load_data": ["Module:Thieving chance calculator/data"], "page_name": "Module:Sandbox/User:Umlaught/Thieving table", "require": ["Module:Arguments", "Module:Mw.html extension", "strict"]}
+{"load_data": ["Module:Translations/achievements", "Module:Translations/items", "Module:Translations/music", "Module:Translations/npcs", "Module:Translations/quests"], "page_name": "Module:Translations", "require": ["Module:Array", "Module:Mw.html extension"]}
+{"load_data": ["Module:Translations/quests"], "page_name": "Module:Sandbox/User:Artoire/QuestTranslationLinks", "require": ["strict"]}
+{"load_data": ["Module:User stats/data"], "page_name": "Module:Combat level", "require": ["Module:Experience", "Module:Hiscores", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"load_data": ["Module:User stats/data"], "page_name": "Module:User stats", "require": ["Module:Experience", "Module:Hiscores", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"load_data": ["Module:User:Yak Pee/InventionTriage/data"], "page_name": "Module:User:Yak Pee/InventionTriage", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange"]}
+{"load_data": ["Module:Ushabti/data"], "page_name": "Module:Ushabti", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Vic credit conversion/data"], "page_name": "Module:Vic credit conversion"}
+{"load_data": ["Module:Weakness clickpic/data"], "page_name": "Module:Bestiary tables", "require": ["Module:DPL scroll", "Module:Paramtest"]}
+{"load_data": ["Module:Weakness clickpic/data"], "page_name": "Module:Bestiary", "require": ["Module:Yesno"]}
+{"load_data": ["Module:Weakness clickpic/data"], "page_name": "Module:Sandbox/Cqm/IM", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"load_data": ["Module:Weakness clickpic/data"], "page_name": "Module:Weakness clickpic", "require": ["Module:Mainonly", "Module:Yesno"]}
+{"load_data": ["Module:Weakness clickpic/data"], "page_name": "Module:Weakness clickpic/get"}
+{"page_name": "Module:Ability Damage", "require": ["strict"]}
+{"page_name": "Module:Ability-using monsters", "require": ["Module:Paramtest"]}
+{"page_name": "Module:AbilityList", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Achievement description", "require": ["Module:Arguments", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:Achievement icon", "require": ["Module:User error"]}
+{"page_name": "Module:Achievement requirement", "require": ["Module:Arguments", "Module:Array", "Module:Paramtest", "Module:Skill clickpic", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Achievement requirement/sandbox", "require": ["Module:Array", "Module:Paramtest", "Module:Skill clickpic", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Achievement util", "require": ["Module:Arguments", "Module:Skill clickpic", "libraryUtil", "strict"]}
+{"page_name": "Module:Achievements requirements", "require": ["Module:Achievement util", "Module:Array", "Module:Skill clickpic", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Achievements total by category", "require": ["Module:Addcommas", "Module:Array", "Module:Yesno"]}
+{"page_name": "Module:Achievements", "require": ["Module:Achievement requirement", "Module:Achievement util", "Module:Arguments", "Module:Array", "Module:Mw.html extension", "Module:TableTools", "Module:Tables", "Module:Yesno", "libraryUtil", "strict"]}
+{"page_name": "Module:AchievementsDetails", "require": ["Module:Achievement requirement", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Activity Details", "require": ["Module:Array", "Module:Infobox", "Module:Mainonly", "Module:Questreq", "Module:Skill clickpic", "Module:Skill list", "Module:Yesno"]}
+{"page_name": "Module:Addcommas", "require": ["Module:Arguments", "libraryUtil"]}
+{"page_name": "Module:Advanced pulse core calculator", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:AnimalNames", "require": ["Module:AnimalNames/Rabbit/Female", "Module:AnimalNames/Rabbit/Male", "Module:Table list", "strict"]}
+{"page_name": "Module:Animate Dead calculator", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Arch-Glacor LP", "require": ["Module:Arguments", "Module:Mw.html extension", "Module:User error", "strict"]}
+{"page_name": "Module:Arch-Glacor calculator", "require": ["Module:Yesno"]}
+{"page_name": "Module:Archaeology collection summary", "require": ["Module:Addcommas", "Module:Mw.html extension", "strict"]}
+{"page_name": "Module:Area map", "require": ["Module:Map", "Module:Paramtest"]}
+{"page_name": "Module:Arguments", "require": ["libraryUtil"]}
+{"page_name": "Module:ArmourComparisonTable", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:TableTools", "strict"]}
+{"page_name": "Module:ArmourOverviewTable", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:TableTools", "strict"]}
+{"page_name": "Module:Armoury", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:Array", "require": ["libraryUtil"]}
+{"page_name": "Module:Artefact list table", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Artefacts transcript table", "require": ["Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:As a First Resort", "require": ["Module:Mw.html extension", "Module:Plink", "Module:User error"]}
+{"page_name": "Module:Assassin's Insight elites", "require": ["Module:LeagueRegion", "Module:Mw.html extension", "Module:TableTools"]}
+{"page_name": "Module:Asuran Arsenal calculator", "require": ["Module:Average drop value", "Module:Coins", "Module:Currency", "Module:Exchange", "Module:Yesno"]}
+{"page_name": "Module:Attack speed bar", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Attack type clickpic", "require": ["Module:Mainonly"]}
+{"page_name": "Module:Augmented degrade", "require": ["Module:Charge drain", "Module:Tooltip"]}
+{"page_name": "Module:Average drop value", "require": ["Module:Currency", "Module:DPLlua", "Module:Exchange"]}
+{"page_name": "Module:Baby Shakes calculator", "require": ["Module:Currency", "Module:Exchange"]}
+{"page_name": "Module:Bank value", "require": ["Module:Addcommas", "Module:Exchange"]}
+{"page_name": "Module:Barrows calculator", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Bloodlust", "require": ["Module:Chart data", "Module:Yesno", "strict"]}
+{"page_name": "Module:Boss collection log", "require": ["Module:Addcommas", "Module:Mainonly", "Module:Mw.html extension", "strict"]}
+{"page_name": "Module:BucketDate", "require": ["Module:Mainonly"]}
+{"page_name": "Module:BucketShow", "require": ["Module:Yesno"]}
+{"page_name": "Module:Buff table", "require": ["strict"]}
+{"page_name": "Module:Buff table/Sandbox", "require": ["strict"]}
+{"page_name": "Module:CVTotal", "require": ["Module:Arguments", "Module:Array", "Module:Calcvalue", "strict"]}
+{"page_name": "Module:Calculator/Combat level", "require": ["Module:Arguments"]}
+{"page_name": "Module:Calculator/Experience Buffs", "require": ["Module:Addcommas", "Module:Skill clickpic"]}
+{"page_name": "Module:Calculator/Farming/Herbs", "require": ["Module:Array", "Module:Currency", "Module:Item Price", "Module:Mw.html extension", "Module:Number", "Module:SkillUtils", "Module:SkillUtils/HarvestBuffs", "Module:SkillUtils/SeedData", "Module:Yesno"]}
+{"page_name": "Module:Calculator/Farming/HerbsProfit", "require": ["Module:Currency", "Module:HerbFarming"]}
+{"page_name": "Module:Calculator/Other/Protean/Convert", "require": ["Module:Form calculator", "Module:Plink"]}
+{"page_name": "Module:Calcvalue", "require": ["Module:Arguments", "Module:CVTotal", "Module:Currency", "Module:PriceUtil", "Module:TemplateUtil"]}
+{"page_name": "Module:Calcvalue/sandbox", "require": ["Module:Arguments", "Module:CVTotal", "Module:Currency", "Module:TemplateUtil"]}
+{"page_name": "Module:Calendar conversion", "require": ["Module:Tables"]}
+{"page_name": "Module:Category handler", "require": ["Module:Paramtest"]}
+{"page_name": "Module:ChangePerDay", "require": ["Module:Number"]}
+{"page_name": "Module:Charge drain", "require": ["Module:ExchangeLite", "Module:Switch infobox", "Module:Yesno"]}
+{"page_name": "Module:Charm log", "require": ["Module:Addcommas"]}
+{"page_name": "Module:CharmSF", "require": ["Module:Round"]}
+{"page_name": "Module:Chart data", "require": ["Module:Array", "Module:Chart data/Colors", "Module:LibraryUtil", "Module:Paramtest", "Module:Rgba"]}
+{"page_name": "Module:Chart data/Ascension crossbow killcount", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/Charm sprites", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/Harps VoS", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/Harps", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/Sandbox", "require": ["Module:Array", "Module:LibraryUtil", "Module:Paramtest", "Module:Rgba"]}
+{"page_name": "Module:Chart data/doc examples", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/ibis fish rain", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chart data/test chart", "require": ["Module:Chart data"]}
+{"page_name": "Module:Chat options", "require": ["Module:Paramtest", "Module:Tooltip"]}
+{"page_name": "Module:Chronicle fragment", "require": ["Module:Yesno"]}
+{"page_name": "Module:Clean image", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Clickable button 2", "require": ["Module:Arguments", "Module:Yesno"]}
+{"page_name": "Module:Clue list", "require": ["Module:Clue solution"]}
+{"page_name": "Module:Clue maps", "require": ["Module:Arguments", "Module:Mainonly", "Module:Map"]}
+{"page_name": "Module:Clue maps/Sandbox", "require": ["Module:Arguments", "Module:Mainonly", "Module:Map"]}
+{"page_name": "Module:Clues", "require": ["Module:Map"]}
+{"page_name": "Module:Coins image", "require": ["Module:Currency Image"]}
+{"page_name": "Module:Collection log calculator", "require": ["Module:Addcommas", "Module:Array", "Module:Chart data", "Module:Collection log calculator/Boss/Data", "Module:Collection log calculator/Boss/Handlers", "Module:Collection log calculator/Clue/Data", "Module:Collection log calculator/Clue/Handlers", "Module:Form calculator", "Module:Probability", "Module:TableTools", "Module:Yesno"]}
+{"page_name": "Module:Collection log calculator/Boss/Handlers", "require": ["Module:Arch-Glacor calculator", "Module:Array", "Module:Collection log calculator", "Module:Collection log calculator/Boss/Data", "Module:Probability", "Module:TableTools", "Module:Telos calculator", "Module:Yesno"]}
+{"page_name": "Module:Collection log calculator/Clue/Handlers", "require": ["Module:Array", "Module:Collection log calculator", "Module:Collection log calculator/Clue/Data", "Module:Iterator", "Module:Probability"]}
+{"page_name": "Module:Collection log", "require": ["Module:Arguments", "strict"]}
+{"page_name": "Module:Collections list table", "require": ["Module:Collections table", "Module:Currency short", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Collections table", "require": ["Module:Addcommas", "Module:Currency short", "Module:Exchange", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink"]}
+{"page_name": "Module:Collections value", "require": ["Module:Exchange", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Collectors Assemble table", "require": ["Module:Addcommas", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:CombatStyles", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Combined Enhanced Devoted and Devoted calculator", "require": ["Module:Mw.html extension", "Module:Perk link", "Module:Yesno"]}
+{"page_name": "Module:Combined Lucky and Absorbative calculator", "require": ["Module:Mw.html extension", "Module:Perk link", "Module:Yesno"]}
+{"page_name": "Module:Component costs/perkcalc/howmany", "require": ["Module:Mw.html extension", "Module:Yesno", "strict"]}
+{"page_name": "Module:Confuse", "require": ["Module:Hatnote"]}
+{"page_name": "Module:Contrast", "require": ["Module:Yesno"]}
+{"page_name": "Module:Cooking burn level table", "require": ["Module:Array", "Module:Mw.html extension", "Module:Round", "Module:Skill clickpic"]}
+{"page_name": "Module:Cooking burn level table/sandbox", "require": ["Module:Array", "Module:Mw.html extension", "Module:Round", "Module:Skill clickpic"]}
+{"page_name": "Module:Cosmetic override gallery", "require": ["Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Critical strike calculator", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Cron/alch", "require": ["Module:Exchange"]}
+{"page_name": "Module:Cron/limit", "require": ["Module:Exchange"]}
+{"page_name": "Module:Crystal Rain calculator", "require": ["Module:Yesno"]}
+{"page_name": "Module:Crystal Shield (perk) calculator", "require": ["Module:Yesno"]}
+{"page_name": "Module:Currency short", "require": ["Module:Yesno", "libraryUtil"]}
+{"page_name": "Module:Currency", "require": ["Module:Arguments"]}
+{"page_name": "Module:DPL scroll", "require": ["Module:Paramtest"]}
+{"page_name": "Module:DPLlua", "require": ["Module:Paramtest", "libraryUtil"]}
+{"page_name": "Module:Datesort", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Death Ward calculator", "require": ["Module:Chart data"]}
+{"page_name": "Module:Degrades", "require": ["Module:Currency", "Module:ExchangeLite", "Module:Paramtest"]}
+{"page_name": "Module:DependencyList", "require": ["Module:Array", "Module:DPLlua", "Module:Paramtest", "Module:Tooltip", "Module:Yesno", "libraryUtil", "strict"]}
+{"page_name": "Module:Dialogue list", "require": ["Module:Yesno"]}
+{"page_name": "Module:Dialogue list/sandbox", "require": ["Module:Yesno"]}
+{"page_name": "Module:Disassembler profit", "require": ["Module:Addcommas", "Module:Coins", "Module:Disassembler profit/data", "Module:Exchange", "Module:Mw.html extension", "Module:Number", "Module:Yesno"]}
+{"page_name": "Module:Divert calculator", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Documentation", "require": ["Module:DependencyList", "Module:Module toc", "Module:Paramtest", "Module:User error", "Module:Yesno", "strict"]}
+{"page_name": "Module:Drop JSON", "require": ["Module:Yesno"]}
+{"page_name": "Module:Drop rate calculator", "require": ["Module:Addcommas", "Module:Array", "Module:Chart data", "Module:Probability", "Module:Yesno"]}
+{"page_name": "Module:Drop rate calculator/sandbox", "require": ["Module:Chart data", "Module:Enum", "Module:Yesno"]}
+{"page_name": "Module:DropsLine/dg", "require": ["Module:Array", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:DungTable", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Dungeoneering Calculator", "require": ["Module:Experience", "Module:Mw.html extension", "Module:Yesno", "strict"]}
+{"page_name": "Module:Dungeoneering Dailies", "require": ["Module:Dungeoneering Dailies/data", "Module:Experience/data"]}
+{"page_name": "Module:ELTaskCounts", "require": ["Module:Addcommas", "strict"]}
+{"page_name": "Module:ETEvent", "require": ["Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:Envenomed", "require": ["Module:LeagueRegion", "Module:Mw.html extension", "Module:TableTools"]}
+{"page_name": "Module:Equipment bonuses infotable", "require": ["Module:Addcommas", "Module:Coins", "Module:Edit button", "Module:Exchange", "Module:Infobox", "Module:Mainonly", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Equipment tables", "require": ["Module:DPL scroll", "Module:Paramtest"]}
+{"page_name": "Module:Essence", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Yesno"]}
+{"page_name": "Module:Examine scenery transcript table", "require": ["Module:Addcommas", "Module:IDListUtils", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:ExchangeTable", "require": ["Module:ChangePerDay", "Module:TimeAgo"]}
+{"page_name": "Module:Farm Data", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Farming harvest chart", "require": ["Module:Chart data", "Module:Probability"]}
+{"page_name": "Module:Farming yield calculator", "require": ["Module:Array", "Module:Farming harvest chart", "Module:SkillUtils", "Module:SkillUtils/HarvestBuffs"]}
+{"page_name": "Module:Feather recipes", "require": ["Module:Infobox Recipe", "Module:Plink", "Module:Switch infobox", "strict"]}
+{"page_name": "Module:Feedback", "require": ["Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:FileIDs", "require": ["Module:Yesno"]}
+{"page_name": "Module:Fishing success calculator", "require": ["Module:Paramtest", "Module:Skilling success chart", "Module:Yesno"]}
+{"page_name": "Module:FishingSpotLocLine", "require": ["Module:LocLine", "Module:Paramtest"]}
+{"page_name": "Module:FloorName", "require": ["Module:Yesno"]}
+{"page_name": "Module:FloorNumber", "require": ["Module:Ordinal", "Module:Yesno"]}
+{"page_name": "Module:FlowLayout", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Form calculator", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Forumheader", "require": ["Module:Yesno"]}
+{"page_name": "Module:Functools", "require": ["libraryUtil"]}
+{"page_name": "Module:Furniture list", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:GE cost table", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:GEPHelper", "require": ["Module:Arguments", "Module:Component costs", "Module:Exchange"]}
+{"page_name": "Module:GEPMinMax", "require": ["Module:GEPHelper"]}
+{"page_name": "Module:GETotal", "require": ["Module:GEPHelper"]}
+{"page_name": "Module:GEVolume", "require": ["Module:Addcommas", "Module:Exchange", "Module:Yesno"]}
+{"page_name": "Module:GU Page", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Gathering perk charts", "require": ["Module:Array", "Module:Chart data"]}
+{"page_name": "Module:Get fishing spot locations", "require": ["Module:LeagueRegion", "Module:Map/templates", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Graphical update gallery", "require": ["Module:Mw.html extension", "Module:TableTools"]}
+{"page_name": "Module:Growth stages", "require": ["Module:Yesno"]}
+{"page_name": "Module:Growth stages/sandbox", "require": ["Module:ImageInfo", "Module:Yesno"]}
+{"page_name": "Module:Hatnote", "require": ["libraryUtil"]}
+{"page_name": "Module:Helper module", "require": ["Module:Arguments", "Module:Mw.html extension", "Module:Tooltip"]}
+{"page_name": "Module:Herb calc row", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Paramtest", "strict"]}
+{"page_name": "Module:HerbFarming", "require": ["Module:Item Price"]}
+{"page_name": "Module:Hunter success calculator", "require": ["Module:Paramtest", "Module:Skilling success chart", "Module:Yesno"]}
+{"page_name": "Module:Hunter table", "require": ["Module:Array", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:IDListUtils", "require": ["libraryUtil"]}
+{"page_name": "Module:IPAc-en/data", "require": ["Module:IPAc-en/phonemes", "Module:IPAc-en/pronunciation"]}
+{"page_name": "Module:Image categories", "require": ["Module:DPLlua", "strict"]}
+{"page_name": "Module:Image categories/sandbox", "require": ["Module:Array", "Module:DPLlua"]}
+{"page_name": "Module:ImageInfo", "require": ["Module:Clean image"]}
+{"page_name": "Module:Incantation table", "require": ["Module:Clean image"]}
+{"page_name": "Module:IncantationList", "require": ["Module:Clean image", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Incense costs", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Infobox Ability", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Number", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Achievement", "require": ["Module:Achievement requirement", "Module:Array", "Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Nosic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Achievement/sandbox", "require": ["Module:Achievement requirement/sandbox", "Module:Array", "Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Nosic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Appearance", "require": ["Module:Infobox", "Module:Mainonly", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Infobox Archaeology/Common", "require": ["Module:Array", "Module:Mw.html extension", "Module:Skill clickpic", "Module:SkillUtils/Data/Archaeology Materials", "strict"]}
+{"page_name": "Module:Infobox Archaeology/Excavation hotspot list", "require": ["Module:LeagueRegion", "Module:Mw.html extension", "Module:Skill clickpic", "strict"]}
+{"page_name": "Module:Infobox Archaeology/Excavation hotspot list/sandbox", "require": ["Module:LeagueRegion", "Module:Mw.html extension", "Module:Skill clickpic", "strict"]}
+{"page_name": "Module:Infobox Archaeology/Excavation hotspot", "require": ["Module:Addcommas", "Module:Edit button", "Module:Infobox Archaeology/Common", "Module:LeagueRegion", "Module:Mw.html extension", "Module:Number", "Module:Plink"]}
+{"page_name": "Module:Infobox Archaeology/Lists", "require": ["Module:Array", "Module:Functools", "Module:Infobox Archaeology/Common", "Module:Map/templates", "Module:Mw.html extension", "Module:Plink", "Module:Skill clickpic", "Module:SkillUtils/Data/Archaeology Materials", "Module:Yesno", "strict"]}
+{"page_name": "Module:Infobox Archaeology/LocLine", "require": ["Module:Edit button", "Module:Infobox Archaeology/Common", "Module:LeagueRegion", "Module:Mainonly", "Module:Map/templates", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:Infobox Area", "require": ["Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Artefact", "require": ["Module:Array", "Module:Infobox", "Module:Mainonly", "strict"]}
+{"page_name": "Module:Infobox Bonuses Historical", "require": ["Module:Clean image2", "Module:Format eq stat", "Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Bonuses new", "require": ["Module:Addcommas", "Module:Attack speed bar", "Module:Augmented degrade", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Bonuses new/sandbox", "require": ["Module:Addcommas", "Module:Attack speed bar", "Module:Augmented degrade", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Book", "require": ["Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Boon", "require": ["Module:Addcommas", "Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Buff details", "require": ["Module:Infobox", "Module:List wikitext to html", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Buff", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Buff/Sandbox", "require": ["Module:Clean image", "Module:Infobox/sandbox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox City details", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Collection", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Cosmetic override", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Infobox Cosmetic override/sandbox", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Infobox Credits", "require": ["Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Deity", "require": ["Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Dig Site", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Dungeon", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Excavation Site", "require": ["Module:Array", "Module:Infobox", "Module:Infobox Archaeology/Common", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Excavation Site/sandbox", "require": ["Module:Array", "Module:Infobox", "Module:Mainonly", "Module:SkillUtils/Data/Archaeology Materials"]}
+{"page_name": "Module:Infobox External Music", "require": ["Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Farming", "require": ["Module:Addcommas", "Module:Array", "Module:Edit button", "Module:Infobox", "Module:Quantity box", "Module:Skill clickpic", "Module:Yesno", "libraryUtil"]}
+{"page_name": "Module:Infobox Farming/sandbox", "require": ["Module:Addcommas", "Module:Array", "Module:Edit button", "Module:Infobox", "Module:Quantity box", "Module:Skill clickpic", "Module:Yesno", "libraryUtil"]}
+{"page_name": "Module:Infobox Furniture", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Gravestone", "require": ["Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Hunter Area", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Incantation", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Item", "require": ["Module:Addcommas", "Module:Calcvalue formatter", "Module:Edit button", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Infobox Item/sandbox", "require": ["Module:Addcommas", "Module:Calcvalue formatter", "Module:Edit button", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Infobox Location", "require": ["Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Location/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Media", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Media/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Merchandise", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Mine", "require": ["Module:Infobox", "Module:LeagueRegion", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Mine/LocLine", "require": ["Module:Edit button", "Module:LeagueRegion", "Module:Mainonly", "Module:Map/templates", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:Infobox Miniquest", "require": ["Module:Infobox", "Module:Infobox Quest", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Music", "require": ["Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Music/sandbox", "require": ["Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Ore Dungeoneering", "require": ["Module:Infobox", "Module:Mainonly", "Module:Plink", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox POP Voyage", "require": ["Module:Addcommas", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox POP Voyage/sandbox", "require": ["Module:Addcommas", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Person", "require": ["Module:Clean image", "Module:Edit button", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:TableTools", "Module:Yesno"]}
+{"page_name": "Module:Infobox Pet details", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Prayer", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Number"]}
+{"page_name": "Module:Infobox Prayer/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Number"]}
+{"page_name": "Module:Infobox Quest", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Quest/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Random Event", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Region", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Reward", "require": ["Module:Addcommas", "Module:Clean image", "Module:Currency Image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Ritual Component", "require": ["Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Ritual", "require": ["Module:Edit button", "Module:Infobox", "Module:Mainonly", "Module:Quantity box", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox River", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Scenery", "require": ["Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Scenery/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Infobox Seed", "require": ["Module:Array", "Module:Infobox", "Module:Infobox Farming", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Shop", "require": ["Module:Clean image", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Infobox Skin", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Recolours", "Module:Yesno"]}
+{"page_name": "Module:Infobox Skin/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Recolours", "Module:Yesno"]}
+{"page_name": "Module:Infobox Soundtrack", "require": ["Module:Mainonly"]}
+{"page_name": "Module:Infobox Spell", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Subquest", "require": ["Module:Infobox", "Module:Infobox Quest", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Summoning familiar", "require": ["Module:Infobox", "Module:Mainonly", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:Infobox Summoning pouch", "require": ["Module:Infobox", "Module:Mainonly", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:Infobox Summoning scroll", "require": ["Module:Infobox", "Module:Mainonly", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:Infobox Thieving chest", "require": ["Module:Edit button", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Quantity box", "Module:Skill clickpic"]}
+{"page_name": "Module:Infobox Title", "require": ["Module:Edit button", "Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Title/sandbox", "require": ["Module:Edit button", "Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Urn", "require": ["Module:Infobox", "Module:Quantity box", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox Var", "require": ["Module:Addcommas", "Module:Edit button", "Module:Infobox", "Module:Mainonly"]}
+{"page_name": "Module:Infobox Weapon Special Attack", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Number", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox ore", "require": ["Module:Addcommas", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Infobox ritual", "require": ["Module:Edit button", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Infobox set", "require": ["Module:Addcommas", "Module:Calcvalue", "Module:Currency Image", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Paramtest", "Module:Store price"]}
+{"page_name": "Module:Infobox set/sandbox", "require": ["Module:Addcommas", "Module:Calcvalue", "Module:Currency Image", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Store price"]}
+{"page_name": "Module:Infobox shop multi", "require": ["Module:Switchfobox multi"]}
+{"page_name": "Module:Infobox special attack", "require": ["Module:Infobox", "Module:List wikitext to html", "Module:Paramtest"]}
+{"page_name": "Module:Infobox special attack/sandbox", "require": ["Module:Clean image", "Module:Infobox", "Module:List wikitext to html", "Module:Paramtest"]}
+{"page_name": "Module:Infobox", "require": ["Module:BucketDate", "Module:Edit button", "Module:Yesno"]}
+{"page_name": "Module:Infobox/sandbox", "require": ["Module:BucketDate", "Module:Edit button", "Module:Yesno"]}
+{"page_name": "Module:InfoboxBuilder", "require": ["Module:Tabber"]}
+{"page_name": "Module:InfoboxBuilder/Pet", "require": ["Module:InfoboxBuilder"]}
+{"page_name": "Module:Inventory", "require": ["Module:Paramtest", "strict"]}
+{"page_name": "Module:Item Price", "require": ["Module:Addcommas", "Module:Calcvalue", "Module:Component costs", "Module:Exchange", "Module:Smuggler price"]}
+{"page_name": "Module:Item quantity", "require": ["Module:Addcommas", "Module:Arguments", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:ItemExchange", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Iterator", "require": ["libraryUtil"]}
+{"page_name": "Module:LeagueBoostedDrop", "require": ["Module:Paramtest"]}
+{"page_name": "Module:LeagueRegion", "require": ["strict"]}
+{"page_name": "Module:Lectern tablets", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Plink"]}
+{"page_name": "Module:Level up table", "require": ["Module:Mw.html extension", "Module:Paramtest"]}
+{"page_name": "Module:Level up table/sandbox", "require": ["Module:Mw.html extension", "Module:Paramtest"]}
+{"page_name": "Module:Levels formula table", "require": ["Module:Yesno"]}
+{"page_name": "Module:LibraryUtil", "require": ["libraryUtil"]}
+{"page_name": "Module:LifePoint", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Livestream table", "require": ["Module:Tables"]}
+{"page_name": "Module:LocLine", "require": ["Module:Edit button", "Module:LeagueRegion", "Module:Mainonly", "Module:Map/templates", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:LocLine/sandbox", "require": ["Module:Edit button", "Module:Map", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Location navbox", "require": ["Module:Navbox"]}
+{"page_name": "Module:Lore navbox", "require": ["Module:Navbox"]}
+{"page_name": "Module:Lua guide/Helper module list", "require": ["Module:DPLlua", "Module:Mw.html extension", "Module:Paramtest", "Module:Tooltip"]}
+{"page_name": "Module:MS Data", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Main article", "require": ["Module:Hatnote"]}
+{"page_name": "Module:Map/Version list", "require": ["Module:Map/versions/data", "Module:Mw.html extension", "Module:TableTools"]}
+{"page_name": "Module:Map/templates", "require": ["Module:Mainonly", "Module:Map", "Module:Paramtest"]}
+{"page_name": "Module:Map/templates/sandbox", "require": ["Module:Map/sandbox", "Module:Paramtest"]}
+{"page_name": "Module:Map/versions", "require": ["Module:Map/versions/data"]}
+{"page_name": "Module:Max cape colors", "require": ["Module:Color convert"]}
+{"page_name": "Module:Members", "require": ["Module:Yesno"]}
+{"page_name": "Module:Menaphite script", "require": ["Module:Paramtest", "Module:Tooltip"]}
+{"page_name": "Module:Merchandise table", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Mine list", "require": ["Module:Array", "Module:LeagueRegion", "Module:Map/templates", "Module:Mw.html extension", "Module:Yesno", "strict"]}
+{"page_name": "Module:MiningGeode", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Mw.html extension"]}
+{"page_name": "Module:MmgItemTable", "require": ["Module:Mw.html extension", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Mmgsection", "require": ["Module:Currency", "Module:Mmgtable", "Module:Mw.html extension"]}
+{"page_name": "Module:Mmgsection/sandbox", "require": ["Module:Currency", "Module:Mmgtable", "Module:Mw.html extension"]}
+{"page_name": "Module:Mmgtable/display", "require": ["Module:Exchange", "Module:Members", "Module:Number", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"page_name": "Module:Mod media", "require": ["Module:Tables"]}
+{"page_name": "Module:ModernisationChart", "require": ["Module:Chart data", "strict"]}
+{"page_name": "Module:Module toc", "require": ["strict"]}
+{"page_name": "Module:Monsters in Slayer category", "require": ["Module:Array", "Module:LeagueRegion", "Module:Mw.html extension", "Module:TableTools", "Module:Weakness clickpic/data"]}
+{"page_name": "Module:Monsters in Slayer category/Sandbox", "require": ["Module:Array", "Module:LeagueRegion", "Module:Mw.html extension", "Module:TableTools", "Module:Weakness clickpic/data"]}
+{"page_name": "Module:Multi Infobox", "require": ["Module:Arguments", "strict"]}
+{"page_name": "Module:MultiID", "require": ["Module:Yesno"]}
+{"page_name": "Module:Music changes", "require": ["Module:Mainonly"]}
+{"page_name": "Module:Music table", "require": ["Module:Mw.html extension", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Music track list", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Music track update history", "require": ["Module:Edit button", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Mw.html extension", "require": ["libraryUtil"]}
+{"page_name": "Module:Navbox", "require": ["Module:Mainonly", "Module:Tnavbar", "Module:Yesno"]}
+{"page_name": "Module:Navbox/test", "require": ["Module:Mainonly", "Module:Tnavbar", "Module:Yesno"]}
+{"page_name": "Module:Ordinal", "require": ["Module:Paramtest"]}
+{"page_name": "Module:POHStorable", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Paramtest", "require": ["libraryUtil"]}
+{"page_name": "Module:Parse user hiscores", "require": ["Module:Addcommas", "Module:Hiscore list", "Module:Skill clickpic"]}
+{"page_name": "Module:Pathmap", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Penguin points calculator", "require": ["Module:Lamp", "strict"]}
+{"page_name": "Module:Perkfection/Shops", "require": ["Module:Array", "Module:Coins"]}
+{"page_name": "Module:Person table", "require": ["Module:Clean image", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:Pickpocketing success calculator", "require": ["Module:Chart data", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Player Support stats", "require": ["Module:Chart data", "Module:Chart data/Colors", "Module:Rgba"]}
+{"page_name": "Module:Player-owned port voyage rewards calculator", "require": ["Module:Tables"]}
+{"page_name": "Module:Player-owned ports voyage calculator", "require": ["Module:Tables"]}
+{"page_name": "Module:Plink", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Podcast table", "require": ["Module:Tables"]}
+{"page_name": "Module:Pof timers", "require": ["Module:Form calculator", "Module:Yesno"]}
+{"page_name": "Module:Pop resource cost", "require": ["Module:Arguments", "Module:Calcvalue formatter", "Module:PriceUtil"]}
+{"page_name": "Module:Porter items", "require": ["Module:Porter items/data"]}
+{"page_name": "Module:Post-quest rewards table", "require": ["strict"]}
+{"page_name": "Module:Potion Boost Table", "require": ["Module:Arguments", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:Potion costs", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Prayer restore comparison", "require": ["Module:Coins", "Module:Mw.html extension", "Module:RecursiveExchange"]}
+{"page_name": "Module:PrayerList", "require": ["Module:Mw.html extension", "Module:Round", "Module:Yesno"]}
+{"page_name": "Module:Probability", "require": ["Module:Array", "libraryUtil"]}
+{"page_name": "Module:PutQuestRewardBucket", "require": ["Module:Addcommas", "Module:Mainonly", "strict"]}
+{"page_name": "Module:Quantity box", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Quest List", "require": ["Module:Infobox Quest", "Module:Members", "Module:QuestDetails", "Module:Yesno", "strict"]}
+{"page_name": "Module:Quest Series Personalities Table", "require": ["Module:Tables"]}
+{"page_name": "Module:Quest navbox", "require": ["Module:Navbox"]}
+{"page_name": "Module:Quest rewards table", "require": ["Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:Quest rewards", "require": ["Module:Arguments", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Quest reworked", "require": ["Module:Array", "Module:Mainonly", "Module:Mw.html extension"]}
+{"page_name": "Module:Quest skill requirement", "require": ["Module:Array", "Module:Yesno", "strict"]}
+{"page_name": "Module:QuestDetails", "require": ["Module:Infobox", "Module:LeagueRegion", "Module:Mainonly", "Module:Questreq", "Module:RecursiveQuestSkillReq", "Module:Yesno", "strict"]}
+{"page_name": "Module:R2R flags", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Raffle table", "require": ["Module:Addcommas", "Module:Coins", "Module:ExchangeLite", "Module:Mw.html extension"]}
+{"page_name": "Module:Recipe Tree Search", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:TableTools", "Module:Yesno", "strict"]}
+{"page_name": "Module:Recipe Tree Search/Sandbox", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:TableTools", "Module:Yesno", "strict"]}
+{"page_name": "Module:Recipe list", "require": ["Module:Addcommas", "Module:Array", "Module:Exchange", "Module:ExchangeLite", "Module:Paramtest", "Module:Plink", "Module:Purge", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"page_name": "Module:Recipe materials", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Recommended equipment", "require": ["Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:RecurringTable", "require": ["Module:Edit button", "Module:Paramtest"]}
+{"page_name": "Module:RecursiveExchange", "require": ["Module:Addcommas", "Module:ExchangeLite", "Module:Recipes/Data", "Module:Yesno"]}
+{"page_name": "Module:ResearchLine", "require": ["Module:Addcommas", "Module:Currency Image", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:ResearchTableHead", "require": ["Module:Arguments", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:RfW", "require": ["Module:Array", "Module:Yesno"]}
+{"page_name": "Module:Rgba", "require": ["Module:LibraryUtil"]}
+{"page_name": "Module:Ritual component cost", "require": ["Module:Arguments", "Module:CVTotal", "Module:Currency", "Module:TemplateUtil"]}
+{"page_name": "Module:Rock list", "require": ["Module:Array", "Module:Map/templates", "Module:Mw.html extension", "Module:Plink", "strict"]}
+{"page_name": "Module:Root timers", "require": ["Module:Form calculator", "Module:Yesno"]}
+{"page_name": "Module:Rotations", "require": ["Module:Purge"]}
+{"page_name": "Module:Rotations/Farming Requests", "require": ["Module:Purge", "Module:Rotations/Farming Requests/data", "Module:Rotations/RsRandom"]}
+{"page_name": "Module:Rotations/Jewels", "require": ["Module:Purge", "Module:Rotations/RsRandom"]}
+{"page_name": "Module:Rotations/Pumpkin Parties", "require": ["Module:Rotations", "Module:Yesno"]}
+{"page_name": "Module:Rotations/Shattered Worlds", "require": ["Module:Array", "Module:Purge", "Module:Rotations", "Module:Rotations/RsRandom", "Module:Rotations/Shattered Worlds/data"]}
+{"page_name": "Module:Rotations/Wilderness Flash Events", "require": ["Module:Mw.html extension", "Module:Rotations", "Module:Yesno"]}
+{"page_name": "Module:Rotations/js", "require": ["Module:Map/templates", "Module:Yesno"]}
+{"page_name": "Module:Round", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Rsday", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Rune Goldberg Machine", "require": ["Module:Coins"]}
+{"page_name": "Module:Rune matrix", "require": ["Module:Coins"]}
+{"page_name": "Module:Rune pads calculator", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:SCTable", "require": ["Module:Paramtest", "Module:Skill clickpic"]}
+{"page_name": "Module:Salvage info", "require": ["Module:ExchangeLite", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/Age", "require": ["Module:%%", "Module:Mtext['txt-module-convertnumeric']"]}
+{"page_name": "Module:Sandbox/ConvertNumeric", "require": ["strict"]}
+{"page_name": "Module:Sandbox/Cook Me Plox/2", "require": ["Module:Sandbox/Cook Me Plox/AlchData"]}
+{"page_name": "Module:Sandbox/Cqm/I", "require": ["Module:Edit button"]}
+{"page_name": "Module:Sandbox/JaydenKieran", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/Sethboi", "require": ["Module:Experience", "Module:Hiscores", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/Sevto/test", "require": ["Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:3tim", "require": ["Module:Coins"]}
+{"page_name": "Module:Sandbox/User:4madness/GESmithedItemsSet", "require": ["Module:Exchange", "Module:Sandbox/User:4madness/SmithedItems", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:4madness/ParamSum", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:9696/Module:AchievementsTest", "require": ["Module:Achievement requirement", "Module:Achievement util", "Module:Arguments", "Module:Array", "Module:Mw.html extension", "Module:TableTools", "Module:Tables", "Module:Yesno", "libraryUtil", "strict"]}
+{"page_name": "Module:Sandbox/User:AdituV/Rune Goldberg Ironman", "require": ["Module:Currency", "Module:Mw.html extension", "Module:Purge", "Module:Rotations/RsRandom"]}
+{"page_name": "Module:Sandbox/User:Aescopalus", "require": ["Module:ImageInfo", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Aescopalus/2", "require": ["Module:Switchfobox multi"]}
+{"page_name": "Module:Sandbox/User:Alchez", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Alsang", "require": ["Module:Coins", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Tooltip", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Alsang/Artefact Storage", "require": ["Module:Chart data", "Module:Mw.html extension", "Module:TableTools", "strict"]}
+{"page_name": "Module:Sandbox/User:Alsang/Handlers", "require": ["Module:Arch-Glacor calculator", "Module:Array", "Module:Probability", "Module:Sandbox/User:Alsang", "Module:Sandbox/User:Alsang/Data", "Module:TableTools", "Module:Telos calculator", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Alsang/ItemExchange", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Alsang/Teleports", "require": ["Module:Map/templates", "Module:TableTools"]}
+{"page_name": "Module:Sandbox/User:Alsang/fakeJson", "require": ["strict"]}
+{"page_name": "Module:Sandbox/User:Alsang/presets", "require": ["Module:Edit button", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Arckange/Calculator:Experience Buffs", "require": ["Module:Addcommas", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Arkevorkhat", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Arkeyology/ELTasksClues", "require": ["strict"]}
+{"page_name": "Module:Sandbox/User:Baldwin/Essence", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Betsan/foo", "require": ["Module:Coins image", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Betsan/geode", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Betsan/rock", "require": ["Module:Addcommas", "Module:Exchange", "Module:Infobox", "Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Big Archive/Skill calc/eltGenerator", "require": ["Module:Addcommas", "Module:Coins", "Module:Currency", "Module:Number", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Big Archive/SkillCalc", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Big Archive/Skill calc/eltGenerator", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:BlackHawk/Cosmetic override gallery", "require": ["Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:BlackHawk/Databox Reclaim", "require": ["Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:BlackHawk/DropSubmissionChecker", "require": ["Module:Data/%", "Module:Mw.html extension", "Module:Schema/%"]}
+{"page_name": "Module:Sandbox/User:BlackHawk/Item collection", "require": ["strict"]}
+{"page_name": "Module:Sandbox/User:BlackHawk/Merchandise table", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Brenr", "require": ["Module:Paramtest", "Module:Tooltip"]}
+{"page_name": "Module:Sandbox/User:Brenr/1", "require": ["Module:Sandbox/User:Brenr"]}
+{"page_name": "Module:Sandbox/User:Brubsby/Div Loc Data", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Infobox Item", "require": ["Module:Calcvalue formatter", "Module:Exchange", "Module:ExchangeData", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Infobox Scenery", "require": ["Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Infobox Shop", "require": ["Module:Clean image", "Module:Mainonly", "Module:Sandbox/User:CephHunter/Infobox", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Infobox utils", "require": ["Module:Addcommas", "Module:Mainonly", "Module:Yesno", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Infobox", "require": ["Module:Sandbox/User:CephHunter/Infobox utils", "Module:Sandbox/User:CephHunter/InfoboxBuilder", "Module:Switch infobox", "Module:Yesno", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:CephHunter/InfoboxBuilder", "require": ["Module:Clean image", "Module:Edit button", "Module:Mw.html extension", "Module:Sandbox/User:CephHunter/Infobox utils", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:CephHunter/Lua guide helper modules list", "require": ["Module:Array", "Module:DPLlua", "Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:CephHunter/luaDPL/Helper", "require": ["Module:Static"]}
+{"page_name": "Module:Sandbox/User:Coconutsnuts", "require": ["Module:Arguments", "Module:Mw.html extension", "strict"]}
+{"page_name": "Module:Sandbox/User:Coconutsnuts/TACalculator", "require": ["Module:Form calculator", "Module:Plink"]}
+{"page_name": "Module:Sandbox/User:Coconutsnuts/Variant", "require": ["Module:Hatnote", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Cook Me Plox", "require": ["Module:Exchange"]}
+{"page_name": "Module:Sandbox/User:Coulson72", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Crazye97", "require": ["Module:Rotations", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Crolut/Furniture list", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Crolut/Item quantity", "require": ["Module:Addcommas", "Module:Arguments", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Crolut/New skill calc/Calculator/Experience Buffs", "require": ["Module:Addcommas", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Crolut/New skill calc/Skill calc/common", "require": ["libraryUtil"]}
+{"page_name": "Module:Sandbox/User:Crolut/New skill calc/Skill calc/priceGenerator", "require": ["Module:Component costs", "Module:Exchange", "Module:Paramtest", "Module:Pop resource cost", "Module:Sandbox/User:Crolut/New skill calc/Skill calc/common", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:Crolut/Plink", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:Crolut/Protean Item", "require": ["Module:Array", "Module:Experience", "Module:Number", "Module:Protean Data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Crolut/Skill info", "require": ["Module:Edit button", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Quantity box", "Module:Skill clickpic", "Module:Skill info/presets", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Csp713/Potion costs", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Czabel", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Dalethium", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest", "Module:Reftag"]}
+{"page_name": "Module:Sandbox/User:DarkNITE/Pet", "require": ["Module:Userbox"]}
+{"page_name": "Module:Sandbox/User:DillonRegi", "require": ["Module:Currency", "Module:Exchange"]}
+{"page_name": "Module:Sandbox/User:Dreke13", "require": ["Module:Currencies"]}
+{"page_name": "Module:Sandbox/User:Druanach", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Number"]}
+{"page_name": "Module:Sandbox/User:Elder Mah", "require": ["Module:Addcommas", "Module:Exchange"]}
+{"page_name": "Module:Sandbox/User:Elessar2/ArchCollDump", "require": ["Module:DPLlua", "Module:Logger"]}
+{"page_name": "Module:Sandbox/User:Eterno HC/Item Location Map", "require": ["Module:Map", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Fearthe1337/Animal timers", "require": ["Module:Form calculator", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Foehammer/FortForinthryXP", "require": ["Module:Addcommas", "Module:Currency", "Module:Number", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Gamedolf/pulsecore", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/Variant", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/arch", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/archive", "require": ["Module:DPLlua", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/bon", "require": ["Module:Addcommas", "Module:Edit button", "Module:Mainonly", "Module:Paramtest", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/bon2", "require": ["Module:Addcommas", "Module:Edit button", "Module:Mainonly", "Module:Paramtest", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/buckets", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/copytemplate", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/dis", "require": ["Module:DPLlua", "Module:Disassemble/data", "Module:Disassembly material calculator/data"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/dyepl", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/fastgep", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/gemwexamine", "require": ["Module:Exchange/%"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/gesubst", "require": ["Module:Exchange/%"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/item", "require": ["Module:Addcommas", "Module:Exchange", "Module:Infobox", "Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/monsterlevels", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/prayer", "require": ["Module:LeagueRegion"]}
+{"page_name": "Module:Sandbox/User:Gaz Lloyd/thingy", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Habblet/Popcalc", "require": ["Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Habblet/pss", "require": ["Module:Chart data"]}
+{"page_name": "Module:Sandbox/User:Hayseedsara", "require": ["Module:Addcommas", "Module:Calcvalue formatter", "Module:Edit button", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Hoppingmad9/Copy/Rotations/Farming Requests", "require": ["Module:Purge", "Module:Rotations/Farming Requests/data", "Module:Rotations/RsRandom"]}
+{"page_name": "Module:Sandbox/User:Hoppingmad9/Farming Request Tracker", "require": ["Module:Rotations/Farming Requests"]}
+{"page_name": "Module:Sandbox/User:Hoppingmad9/GetNonCombatRaresInfo", "require": ["Module:Get drop info"]}
+{"page_name": "Module:Sandbox/User:Hypermice/Module:Form calculator", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Hypermice/Module:Skill calc", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Hypermice/Module:Skill calc/Agility/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Construction/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Cooking/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Crafting/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Firemaking/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Fishing/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Fletching/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Herblore/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Hunter/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Mining/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Prayer/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Runecrafting/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Smithing/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Summoning/data", "Module:Sandbox/User:Hypermice/Module:Skill calc/Woodcutting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:I Am Me", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:IMath", "require": ["Module:Chart data", "Module:Sandbox/User:IMath/data"]}
+{"page_name": "Module:Sandbox/User:IMath/Archaeology/Excavation Hotspot", "require": ["Module:Addcommas", "Module:Mw.html extension", "Module:Number", "Module:Plink", "Module:Sandbox/User:IMath/Archaeology/Common"]}
+{"page_name": "Module:Sandbox/User:IMath/Archaeology/Requirements", "require": ["Module:Array", "Module:Mw.html extension", "Module:Skill clickpic", "Module:SkillUtils/Data/Archaeology Materials", "Module:Yesno", "strict"]}
+{"page_name": "Module:Sandbox/User:IMath/BucketGet", "require": ["Module:IDListUtils"]}
+{"page_name": "Module:Sandbox/User:IMath/BucketSandbox", "require": ["Module:Addcommas", "Module:Array", "Module:IDListUtils", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:IMath/Chart data", "require": ["Module:Array", "Module:Chart data/Colors", "Module:LibraryUtil", "Module:Paramtest", "Module:Rgba"]}
+{"page_name": "Module:Sandbox/User:IMath/Charts", "require": ["Module:Array", "Module:Rgba", "Module:Sandbox/User:IMath/Chart data", "Module:SkillUtils", "Module:SkillUtils/HatchetData"]}
+{"page_name": "Module:Sandbox/User:IMath/Construction list", "require": ["Module:Addcommas", "Module:Arguments", "Module:Mw.html extension", "Module:Plink", "Module:Skill clickpic", "strict"]}
+{"page_name": "Module:Sandbox/User:IMath/IDListUtils", "require": ["libraryUtil"]}
+{"page_name": "Module:Sandbox/User:IMath/Infobox Archaeology/Excavation hotspot list", "require": ["Module:Mw.html extension", "Module:Skill clickpic", "strict"]}
+{"page_name": "Module:Sandbox/User:IMath/Infobox Archaeology/Excavation site caches", "require": ["Module:Mw.html extension", "Module:Plink", "Module:Skill clickpic", "Module:SkillUtils/Data/Archaeology Materials", "strict"]}
+{"page_name": "Module:Sandbox/User:IMath/Infobox Excavation", "require": ["Module:Mw.html extension", "Module:Plink", "Module:Skill clickpic", "Module:SkillUtils/Data/Archaeology Materials", "strict"]}
+{"page_name": "Module:Sandbox/User:IMath/Infobox Pet", "require": ["Module:Sandbox/User:IMath/InfoboxBuilder"]}
+{"page_name": "Module:Sandbox/User:IMath/Infobox", "require": ["Module:Tabber"]}
+{"page_name": "Module:Sandbox/User:IMath/InfoboxBuilder", "require": ["Module:Tabber"]}
+{"page_name": "Module:Sandbox/User:IMath/Item ID list", "require": ["Module:Array", "Module:Sandbox/User:IMath/IDListUtils"]}
+{"page_name": "Module:Sandbox/User:IMath/Quest", "require": ["Module:Mainonly", "Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:IMath/plotter", "require": ["Module:Chart data", "Module:Sandbox/User:IMath/data", "Module:Sandbox/User:IMath/data2"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Form calculator", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test", "require": ["Module:Addcommas", "Module:Currency Image", "Module:Infobox", "Module:Mainonly", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test2", "require": ["Module:Infobox", "Module:Mainonly", "Module:Questreq", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test4", "require": ["Module:FloorNumber", "Module:Map", "Module:Tilemarkers", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test5", "require": ["Module:Addcommas", "Module:Calcvalue formatter", "Module:Infobox", "Module:Mainonly", "Module:User error"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test6", "require": ["Module:Mw.html extension", "Module:Slayer assignments", "Module:Weakness clickpic/data"]}
+{"page_name": "Module:Sandbox/User:Icejash18/Test7", "require": ["Module:Array"]}
+{"page_name": "Module:Sandbox/User:Ikbenbeter/Overloads", "require": ["Module:Addcommas", "Module:Coins", "Module:GETotal", "Module:Number", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Ikbenbeter/Slayer weight calculator", "require": ["Module:Addcommas", "Module:Experience", "Module:Paramtest", "Module:Slayer weightings", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Im Wired In", "require": ["strict"]}
+{"page_name": "Module:Sandbox/User:Im a Jayhawk/Auto Increment", "require": ["Module:Arguments"]}
+{"page_name": "Module:Sandbox/User:Im a Jayhawk/Thieving", "require": ["Module:Paramtest", "Module:Skilling success chart", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator", "require": ["Module:Addcommas", "Module:Array", "Module:Chart data", "Module:Form calculator", "Module:Probability", "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator/Clue/Data", "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator/Clue/Handlers", "Module:TableTools", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator/Clue/Handlers", "require": ["Module:Array", "Module:Probability", "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator", "Module:Sandbox/User:Intercal/BaseCollectionLogCalculator/Clue/Data", "Module:TableTools"]}
+{"page_name": "Module:Sandbox/User:ItsTroyYouDummy", "require": ["Module:Mw"]}
+{"page_name": "Module:Sandbox/User:Jetien/SlayerMasters", "require": ["Module:Mw.html extension", "Module:Slayer assignments"]}
+{"page_name": "Module:Sandbox/User:Juliantup598/Sandbox", "require": ["Module:Exchange", "Module:Members", "Module:Number", "Module:Skill clickpic", "Module:Time", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Juliantup598/Traveling Merchant Selection calculator", "require": ["Module:Rotations/Merchant", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Ku", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Sandbox/User:Lapis/Merch", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Lapis/Quest", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Lathow/Pof timers nobreeding", "require": ["Module:Form calculator", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Lathow/Root timers nobreeding", "require": ["Module:Form calculator", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:LegendOfBrian/Database", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:Lev97", "require": ["Module:Exchange"]}
+{"page_name": "Module:Sandbox/User:LoftyGoals/FarmingCalc", "require": ["Module:ExchangeLite", "Module:Skill calc/Farming/data"]}
+{"page_name": "Module:Sandbox/User:Makeshift/Module:Skill calc", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Makeshift/Module:Skill calc/Herblore/data", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Makeshift/Module:Skill calc/eltGenerator", "require": ["Module:Addcommas", "Module:Coins", "Module:Currency", "Module:Number", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Manfegor/UserModules", "require": ["Module:ExchangeLite", "Module:Shop locations list"]}
+{"page_name": "Module:Sandbox/User:Manpaint55", "require": ["Module:Addcommas", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Mat2PL", "require": ["Module:Edit button", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Sandbox/User:Me Eat Books/test", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Merds", "require": ["Module:Purge"]}
+{"page_name": "Module:Sandbox/User:Mordalthunder/ItemLine", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:MrDew/DropsChecker", "require": ["Module:Data/%", "Module:Mw.html extension", "Module:Schema/%"]}
+{"page_name": "Module:Sandbox/User:MrDew/TestStuff", "require": ["Module:Coins", "Module:Currency", "Module:Debug"]}
+{"page_name": "Module:Sandbox/User:Mshaugh/Module:Skill calc", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Sandbox/User:Mshaugh/Module:Skill calc/Construction/data", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Myles Prower/Infobox Item", "require": ["Module:Addcommas", "Module:Exchange", "Module:Infobox", "Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Myles Prower/MiningGeode", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Myles Prower/Skill calc", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:GETotal", "Module:Number", "Module:Silverhawks/data", "Module:Skill calc/Agility/data", "Module:Skill calc/Archaeology/collections/data", "Module:Skill calc/Archaeology/data", "Module:Skill calc/Construction/data", "Module:Skill calc/Cooking/data", "Module:Skill calc/Crafting/data", "Module:Skill calc/Divination/data", "Module:Skill calc/Dungeoneering/data", "Module:Skill calc/Farming/data", "Module:Skill calc/Firemaking/data", "Module:Skill calc/Fishing/data", "Module:Skill calc/Fletching/data", "Module:Skill calc/Herblore/data", "Module:Skill calc/Herblore/sandbox/data", "Module:Skill calc/Hunter/data", "Module:Skill calc/Invention/data", "Module:Skill calc/Magic/data", "Module:Skill calc/Mining/data", "Module:Skill calc/Prayer/data", "Module:Skill calc/Runecrafting/data", "Module:Skill calc/Slayer/Assignments/data", "Module:Skill calc/Slayer/data", "Module:Skill calc/Smithing/data", "Module:Skill calc/Summoning/data", "Module:Skill calc/Thieving/data", "Module:Skill calc/Woodcutting/data", "Module:Skill calc/bonusGenerator", "Module:Skill calc/eltGenerator", "Module:Skill calc/elts", "Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Nayfaan/Gadget-perksearch-core", "require": ["Module:Sandbox/User:Nayfaan/Gadget-perksearch-core/data"]}
+{"page_name": "Module:Sandbox/User:NoobDasnet", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:NoobDasnet/Bolt costs", "require": ["Module:Currency", "Module:Exchange"]}
+{"page_name": "Module:Sandbox/User:Onyxsink/DropChance", "require": ["Module:Probability"]}
+{"page_name": "Module:Sandbox/User:Onyxsink/pvm", "require": ["Module:Component costs", "Module:Currency short", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Paramtest", "Module:Perk link", "Module:Sandbox/User:Onyxsink/pvm/data", "Module:Sandbox/User:Onyxsink/pvm/perks"]}
+{"page_name": "Module:Sandbox/User:Onyxsink/pvm/weapons/data", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:Onyxsink/tusofftaskentry", "require": ["Module:Array", "Module:Paramtest", "Module:Probability"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/colorScaleDemo", "require": ["Module:Sandbox/User:Oo00oo00oO/conditionalWikiTable", "Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/conditionalWikiTable", "require": ["Module:Sandbox/User:Oo00oo00oO/htmlcsscolors", "Module:Sandbox/User:Oo00oo00oO/profitable2", "Module:Sandbox/User:Oo00oo00oO/utils", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/prettierHTMLCode", "require": ["Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/profitable", "require": ["Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/testargs", "require": ["Module:Sandbox/User:Oo00oo00oO/utils"]}
+{"page_name": "Module:Sandbox/User:Oo00oo00oO/utils", "require": ["Module:DebugModulePaths[debugPathVersion]"]}
+{"page_name": "Module:Sandbox/User:Pavocado", "require": ["Module:Navbox"]}
+{"page_name": "Module:Sandbox/User:Peloreus/Potions", "require": ["Module:Coins", "Module:RecursiveExchange"]}
+{"page_name": "Module:Sandbox/User:Pixelmation", "require": ["Module:Experience", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Pixelmation/Protean", "require": ["Module:Experience", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Potatoart", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Potatoart/MapCollection", "require": ["Module:Map", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Robert571", "require": ["Module:Arguments", "Module:Sandbox/User:Robert571/TableTools"]}
+{"page_name": "Module:Sandbox/User:Robert571/Slayer Master table", "require": ["Module:Sandbox/User:Robert571/Slayer assignments"]}
+{"page_name": "Module:Sandbox/User:Robert571/Slayer assignments by Master", "require": ["Module:Mw.html extension", "Module:Slayer assignments", "Module:Slayer assignments/disambig", "Module:TableTools"]}
+{"page_name": "Module:Sandbox/User:Robert571/TableTools", "require": ["Module:Exponential search", "libraryUtil"]}
+{"page_name": "Module:Sandbox/User:Sahima Badir/APC", "require": ["Module:%"]}
+{"page_name": "Module:Sandbox/User:Salix/SAT", "require": ["Module:Tables"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/3", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/4", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/5", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/Scripture of Jas and Ful comparison", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/Scripture of Jas", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/Scriptures", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/animatedead", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/combineddevo", "require": ["Module:Mw.html extension", "Module:Perk link", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/critprob", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/deathward", "require": ["Module:Chart data"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/divert", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/ecb", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/fungal shield", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/genocidal", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/hmag", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/luckyabsorbative", "require": ["Module:Mw.html extension", "Module:Perk link", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/ruby", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/sgb", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/soa", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sfoxrs/zammy", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Sandbox/User:Shaunypwns", "require": ["Module:Addcommas", "Module:Experience", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Shedokan/Tetracompass table", "require": ["Module:Addcommas", "Module:Currency short", "Module:Exchange", "Module:Sandbox/User:Tanrockstan34/ArchaeologyData", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Simsarmy/Module:FullProcess", "require": ["Module:Currency short", "Module:Exchange", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Sandbox/User:Simsarmy/Module:QuestDetails", "require": ["Module:Infobox", "Module:Mainonly", "Module:Sandbox/User:Simsarmy/Module:Questreq", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Soronbe/DropLogCalc", "require": ["Module:Array", "Module:Chart data", "Module:Form calculator", "Module:Probability", "Module:Sandbox/User:Soronbe/DropLogCalc/Data", "Module:Sandbox/User:Soronbe/DropLogCalc/Handlers", "Module:TableTools", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Soronbe/DropLogCalc/Handlers", "require": ["Module:Array", "Module:Probability", "Module:Sandbox/User:Soronbe/DropLogCalc", "Module:Sandbox/User:Soronbe/DropLogCalc/Data", "Module:TableTools"]}
+{"page_name": "Module:Sandbox/User:Soronbe/TelosCalc", "require": ["Module:Array", "Module:Chart data", "Module:Coins", "Module:Exchange", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sparky Kitty/GE", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Sparta142/Drop cleaning", "require": ["Module:Arguments"]}
+{"page_name": "Module:Sandbox/User:Sparta142/Infobox Artefact", "require": ["Module:Array", "Module:Infobox", "Module:Mainonly", "strict"]}
+{"page_name": "Module:Sandbox/User:Sparta142/Infobox Item", "require": ["Module:Addcommas", "Module:Calcvalue formatter", "Module:Edit button", "Module:Exchange", "Module:ExchangeData", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:User error", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Sparta142/Patch table", "require": ["Module:Addcommas", "Module:Array", "Module:Currency", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Round", "Module:Skill clickpic", "Module:User error"]}
+{"page_name": "Module:Sandbox/User:Stoic Hedon", "require": ["Module:Armoury"]}
+{"page_name": "Module:Sandbox/User:Strauburn", "require": ["Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Suity/msdata", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:Talulah/Herblore", "require": ["Module:Addcommas", "Module:Currency", "Module:Exchange", "Module:Skill clickpic"]}
+{"page_name": "Module:Sandbox/User:Tanrockstan34/ArchaeologyCalculator", "require": ["Module:Addcommas", "Module:Currency", "Module:Currency Image", "Module:Exchange", "Module:Experience", "Module:Lamp", "Module:Sandbox/User:Tanrockstan34/ArchaeologyData"]}
+{"page_name": "Module:Sandbox/User:TehKittyCat", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:ThaFrenchFry/Module:Shop locations list", "require": ["Module:Addcommas", "Module:Array", "Module:Currency Image", "Module:LeagueRegion", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Thebad88/SilverhawksImproved", "require": ["Module:Addcommas", "Module:Currency short", "Module:ExchangeLite", "Module:Experience/data", "Module:Silverhawks/data"]}
+{"page_name": "Module:Sandbox/User:ThetaZero/Lua/Module3", "require": ["Module:Addcommas", "Module:Exchange", "Module:Infobox", "Module:Mainonly", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Tidus ll", "require": ["Module:ExchangeLite"]}
+{"page_name": "Module:Sandbox/User:Tinwerume/Skill calc/Construction/data", "require": ["Module:Sandbox/User:Tinwerume/Skill calc/recipe utils"]}
+{"page_name": "Module:Sandbox/User:Tinwerume/Skill calc/Cooking/data", "require": ["Module:Sandbox/User:Tinwerume/Skill calc/recipe utils"]}
+{"page_name": "Module:Sandbox/User:Tinwerume/Skill calc/Crafting/data", "require": ["Module:Skill calc/recipeUtils"]}
+{"page_name": "Module:Sandbox/User:Tinwerume/Skill calc/Fletching/data", "require": ["Module:Sandbox/User:Tinwerume/Skill calc/recipe utils"]}
+{"page_name": "Module:Sandbox/User:Tinwerume/Skill calc/Summoning/data", "require": ["Module:Sandbox/User:Tinwerume/Skill calc/recipe utils"]}
+{"page_name": "Module:Sandbox/User:TreganVetu/DropPerKill", "require": ["Module:Coins image", "Module:Exchange", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Umlaught/Fletching xp", "require": ["Module:Addcommas", "Module:Arguments", "Module:Currency", "Module:ExchangeLite", "Module:Mw.html extension", "Module:Number", "strict"]}
+{"page_name": "Module:Sandbox/User:Umlaught/Herb calc row", "require": ["Module:Coins", "Module:ExchangeLite", "Module:Paramtest", "strict"]}
+{"page_name": "Module:Sandbox/User:Umlaught/Monsters in Slayer category", "require": ["Module:Arguments", "Module:Mw.html extension", "Module:TableTools", "Module:Weakness clickpic/data"]}
+{"page_name": "Module:Sandbox/User:Varied2350/Tilemarker bucket/TilemarkerLine", "require": ["Module:Paramtest", "Module:Sandbox/User:Varied2350/Tilemarkers bucket/Tilemarkers map", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:Varied2350/Tilemarkers bucket/Tilemarkers map", "require": ["Module:FloorNumber", "Module:Mainonly", "Module:Map", "Module:Tilemarkers", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:XVaTs/WoodcuttingAdvCalc", "require": ["Module:Currency", "Module:Exchange", "Module:Experience", "Module:Mw.html extension", "Module:Sandbox/User:XVaTs/WoodcuttingAdvData"]}
+{"page_name": "Module:Sandbox/User:Yamie1994", "require": ["Module:Array", "Module:Paramtest"]}
+{"page_name": "Module:Sandbox/User:Z o w o", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Recolours", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/User:ZodBain/Checker", "require": ["Module:Hiscores"]}
+{"page_name": "Module:Sandbox/User:ₐᶫᶫₑ", "require": ["Module:Array", "Module:DPLlua", "Module:Fishing chance calculator/data", "Module:Mw.html extension", "Module:Plink"]}
+{"page_name": "Module:Sandbox/user:Juliantup598/Barrows calculator", "require": ["Module:Coins", "Module:Exchange", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox/user:ford country", "require": ["Module:LeagueRegion", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Sandbox:User:Crolut/Skill calc/eltGenerator", "require": ["Module:Addcommas", "Module:Currency", "Module:Number", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Sandnavbox", "require": ["Module:Tnavbar", "Module:Yesno"]}
+{"page_name": "Module:Sceptre of the Gods Calculator", "require": ["Module:Addcommas", "Module:Array", "Module:Chart data", "Module:Probability", "Module:Yesno"]}
+{"page_name": "Module:Scriptures calculator", "require": ["Module:Chart data", "Module:Yesno"]}
+{"page_name": "Module:SellersLine", "require": ["Module:Addcommas", "Module:Coins image", "Module:Edit button"]}
+{"page_name": "Module:Shark soup", "require": ["Module:Currencies", "Module:Plink"]}
+{"page_name": "Module:Shop locations list", "require": ["Module:Addcommas", "Module:Array", "Module:Currency Image", "Module:LeagueRegion", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Shop locations list/sandbox", "require": ["Module:Addcommas", "Module:Currency Image", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:ShopList", "require": ["Module:LeagueRegion", "Module:Members", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Silverhawks/data", "require": ["Module:Lamp"]}
+{"page_name": "Module:Similar Vars", "require": ["Module:Navbox"]}
+{"page_name": "Module:Skill calc/Crafting/data", "require": ["Module:Skill calc/recipeUtils"]}
+{"page_name": "Module:Skill calc/eltGenerator", "require": ["Module:Addcommas", "Module:Currency", "Module:Number", "Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Skill calc/eltGenerator/sandbox", "require": ["Module:Addcommas", "Module:Coins", "Module:Currency", "Module:Number", "Module:Tables"]}
+{"page_name": "Module:Skill guide", "require": ["Module:Addcommas", "Module:Coins", "Module:Experience", "Module:Skill guide/Fletching/data", "Module:Skill guide/Fletching/prices", "Module:Skill guide/Fletching2/data", "Module:Skill guide/Fletching2/prices", "Module:Tables"]}
+{"page_name": "Module:Skill guide/Fletching2/prices", "require": ["Module:Exchange"]}
+{"page_name": "Module:Skill info", "require": ["Module:Array", "Module:Edit button", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Quantity box", "Module:Skill clickpic", "Module:Skill info/presets", "Module:Yesno"]}
+{"page_name": "Module:Skill info/presets", "require": ["Module:Edit button", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Skill pet calculator", "require": ["Module:Addcommas", "Module:Array", "Module:Chart data", "Module:Form calculator"]}
+{"page_name": "Module:Skill table", "require": ["Module:Members", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:SkillUtils", "require": ["Module:Array", "Module:Probability", "Module:SkillUtils/HatchetData", "Module:SkillUtils/SeedData", "Module:SkillUtils/TreeData", "libraryUtil"]}
+{"page_name": "Module:SkillUtils/Distributions", "require": ["Module:Chart data", "Module:Probability"]}
+{"page_name": "Module:SkillUtils/HarvestBuffs/helpers", "require": ["Module:Array", "Module:SkillUtils/HarvestBuffs"]}
+{"page_name": "Module:Skilling success chart original", "require": ["Module:Chart data"]}
+{"page_name": "Module:Skilling success chart", "require": ["Module:Chart data", "Module:Paramtest"]}
+{"page_name": "Module:Skilling success chart/cheesewheel", "require": ["Module:Chart data", "Module:Skilling success chart"]}
+{"page_name": "Module:Skilling success chart/dartboard", "require": ["Module:Chart data", "Module:Skilling success chart"]}
+{"page_name": "Module:Skilling success chart/gemcrush", "require": ["Module:Skilling success chart", "Module:Yesno"]}
+{"page_name": "Module:Skilling success chart/trollinvasion", "require": ["Module:Chart data", "Module:Skilling success chart"]}
+{"page_name": "Module:Slayer Masters who assign Slayer category", "require": ["Module:Mw.html extension", "Module:Slayer assignments"]}
+{"page_name": "Module:Slayer Tasks by Master", "require": ["Module:Mw.html extension", "Module:Round", "Module:Skill clickpic", "Module:Slayer assignments/Chaeldar", "Module:Slayer assignments/Duradel", "Module:Slayer assignments/Jacquelyn", "Module:Slayer assignments/Kuradal", "Module:Slayer assignments/Laniakea", "Module:Slayer assignments/Mandrith", "Module:Slayer assignments/Mazchna", "Module:Slayer assignments/Morvran", "Module:Slayer assignments/Sumona", "Module:Slayer assignments/The Raptor", "Module:Slayer assignments/Turael", "Module:Slayer assignments/Vannaka", "Module:Slayer assignments/disambig", "Module:Slayer assignments/normalise", "strict"]}
+{"page_name": "Module:Slayer weight calculator", "require": ["Module:Addcommas", "Module:Experience", "Module:Paramtest", "Module:Slayer weightings", "Module:Yesno"]}
+{"page_name": "Module:Slayer weightings/util", "require": ["libraryUtil"]}
+{"page_name": "Module:SlayerTaskRow", "require": ["Module:Yesno"]}
+{"page_name": "Module:Smuggler price", "require": ["Module:Currency"]}
+{"page_name": "Module:SpecialAttackList", "require": ["Module:Mw.html extension", "Module:Plink", "strict"]}
+{"page_name": "Module:Spell cost table", "require": ["Module:Coins", "Module:Exchange", "Module:Mw.html extension", "Module:Paramtest", "Module:Plink", "Module:Tooltip", "Module:Yesno"]}
+{"page_name": "Module:Spell table", "require": ["Module:Clean image"]}
+{"page_name": "Module:SpellList", "require": ["Module:Array", "Module:Clean image", "Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Spike Harness calculator", "require": ["Module:Mw.html extension", "Module:Yesno", "strict"]}
+{"page_name": "Module:Splash Zone", "require": ["Module:LeagueRegion", "Module:Mw.html extension", "Module:TableTools", "Module:Yesno"]}
+{"page_name": "Module:Split Soul calculator", "require": ["Module:Mw.html extension", "Module:Yesno"]}
+{"page_name": "Module:Spring cleaner row", "require": ["Module:Coins", "Module:Exchange", "Module:Mw.html extension", "Module:Round", "Module:Skill clickpic"]}
+{"page_name": "Module:Star", "require": ["Module:Lamp", "strict"]}
+{"page_name": "Module:Statbox", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Store price", "require": ["Module:Currency", "Module:Currency Image"]}
+{"page_name": "Module:StoreLine", "require": ["Module:Array", "Module:Currency Image", "Module:Exchange", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"page_name": "Module:StoreLine/sandbox", "require": ["Module:Array", "Module:Currency Image", "Module:Exchange", "Module:Mainonly", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:StoreTableHead", "require": ["Module:Arguments", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:String count", "require": ["Module:Arguments", "Module:Yesno"]}
+{"page_name": "Module:Summoning shard return", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Superlatives", "require": ["Module:Addcommas", "Module:Mw.html extension", "Module:Tables"]}
+{"page_name": "Module:Switch infobox", "require": ["Module:Yesno", "strict"]}
+{"page_name": "Module:Switch infobox/sandbox", "require": ["Module:Yesno"]}
+{"page_name": "Module:Synced switch", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Synced switch/sandbox", "require": ["Module:Paramtest"]}
+{"page_name": "Module:THGem", "require": ["Module:Coins image"]}
+{"page_name": "Module:Table list", "require": ["Module:Achievement description", "Module:Mw.html extension", "Module:Paramtest", "Module:Yesno", "strict"]}
+{"page_name": "Module:TableTools", "require": ["libraryUtil"]}
+{"page_name": "Module:Talkheader", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Task", "require": ["Module:DPLlua", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Teleportation", "require": ["Module:Map/templates", "Module:TableTools"]}
+{"page_name": "Module:Telos calculator", "require": ["Module:Array", "Module:Chart data", "Module:Coins", "Module:Exchange", "Module:Telos calculator/Uniques", "Module:Yesno"]}
+{"page_name": "Module:Telos calculator/Uniques", "require": ["Module:Array", "Module:Chart data"]}
+{"page_name": "Module:TemplateUtil", "require": ["Module:StringUtil"]}
+{"page_name": "Module:Temporal Anomaly", "require": ["Module:Form calculator"]}
+{"page_name": "Module:The Final Flurry", "require": ["Module:Chart data", "strict"]}
+{"page_name": "Module:The Last Command", "require": ["Module:Chart data", "strict"]}
+{"page_name": "Module:Thieving success calculator", "require": ["Module:Paramtest", "Module:Skilling success chart", "Module:Yesno"]}
+{"page_name": "Module:Thieving success chart", "require": ["Module:Chart data", "Module:Probability"]}
+{"page_name": "Module:Tier category", "require": ["Module:Arguments", "Module:Mw.html extension"]}
+{"page_name": "Module:Tier search", "require": ["Module:Paramtest"]}
+{"page_name": "Module:TilemarkerLine", "require": ["Module:Paramtest", "Module:Tilemarkers map", "Module:Yesno"]}
+{"page_name": "Module:Tilemarkers map", "require": ["Module:FloorNumber", "Module:Mainonly", "Module:Map", "Module:Tilemarkers", "Module:Yesno"]}
+{"page_name": "Module:Tilemarkers", "require": ["bit32"]}
+{"page_name": "Module:TimeAgo", "require": ["Module:Yesno"]}
+{"page_name": "Module:Title case", "require": ["strict"]}
+{"page_name": "Module:Title table", "require": ["Module:Color convert", "Module:Datesort"]}
+{"page_name": "Module:TitleAnchor", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:TitleAnchor/sandbox", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Tnavbar", "require": ["Module:Yesno"]}
+{"page_name": "Module:Tnavbar/wrapper", "require": ["Module:Arguments", "Module:Tnavbar"]}
+{"page_name": "Module:Tooltip", "require": ["Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Towers solver", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Trader credit value calculator", "require": ["Module:Addcommas"]}
+{"page_name": "Module:Transcript", "require": ["Module:DPLlua"]}
+{"page_name": "Module:Translations/items", "require": ["Module:Translations/items2"]}
+{"page_name": "Module:Translations/npcs", "require": ["Module:Translations/npcs2"]}
+{"page_name": "Module:Treasure Trails reward points calculator", "require": ["Module:Yesno"]}
+{"page_name": "Module:Update big", "require": ["Module:Paramtest"]}
+{"page_name": "Module:Update", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Top icons"]}
+{"page_name": "Module:UpdateList", "require": ["Module:Array", "Module:Mw.html extension"]}
+{"page_name": "Module:Updates by year", "require": ["Module:Mw.html extension"]}
+{"page_name": "Module:Urn calculator", "require": ["Module:Experience"]}
+{"page_name": "Module:User error", "require": ["libraryUtil"]}
+{"page_name": "Module:User:BlackHawk/Infobox Player Appearance", "require": ["Module:Clean image", "Module:Infobox", "Module:Mainonly", "Module:Paramtest", "Module:Recolours", "Module:Yesno"]}
+{"page_name": "Module:User:Dye Lit/ProfitProdCalc", "require": ["Module:Addcommas", "Module:GETotal"]}
+{"page_name": "Module:User:Hoppingmad9/DynamicSlayerMonsterTable", "require": ["Module:Weakness clickpic/data"]}
+{"page_name": "Module:Userbox/bosspet", "require": ["Module:Userbox"]}
+{"page_name": "Module:Uses facility list", "require": ["Module:Addcommas", "Module:Mw.html extension", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno", "strict"]}
+{"page_name": "Module:Uses process list", "require": ["Module:Addcommas", "Module:ExchangeLite", "Module:Paramtest", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Uses tool list", "require": ["Module:Addcommas", "Module:Purge", "Module:Skill clickpic", "Module:Yesno"]}
+{"page_name": "Module:Var States", "require": ["Module:Yesno"]}
+{"page_name": "Module:Variant", "require": ["Module:Hatnote", "Module:Yesno"]}
+{"page_name": "Module:Vault of Hereditas calculator", "require": ["Module:Average drop value", "Module:Coins", "Module:Currency", "Module:Exchange", "Module:Yesno"]}
+{"page_name": "Module:Video table", "require": ["Module:Tables", "Module:Yesno"]}
+{"page_name": "Module:Warband calculator", "require": ["Module:Experience"]}
+{"page_name": "Module:WhatLinksHere directly", "require": ["Module:Array", "Module:DPLlua"]}
+{"page_name": "Module:Wicked pouch", "require": ["Module:Array", "Module:Clean image", "Module:Currency", "Module:Exchange"]}
+{"page_name": "Module:WikianLine", "require": ["Module:Mw.html extension", "Module:Paramtest", "Module:Yesno"]}
+{"page_name": "Module:Woodcutting success chart", "require": ["Module:Array", "Module:SkillUtils/HatchetData", "Module:SkillUtils/TreeData", "Module:Skilling success chart"]}
+{"page_name": "Module:Zamorak LP", "require": ["Module:Arguments", "Module:Mw.html extension", "strict"]}

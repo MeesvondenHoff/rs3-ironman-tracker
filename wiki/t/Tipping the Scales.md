@@ -1,0 +1,33 @@
+# Tipping the Scales
+
+Bron: https://runescape.wiki/w/Tipping_the_Scales (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36925687 · 2026-01-28
+
+{{Infobox POP Voyage
+|name = Tipping the Scales
+|release = 7 January 2014
+|update = Player-Owned Ports - The Next Journey
+|type = trade goods
+|distance_req = 2300000
+|distance_gain = 99000
+|morale = 15200
+|combat = 0
+|seafaring = 15200
+|speed = 3100
+|description = An anonymous tip has revealed that stonescale koi are swarming in huge numbers in the vicinity of Dhar Pei's Vantage. There's profit to be made if you hurry.
+|id = 25905
+}}
+Tipping the Scales is a player-owned port voyage that takes place in the Loop. When successfully completed, it rewards 6 koi scales.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Koi scales|quantity=6|rarity=Always|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports - The Next Journey|date=7 January 2014}}
+** Added to game.
+}}

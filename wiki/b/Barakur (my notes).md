@@ -1,0 +1,12 @@
+# Barakur (my notes)
+
+Bron: https://runescape.wiki/w/Barakur_(my_notes) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 35356995 · 2021-03-11
+Categorieën: Characters that do not appear in-game, Unknown dead or alive status, Ancient Cavern
+
+{{External|os}}
+{{Otheruses|the character mentioned in the My notes book|the character mentioned during the Eagles' Peak quest|Barakur}}
+Barakur is a character mentioned only on page 19 of My notes, a book of pages collected by the player during and after the Barbarian Training miniquest. Barakur himself does not appear in-game, although some information regarding his history can be gleaned from the page. Barakur's race is a mystery, although his name is one usually given to dwarves or Fremennik.
+
+According to the page, Barakur was a member of one of many expeditions that have entered the Ancient Cavern beneath Baxtorian Falls, although at one point he entered remains unknown. The writer mentions that Barakur aided the group in slaying several of the dragons that inhabit the cave. The group agreed, correctly, that the caverns were of artificial origin and thousands of years old, although the notes do not mention the Dragonkin that created the caves.
+
+Barakur's absence from the game itself leaves his fate unknown. A dwarven bandit named Barakur is mentioned during the Eagles' Peak quest, although he is described as a tinkerer in machinery rather than a fighter. Furthermore, the page on which the Ancient Cavern's Barakur is mentioned is described as "old", whereas the bandit from Eagles' Peak was active recently. It is unlikely the two characters are related.

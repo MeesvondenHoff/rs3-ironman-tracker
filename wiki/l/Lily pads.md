@@ -1,0 +1,294 @@
+# Lily pads
+
+Bron: https://runescape.wiki/w/Lily_pads (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37273591 · 2026-11-13
+Categorieën: Flora
+
+{{Infobox Scenery
+|version1 = 1
+|version2 = 2
+|version3 = 3
+|version4 = 4
+|version5 = 5
+|version6 = 6
+|version7 = 7
+|version8 = 8
+|version9 = 9
+|version10 = 10
+|version11 = 11
+|version12 = 12
+|version13 = 13
+|version14 = 14
+|version15 = 15
+|version16 = 16
+|version17 = 17
+|version18 = 18
+|version19 = 19
+|version20 = 20
+|version21 = 21
+|version22 = 22
+|version23 = 23
+|version24 = 24
+|name = Lily pads
+|image1 = 
+|image2 = 
+|image3 = 
+|image4 = 
+|image5 = 
+|image6 = 
+|image7 = 
+|image8 = 
+|image9 = 
+|image10 = 
+|image11 = 
+|image12 = 
+|image13 = 
+|image14 = 
+|image15 = 
+|image16 = 
+|image17 = 
+|image18 = 
+|image19 = 
+|image20 = 
+|image21 = 
+|image22 = 
+|image23 = 
+|image24 = 
+|release1 = 
+|release2 = 
+|release3 = 
+|release4 = 
+|release5 = 
+|release6 = 
+|release7 = 
+|release8 = 
+|release9 = 
+|release10 = 
+|release11 = 
+|release12 = 
+|release13 = 
+|release14 = 
+|release15 = 
+|release16 = 
+|release17 = 
+|release18 = 
+|release19 = 
+|release20 = 
+|release21 = 
+|release22 = 
+|release23 = 
+|release24 = 
+|update1 = 
+|update2 = 
+|update3 = 
+|update4 = 
+|update5 = 
+|update6 = 
+|update7 = 
+|update8 = 
+|update9 = 
+|update10 = 
+|update11 = 
+|update12 = 
+|update13 = 
+|update14 = 
+|update15 = 
+|update16 = 
+|update17 = 
+|update18 = 
+|update19 = 
+|update20 = 
+|update21 = 
+|update22 = 
+|update23 = 
+|update24 = 
+|members1 = 
+|members2 = 
+|members3 = 
+|members4 = 
+|members5 = 
+|members6 = No
+|members7 = 
+|members8 = 
+|members9 = 
+|members10 = No
+|members11 = No
+|members12 = No
+|members13 = 
+|members14 = No
+|members15 = No
+|members16 = 
+|members17 = 
+|members18 = 
+|members19 = 
+|members20 = No
+|members21 = 
+|members22 = 
+|members23 = 
+|members24 = Yes
+|quest1 = 
+|quest2 = 
+|quest3 = 
+|quest4 = 
+|quest5 = 
+|quest6 = No
+|quest7 = 
+|quest8 = 
+|quest9 = 
+|quest10 = No
+|quest11 = No
+|quest12 = No
+|quest13 = 
+|quest14 = No
+|quest15 = No
+|quest16 = 
+|quest17 = 
+|quest18 = 
+|quest19 = 
+|quest20 = No
+|quest21 = 
+|quest22 = 
+|quest23 = 
+|quest24 = No
+|location1 = 
+|location2 = 
+|location3 = 
+|location4 = 
+|location5 = 
+|location6 = Blooming Burrow
+|location7 = 
+|location8 = 
+|location9 = 
+|location10 = Blooming Burrow
+|location11 = Blooming Burrow
+|location12 = Blooming Burrow
+|location13 = 
+|location14 = Pond west of Deserted Mine
+|location15 = Pond west of Deserted Mine
+|location16 = 
+|location17 = 
+|location18 = Amberfell
+|location19 = Amberfell
+|location20 = Pond west of Deserted Mine
+|location21 = 
+|location22 = 
+|location23 = 
+|location24 = Amberfell
+|options = Examine
+|examine1 = 
+|examine2 = 
+|examine3 = 
+|examine4 = 
+|examine5 = 
+|examine6 = A friend to frogs.
+|examine7 = 
+|examine8 = 
+|examine9 = 
+|examine10 = A friend to frogs.
+|examine11 = A friend to frogs.
+|examine12 = A friend to frogs.
+|examine13 = 
+|examine14 = A friend to frogs.
+|examine15 = A friend to frogs.
+|examine16 = 
+|examine17 = 
+|examine18 = A friend to frogs.
+|examine19 = A friend to frogs.
+|examine20 = A friend to frogs.
+|examine21 = 
+|examine22 = 
+|examine23 = 
+|examine24 = A friend to frogs.
+|map1 = 
+|map2 = 
+|map3 = 
+|map4 = 
+|map5 = 
+|map6 = 
+|map7 = 
+|map8 = 
+|map9 = 
+|map10 = 
+|map11 = 
+|map12 = 
+|map13 = 
+|map14 = 
+|map15 = 
+|map16 = 
+|map17 = 
+|map18 = 
+|map19 = 
+|map20 = 
+|map21 = 
+|map22 = 
+|map23 = 
+|map24 = 
+|configname1 = vegetation_marshland_waterplant_frogbit_iaia
+|id1 = 123073
+|configname2 = vegetation_marshland_waterplant_frogbit_iaia_v2
+|id2 = 123074
+|configname3 = vegetation_marshland_waterplant_frogbit_variegated
+|id3 = 123076
+|configname4 = vegetation_marshland_waterplant_frogbit_variegated_v3
+|id4 = 123078
+|configname5 = vegetation_marshland_waterplant_frogbit_spotted
+|id5 = 123079
+|configname6 = vegetation_marshland_waterplant_frogbit_spotted_v2
+|id6 = 123080
+|configname7 = vegetation_marshland_waterplant_frogbit_spotted_v3
+|id7 = 123081
+|configname8 = vegetation_marshland_waterplant_frogbit_green_variegated_v2
+|id8 = 125397
+|configname9 = vegetation_marshland_waterplant_frogbit_green_variegated_v3
+|id9 = 125398
+|configname10 = vegetation_marshland_waterplant_frogbit_green_spotted
+|id10 = 125399
+|configname11 = vegetation_marshland_waterplant_frogbit_green_spotted_v2
+|id11 = 125400
+|configname12 = vegetation_marshland_waterplant_frogbit_green_spotted_v3
+|id12 = 125401
+|configname13 = vegetation_marshland_waterplant_frogbit_green
+|id13 = 125402
+|configname14 = vegetation_marshland_waterplant_frogbit_green_v2
+|id14 = 125403
+|configname15 = vegetation_marshland_waterplant_frogbit_green_v3
+|id15 = 125404
+|configname16 = vegetation_marshland_waterplant_frogbit_noflower_green_variegated
+|id16 = 125405
+|configname17 = vegetation_marshland_waterplant_frogbit_noflower_green_variegated_v3
+|id17 = 125407
+|configname18 = vegetation_marshland_waterplant_frogbit_noflower_green_spotted_v2
+|id18 = 125409
+|configname19 = vegetation_marshland_waterplant_frogbit_noflower_green_spotted_v3
+|id19 = 125410
+|configname20 = vegetation_marshland_waterplant_frogbit_noflower_green_v3
+|id20 = 125413
+|configname21 = vegetation_underworld_flower_water
+|id21 = 127056
+|configname22 = vegetation_underworld_flower_water_v2
+|id22 = 127057
+|configname23 = vegetation_underworld_flower_water_v3
+|id23 = 127058
+|configname24 = vegetation_marshland_waterplant_frogbit_noflower_green_spotted
+|id24 = 125408
+}}
+Lily pads are found in various places such as the Blooming Burrow. They are purely for decoration and can only be examined.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Uncover the Secrets of Amberfell|date=1 June 2026}}
+** Variants 18, 19, and 24 added to Amberfell.
+
+* {{UL|type=update|update=Havenhythe Out Now|date=23 March 2026}}
+** Variants 14, 15, and 20 added to Havenhythe.
+
+* {{UL|type=|update=|date=}}
+** Named and made examinable.
+
+* {{UL|type=|update=|date=}}
+** Added to game.
+}}
+
+{{Amberfell}}
+{{Blooming Burrow}}
+{{Deserted Mine}}
+{{Moonrise Dig Site}}

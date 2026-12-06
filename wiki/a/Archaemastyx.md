@@ -1,0 +1,54 @@
+# Archaemastyx
+
+Bron: https://runescape.wiki/w/Archaemastyx (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37315290 · 2026-12-02
+Categorieën: Archleather
+
+{{Infobox NPC
+|name = Archaemastyx
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|race = Bovimastyx
+|quest = No
+|location = Daemonheim
+|gender = 
+|options = Examine
+|examine = A big, slow creature with a tough leathery hide. (Tier 4)
+|configname = rand_huntable_npc_4
+|id = 11089
+|leagueRegion = Wilderness
+}}
+Archaemastyx are large, slow, dinosaur-like creatures that dwell in Daemonheim. Their skin is a tier 4 resource used to make Ranged armour.
+
+Members can choose to trap the archaemastyx with level 30 Hunter, and successfully trapping an archaemastyx yields 247 Hunter experience. In order to trap the archaemastyx, a player must create a bovimastyx trap with the Fletching skill by using a knife (in the inventory or tool belt) on branches. The higher the tier of the branches used to create the trap, the more likely the creature will successfully be caught and killed in the trap. Hunting the creatures successfully will yield between three and seven archaemastyx hides. If the trap fails, the archaemastyx will wave its head at the side of the trap with enough force to dismantle and destroy the trap beyond repair, and another bovimastyx trap will need to be created in order to attempt to trap the creature again.
+
+==Hunter info==
+{{Hunter info
+|name = Archaemastyx
+|level = 30
+|xp = 247
+|trap = Bovimastyx trap
+|retaliation = No
+}}
+
+===Loot===
+{{DropsTableHead}}
+{{DropsLineHunt|name=Big bones (Dungeoneering)|quantity=1|rarity=always|gemw=no}}
+{{DropsLineHunt|name=Archaemastyx hide|quantity=3-7|rarity=Always|gemw=no}}
+{{DropsTableBottom}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November Graphical Updates & DXP - This Week In RuneScape|date=6 November 2023}}
+** Mastyx creatures can no longer be killed and their examine text has been updated.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+==See also==
+* Archleather armour
+
+{{Dungeoneering Hunter}}
+{{Hunter creatures}}

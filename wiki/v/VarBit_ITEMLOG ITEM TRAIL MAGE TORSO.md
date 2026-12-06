@@ -1,0 +1,14 @@
+# VarBit/ITEMLOG ITEM TRAIL MAGE TORSO
+
+Bron: https://runescape.wiki/w/VarBit/ITEMLOG_ITEM_TRAIL_MAGE_TORSO (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37304534 · 2026-11-29
+
+{{Infobox Var
+|type = Varbit
+|index = 38245
+|name = ITEMLOG_ITEM_TRAIL_MAGE_TORSO
+|content = Treasure Trail collection log
+|class = Counter
+}}
+The number of Third age robe top logged in the collection log.
+
+{{Similar Vars}}

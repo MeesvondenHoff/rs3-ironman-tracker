@@ -1,0 +1,81 @@
+# Infinity hat (Air)
+
+Bron: https://runescape.wiki/w/Infinity_hat_(Air) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245497 · 2026-11-13
+
+{{Infobox Item
+|name = Infinity hat
+|image = 
+|release = 23 March 2010
+|update = Fish Flingers
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|gimstorage = Yes
+|stackable = No
+|disassembly = Yes
+|options = Wear
+|value = 17000
+|destroy = Drop
+|kept = reclaimable
+|examine = A mystical air hat.
+|weight = 0.453
+|configname = mta_infinityhat_air
+|id = 15602
+}}
+
+The air-coloured infinity hat is a standard infinity hat that has been coloured with a rune guardian. To do this, players must use the hat on the Air altar with their rune guardian either following them or in their inventory. Coloured infinity robes do not have their combat stats modified. Once coloured, the robes are untradeable. Players can remove the colour by using the robes on their rune guardian.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|defence|55}}, {{sc|magic|50}}
+|class = magic
+|slot = head
+|tier = 55
+|type = tank
+|armour = 196.6
+|life = 550
+|image = Infinity robe armour (Air) equipped (male).png
+|altimage = Infinity robe armour (Air) equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|facility = Air altar, Rune guardian
+|skill = No
+|mat1 = Infinity hat
+|output1 = Infinity hat (Air)
+|output1cost = No
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 55
+|category = magic helm
+}}
+
+==Graphical updates==
+{{GU|subject=equipped
+|{{GUL|date=23 March 2010|update=Fish Flingers|img=Infinity robes (Air) equipped old.png|name=Infinity hat (Air)}}
+|{{GUL|date=6 March 2012|update=Player Armour, Gnomes and Clan Fealty|img=Infinity robe armour (Air) equipped (male).png|name=Infinity hat (Air)}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 550 life points bonus.
+
+* {{UL|type=patch|update=TWIR: Raksha!|date=7 December 2020}}
+** Infinity Set items (excluding tops) will now require at least 55 Defence and 50 Magic to equip.
+
+* {{UL|type=update|update=Player Armour, Gnomes and Clan Fealty|date=6 March 2012}}
+** Graphically updated.
+
+* {{UL|type=update|update=Fish Flingers|date=23 March 2010}}
+** Added to game.
+}}
+
+{{Magic headgear}}
+{{Infinity robe armour}}

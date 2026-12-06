@@ -1,0 +1,47 @@
+# Silver nuggets
+
+Bron: https://runescape.wiki/w/Silver_nuggets (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37248390 · 2026-11-13
+Categorieën: Gielinor Games, Silver
+
+{{Deleted content|update=Update:Ready, Set, Go for the Gielinor Games}}
+{{Infobox Item
+|name = Silver nuggets
+|image = 
+|release = 11 July 2012
+|update = Social Slayer & Gielinor Games Preparation
+|removal = 24 July 2012
+|removalupdate = Ready, Set, Go for the Gielinor Games
+|members = No
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = N/A
+|actions = Destroy
+|value = 1
+|alchable = No
+|destroy = This can be replaced at the Gielinor Games construction site in Varrock.
+|kept = never
+|examine = A cluster of silver nuggets.
+|weight = 2.267
+|restriction = removed
+|configname = pre_championship_silver_nugget
+|id = 24514
+}}
+
+Silver nuggets could be mined at the scrap pile at Gielinor Games preparation. Two of them are used to make a silver medal.
+
+==Products==
+{{Uses material list}}
+
+==Item sources==
+{{Drop sources}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Social Slayer & Gielinor Games Preparation|date=11 July 2012}}
+** Added to game.
+}}
+
+{{Gielinor Games}}

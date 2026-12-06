@@ -1,0 +1,71 @@
+# Ectograss (plant)
+
+Bron: https://runescape.wiki/w/Ectograss_(plant) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37266944 · 2026-11-13
+Categorieën: Ectograss, Flora
+
+{{Infobox Scenery
+|version1 = Frozen
+|version2 = Abandoned
+|version3 = Furnished
+|version4 = Occult
+|version5 = Warped
+|version6 = Sinkholes
+|name = Ectograss
+|image3 = 
+|release = 12 April 2010
+|release4 = 19 August 2010
+|release5 = 1 November 2010
+|release6 = 5 February 2013
+|update = Dungeoneering Skill!
+|update4 = Dungeoneering - The Occult Floors
+|update5 = Dungeoneering – The Warped Floors
+|update6 = Sinkholes
+|members = Yes
+|quest = No
+|location = Daemonheim
+|options = Pick, Examine
+|map = No
+|examine = The leaves from this plant can be spun and woven to form ectocloth. (Tier 8)
+|examine6 = The leaves from this plant can be spun and woven to form ectocloth.
+|configname1 = rand_farming_resource_8
+|id1 = 49840
+|configname2 = rand_farming_resource_abnd_8
+|id2 = 49860
+|configname3 = rand_farming_resource_frzn_8
+|id3 = 49880
+|configname4 = rand_farming_resource_oclt_8
+|id4 = 53805
+|configname5 = rand_farming_resource_wrpd_8
+|id5 = 55548
+|configname6 = rand_dnd_farming_resource_8
+|id6 = 82301
+|leagueRegion = Wilderness
+}}
+Ectograss is a plant located only within Daemonheim in the skill Dungeoneering. The plant is found fully grown and can be picked by members if they have 70 Farming or higher. Picking the plant yields 1-5 pieces of ectograss. Having the Gatherer role on a ring of kinship activated can increase its yield.
+
+Ectograss can be spun at a spinning wheel to make ectocloth to craft ecto equipment.
+
+==Picking==
+{{Skill info
+|name = Ectograss
+|skill1name = Farming
+|skill1lvl = 70
+|skill1exp = 
+|loc = Daemonheim
+}}
+
+==Drops==
+{{DropsTableHead}}
+{{DropsLineFarm|name=Ectograss|quantity=1-5|rarity=Always}}
+{{DropsTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+==Trivia==
+*The prefix Ecto- means outer; external.
+
+{{Dungeoneering Farming}}

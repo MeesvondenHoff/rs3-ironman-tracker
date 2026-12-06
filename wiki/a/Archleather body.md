@@ -1,0 +1,96 @@
+# Archleather body
+
+Bron: https://runescape.wiki/w/Archleather_body (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37244936 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Archleather body
+|name2 = Archleather body (b)
+|image1 = 
+|image2 = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|options1 = Wear, Bind
+|options2 = Wear, Destroy
+|value1 = 8800
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|exchange = No
+|examine = Made from scaly hides. (Tier 4)
+|weight = 4.989
+|configname1 = rand_leather_body_4
+|id1 = 17179
+|configname2 = rand_leather_body_4_b
+|id2 = 16071
+|leagueRegion = Wilderness
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+}}
+An archleather body is an item that can only be obtained and used while training Dungeoneering. It may be picked up from the table at the beginning of a dungeon, obtained as a monster drop, or produced using the Crafting skill.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|ranged|30}}, {{sc|defence|30}}
+|class = ranged
+|slot = body
+|tier = 30
+|type = tank
+|armour = 104.4
+|life = 450
+|image = Archleather armour equipped (male).png
+|altimage = Archleather armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 39
+|skill1boostable = 
+|skill1exp = 269.5
+|mat1 = Archaemastyx hide
+|mat1qty = 5
+|mat1cost = dung
+|mat2 = Thread (Dungeoneering)
+|mat2txt = Thread
+|mat2cost = No
+|output1 = Archleather body
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 450 life points bonus.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Archleather equipment}}
+{{Dungeoneering bodies}}

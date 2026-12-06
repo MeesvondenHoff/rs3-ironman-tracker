@@ -1,0 +1,39 @@
+# Trapper outfit piece (blueprint)
+
+Bron: https://runescape.wiki/w/Trapper_outfit_piece_(blueprint) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36784450 · 2025-07-23
+
+{{Infobox Blueprint
+|name = Trapper outfit piece
+|image = Trapper outfit piece (blueprint).png
+|release = 8 July 2019
+|update = Land Out of Time - The journey begins!
+|description = Pieces of the elite trapper outfit that give bonuses when a full outfit is worn.
+|type = Device
+|id = 146
+|dbrowid = 1853
+}}
+Trapper outfit piece is a device blueprint of the trapper outfit pieces. The blueprint is available for purchase from the Hunter Mark Shop for 100 Hunter marks.
+
+To start and complete the discovery of the blueprint on an inventor's workbench, the players require level 20 Invention. To craft the pieces, the player require level 20 Invention and 80 Hunter. Trapper fragments can be obtained after the player reaches level 70 Hunter before discovery.
+
+==Invention info==
+{{Infobox Blueprint details
+|name = Trapper outfit piece
+|image = Trapper outfit piece (blueprint).png
+|level = 20
+}}
+
+==Shop locations==
+{{Shop locations list|Trapper outfit piece (blueprint)}}
+
+==Achievements==
+* {{Achievement|Draught Includer}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Land Out of Time - The journey begins!|date=8 July 2019}}
+** Added to game.
+}}
+
+{{Trapper outfits}}
+{{Blueprints}}

@@ -1,0 +1,57 @@
+# Jim
+
+Bron: https://runescape.wiki/w/Jim (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37315179 · 2026-12-02
+
+{{Otheruses|the polar bear}}
+{{Infobox NPC
+|version1 = During Hunt for Red Raktuber
+|version2 = After Hunt for Red Raktuber
+|name1 = Polar bear
+|name2 = Jim
+|image = 
+|release = 2 June 2009
+|update = The Hunt for Red Raktuber
+|members = Yes
+|quest = Hunt for Red Raktuber
+|location = Iceberg
+|gender = Male
+|options1 = Talk to, Tickle
+|options2 = Talk to, Tickle, Tuxdeo-time
+|examine1 = Seems kind of shy.
+|examine2 = Agent of the PBJ.
+|race = Polar bear
+|map = {{NPC map|npcname=Jim|npcid=8674|mapID=28|plane=1|x=2670|y=4004|type=pins}}
+|configname1 = peng_rak_polar_bear_in_snow
+|id1 = 8675
+|configname2 = peng_rak_polar_bear_in_snow_postquest
+|id2 = 8676
+}}
+
+Jim, also known simply as polar bear before finishing Hunt for Red Raktuber, is an agent who works for the PBJ. Jim can be found guarding the Iceberg at the entrance to the Penguin Hunting Area.
+
+Before the quest is completed, Jim stays silent when players attempt to talk to him and will only stop players from entering the hunting area by saying that the area is restricted. Upon completion, Jim will exchange Kgp agents caught by players using the Hunter skill at the Penguin Hunting Area for 2 extra Hunter experience points.
+
+==Options==
+
+* After the completion of Hunt for Red Raktuber, players can use Jim for "Tuxedo-Time", a process of changing into a penguin using the Clockwork suit.
+* Players can also tickle Jim, to which he replies Hee hee hee.
+* Players can exchange Kgp agents with Jim in exchange for 2 hunter experience each. 
+{{clear|left}}
+
+==Dialogue==
+{{hastranscript|npc}}
+
+==Update history==
+{{UH|
+*{{UL|type=patch|update=Patch Notes (10 August 2009)|date=10 August 2009}}
+** Grammar error when talking to a bear called Jim.
+
+* {{UL|type=update|update=The Hunt for Red Raktuber|date=2 June 2009}}
+** Added to game.
+}}
+
+==Trivia==
+* Jim is lying in the snow with his front paws covering his nose. This is referring to the widely-held myth that hunting polar bears will cover their noses with their paws so that they will completely blend in with their snowy surroundings.
+
+{{Hunt for Red Raktuber}}
+{{Bears}}

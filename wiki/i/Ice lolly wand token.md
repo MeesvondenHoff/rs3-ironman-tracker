@@ -1,0 +1,63 @@
+# Ice lolly wand token
+
+Bron: https://runescape.wiki/w/Ice_lolly_wand_token (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37255648 · 2026-11-13
+Categorieën: Reward tokens, Grand Exchange items that can be bought by ironmen
+
+{{Currently unobtainable item|rereleased=yes}}
+{{Infobox Item
+|name = Ice lolly wand token
+|image = 
+|release = 15 August 2016 
+|update = The Beach - Daily Treasure Map Rewards - Satyr Outfit 
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|options = Activate, Use, Destroy, Examine
+|value = 1
+|alchable = No
+|destroy = Your item will be destroyed permanently and it may not be reclaimable.
+|kept = always
+|exchange = gemw
+|examine = Activate this to unlock the Ice Lolly Wand override. 
+|weight = 0
+|configname = mtxbeach16_ice_lolly_wand_token
+|id = 38011
+}}
+
+An ice lolly wand token is an item that could originally be obtained through activities during the 2016 & 2024 Beach Event. It can be activated to unlock the Beach Ice Lolly Wand. Once the override has been unlocked, confirming the activation prompt causes the token to be saved.
+{{clear|left}}
+
+==Products==
+{{Uses material list|Ice lolly wand token}}
+
+==Item sources==
+{{Drop sources|Ice lolly wand token}}
+
+===Shop locations===
+{{Shop locations list|Ice lolly wand token}}
+
+==Release history==
+{{RecurringTableHeader|notes=yes}}
+{{RecurringTableLine|release=30 June 2025|update=Let's Head to the Beach - - This Week In RuneScape|removal=28 July 2025|event=The Beach (2025)|notes=Via skilling, killing Clawdia, and the Cosmetic Item Shop}}
+{{RecurringTableLine|start=24 June 2024|update=The Beach Is Here! - This Week In RuneScape|end=22 July 2024|content=The Beach (2024)|notes=Via skilling, killing Clawdia, and the Cosmetic Item Shop}}
+{{RecurringTableLine|release=27 June 2022|update=The Beach Event - This Week In RuneScape|removal=31 July 2022|event=The Beach (2022)|notes=Via the Cosmetic Item Shop}}
+{{RecurringTableLine|release=12 July 2021|update=This Week In RuneScape: Ninja Strike 24 - Combat Bonanza & The Beach|removal=9 August 2021|event=The Beach (2021)|notes=Via the Oddments Store (The Beach) and sandy caskets}}
+{{RecurringTableLine|release=20 July 2020|update=This Week In RuneScape - 20/07/20|removal=10 August 2020|event=The Beach (2020)|notes=Via the Oddments Store (The Beach) and sandy caskets}}
+{{RecurringTableLine|release=30 July 2018|update=Clan Improvements - The Beach|removal=28 August 2018|event=The Beach (2018)|notes=Via the Cosmetic Item Shop and sandy caskets}}
+{{RecurringTableLine|release=31 July 2017|update=The Beach - Solomon's Store: King & Queen of Hearts|removal=4 September 2017|event=Summer Beach Party (2017)|notes=Via the Cosmetic Item Shop}} 
+{{RecurringTableLine|release=15 August 2016|update=The Beach - Daily Treasure Map Rewards - Satyr Outfit|removal=12 September 2016|event=Summer Beach Party (2016)|notes=Via skilling, killing Clawdia, and the Cosmetic Item Shop}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Beach Is Here! - This Week In RuneScape|date=24 June 2024}}
+** All beach reward tokens are now tradeable on the Grand Exchange for Ironman Mode players.
+
+* {{UL|type=update|update=The Beach - Daily Treasure Map Rewards - Satyr Outfit|date=15 August 2016}}
+** Added to game.
+}}
+
+{{Summer Beach Party}}

@@ -1,0 +1,22 @@
+# Catalytic wand/Recipe
+
+Bron: https://runescape.wiki/w/Catalytic_wand/Recipe (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37165491 · 2026-08-27
+
+<includeonly>{{Infobox Recipe
+|members = No
+|ticks = 8
+|ticks2 = 1
+|ticksnote = When creating the first item
+|facility = Runecrafting altar (Dungeoneering)
+|skill1 = Runecrafting
+|skill1lvl = 50
+|skill1boostable = 
+|skill1exp = 39.5
+|skill2 = Magic
+|skill2lvl = 1
+|skill2exp = 39.5
+|mat1 = {{{1|Spinebeam wand}}}
+|mat1cost = no
+|output1 = Catalytic wand
+|output1cost = no
+}}</includeonly><noinclude>Simplifying making the recipe template for Catalytic wand</noinclude>

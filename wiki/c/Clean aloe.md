@@ -1,0 +1,101 @@
+# Clean aloe
+
+Bron: https://runescape.wiki/w/Clean_aloe (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245134 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{External|wp=Aloe}}
+{{Infobox Item
+|name = Clean aloe
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|value = 1800
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = A fresh herb. (Tier 1)
+|weight = 0.007
+|configname = rand_herb_3
+|id = 17516
+}}
+
+Clean aloe is the highest tier 1 herb, and can be obtained by cleaning a grimy aloe while training Dungeoneering in Daemonheim's dungeons. Using it requires at least level 9 Herblore, and it can be added to a vial of water to create one of 4 different potions.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Herblore
+|skill1lvl = 8
+|skill1boostable = 
+|skill1exp = 4.0
+|complexity = High
+|mat1 = Grimy aloe
+|mat1cost = no
+|output1 = Clean aloe
+|output1cost = no
+}}
+
+==Potions==
+It can be used to make the following potions:
+
+{| class="wikitable"
+! Potion
+! Level
+! Secondary<br>ingredient
+! XP
+! Effect
+|-
+|Weak necromancy potion
+|{{Skill clickpic|Herblore|9}}
+|Twisted root
+|41
+|Boosts Necromancy by 1 + 8% of skill level.
+|-
+|Weak defence potion
+|{{Skill clickpic|Herblore|9}}
+|Void dust
+|41
+|Boosts Defence by 1 + 8% of skill level.
+|-
+|Weak stat restore potion
+|{{Skill clickpic|Herblore|12}}
+|Red moss
+|47
+|Restores stats (excluding Prayer and Summoning) by 5 + 12% of skill level.
+|-
+|Weak cure potion
+|{{Skill clickpic|Herblore|15}}
+|Firebreath whiskey
+|53.5
+|Cures poison. Grants immunity to poison and dragonfire for 5 minutes.
+|-
+|Weak rejuvenation potion
+|{{Skill clickpic|Herblore|18}}
+|Misshapen claw
+|57
+|Restores 40 + 8% of the maximum prayer points and summoning points.
+|}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+==Trivia==
+* The item is likely based on the {{Wp|Aloe vera|medicinal leaf with the same name}}.
+
+{{Herb}}
+{{Dungeoneering Herblore}}

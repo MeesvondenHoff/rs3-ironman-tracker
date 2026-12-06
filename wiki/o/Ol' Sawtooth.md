@@ -1,0 +1,121 @@
+# Ol' Sawtooth
+
+Bron: https://runescape.wiki/w/Ol'_Sawtooth (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37129531 · 2026-07-29
+
+{{Infobox Monster
+|name = Ol' Sawtooth
+|image = 
+|release = 25 June 2018
+|update = Temple of Aminishi - Elite Dungeon
+|members = Yes
+|examine = More likely to make a handbag out of you.
+|options = Attack, Mark, Examine
+|level = 120
+|lifepoints = 135,000
+|experience = 6,750
+|aggressive = Yes
+|poisonous = No
+|slaylvl = 1
+|slayercat = Crocodiles
+|assigned_by = Sumona
+|max_melee = 1966
+|max_ranged = 0
+|max_magic = 0
+|max_necromancy = 0
+|max_spec = N/A
+|style = melee
+|primarystyle = melee
+|speed = 4
+|attack = 88
+|ranged = 0
+|magic = 0
+|necromancy = 1
+|acc_melee = 2765
+|acc_ranged = 0
+|acc_magic = 0
+|acc_necromancy = 0
+|abilities = N/A
+|armour = 1486
+|defence = 70
+|weakness = Nothing
+|aff_weakness = 90
+|aff_melee = 55
+|aff_ranged = 45
+|aff_magic = 65
+|immune_to_poison = No
+|immune_to_deflect = No
+|immune_to_stun = No
+|immune_to_drain = No
+|dropversion = Normal mode,Story mode
+|leagueRegion = Asgarnia
+|id = 25625
+}}
+Ol' Sawtooth is a mini-boss encountered during the Temple of Aminishi elite dungeon in the third room. It can be found at the east side of the giant pool with sea crocodiles and waterfiends.
+
+In Story mode its health is reduced by 50% and its damage output is reduced by 90%.
+
+==Drops (story mode)==
+{{DropLogProject|jagex=yes}}
+
+===100%===
+{{DropsTableHead|version=Story mode}}
+{{DropsLine|name=Dungeoneering token|quantity=500|rarity=Always|gemw=no|alch=no}}
+{{DropsTableBottom}}
+
+==Drops (normal mode)==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value|mob=Ol' Sawtooth#Normal mode}}
+
+===100%===
+{{DropsTableHead|version=Normal mode}}
+{{DropsLine|name=Dungeoneering token|quantity=5000|rarity=Always|gemw=no|alch=no}}
+{{DropsTableBottom}}
+
+===Alchables===
+{{Temple of Aminishi alchables drop table|340/1000|version=Normal mode}}
+
+===Currency===
+{{Temple of Aminishi currency drop table|650/1000|610/1000|version=Normal mode}}
+
+===Supplies===
+{{Temple of Aminishi supplies drop table|10/1000|version=Normal mode}}
+
+===Lucky charm===
+{{Lucky charm (Temple of Aminishi) drops|40/1000|version=Normal mode}}
+
+===Rare drop table===
+{{Rare drop table|1/150|version=Normal mode}}
+
+===Tertiary===
+{{DropsTableHead|version=Normal mode}}
+{{DropsLineSpiritGems}}
+{{DropsLineEffigy|level=120}}
+{{DropsLineMimic|level=120}}
+{{DropsTableBottom}}
+
+====Charms====
+{{EliteDungeonCharmDropTable|version=Normal mode}}
+
+==Graphical updates==
+{{GU|subject=NPCs
+|{{GUL|date=25 June 2018|update=Temple of Aminishi - Elite Dungeon|img=Ol' Sawtooth (2018).png|name=Ol' Sawtooth}}
+|{{GUL|date=4 January 2022|update=This Week In RuneScape: Het's Oasis|img=Ol' Sawtooth.png|name=Ol' Sawtooth}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=This Week In RuneScape: Het's Oasis|date=4 January 2022}}
+** Graphically updated.
+
+* {{UL|type=update|update=Temple of Aminishi - Elite Dungeon|date=25 June 2018}}
+** Added to game.
+}}
+
+==Trivia==
+* The examine text is a reference to {{WP|Handbag|crocodile leather handbags}}.
+
+==References==
+{{reflist}}
+
+{{Temple of Aminishi}}

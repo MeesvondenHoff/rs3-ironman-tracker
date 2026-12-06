@@ -1,0 +1,40 @@
+# Forinthry Umbral Knight Boots
+
+Bron: https://runescape.wiki/w/Forinthry_Umbral_Knight_Boots (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36570360 · 2024-11-05
+
+{{Infobox Skin
+|name = Forinthry Umbral Knight Boots
+|image = No
+|release = 16 May 2023
+|update = Graphical Area Updates - This Week In RuneScape
+|members = No
+|sgs = No
+|recolour = No
+|dbrow_id = 12503
+|id = 46306
+}}
+Forinthry Umbral Knight Boots is a feet slot cosmetic override that is part of the Forinthry Umbral Knight Armour.
+
+==Cosmetic override==
+{{Infobox Cosmetic override
+|slot = Feet
+|maleimage = Forinthry Umbral Knight Boots equipped.png
+|femaleimage = Forinthry umbral knight boots equipped (female).png}}
+
+==Release history==
+{{RecurringTableHeader}}
+{{RecurringTableLine|start=4 November 2024|update=New Slayer Mobs & Premier Refresh - This Week In RuneScape|end=No|content=Premier Token Store}}
+{{RecurringTableLine|start=16 May 2023|end=13 June 2023|content=Prime Gaming}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|date=16 May 2023}}
+** Made available through Prime Gaming.
+
+* {{UL|type=hidden|update=Graphical Area Updates - This Week In RuneScape|date=9 May 2023}}
+** Added to game cache.
+}}
+
+{{Prime Gaming}}
+{{Vanity and Membership gifts}}

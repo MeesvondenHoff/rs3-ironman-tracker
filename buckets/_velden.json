@@ -1,0 +1,808 @@
+{
+ "achievement": [
+  "name",
+  "icon",
+  "is_members_only",
+  "id",
+  "configname",
+  "maincategory",
+  "subcategory",
+  "subsubcategory",
+  "difficulty",
+  "runescore",
+  "league_region",
+  "json"
+ ],
+ "achievement_id": [
+  "id"
+ ],
+ "achievement_notes": [
+  "notes"
+ ],
+ "achievement_requirement": [
+  "skill",
+  "quest",
+  "achievement",
+  "regular",
+  "ironman",
+  "cgim"
+ ],
+ "boss_collection_log": [
+  "id",
+  "json"
+ ],
+ "charm_drops": [
+  "quantity"
+ ],
+ "clue": [
+  "difficulty",
+  "clue_type",
+  "title",
+  "clue",
+  "solution",
+  "requirements",
+  "location_title",
+  "location",
+  "travel",
+  "x_coordinate",
+  "y_coordinate",
+  "map_id",
+  "plane",
+  "image",
+  "type_data"
+ ],
+ "combat_mastery": [
+  "id",
+  "name",
+  "subcategory",
+  "description",
+  "combat_mastery",
+  "maincategory",
+  "parent",
+  "leagueregion",
+  "json"
+ ],
+ "coordinates": [
+  "type",
+  "title",
+  "x",
+  "y",
+  "plane"
+ ],
+ "dbrow": [
+  "name",
+  "id"
+ ],
+ "dependency_list": [
+  "require",
+  "load_data"
+ ],
+ "disassembly": [
+  "name",
+  "category",
+  "level",
+  "normal_materials",
+  "special_materials",
+  "augmented",
+  "estimated_cost",
+  "estimated_cost_per",
+  "transformed_items",
+  "recurring_cost",
+  "recurring_cost_per",
+  "required_quantity",
+  "normal_material_quantity",
+  "json"
+ ],
+ "dropsline": [
+  "item_name",
+  "drop_json",
+  "rare_drop_table",
+  "needs_exact_rarity"
+ ],
+ "equilibrium_league_task": [
+  "name",
+  "description",
+  "skill",
+  "other",
+  "uses_skill",
+  "tier",
+  "region",
+  "blessing_task",
+  "id",
+  "clue"
+ ],
+ "feedback": [
+  "id",
+  "comment",
+  "resolved",
+  "category",
+  "timestamp"
+ ],
+ "file_ids": [
+  "id",
+  "type",
+  "broadtype",
+  "historical"
+ ],
+ "fishingspotlocline": [
+  "json"
+ ],
+ "furniture": [
+  "category",
+  "subcategory",
+  "plans"
+ ],
+ "infobox_ability": [
+  "name",
+  "skill",
+  "level",
+  "type",
+  "target",
+  "is_members_only",
+  "struct_id",
+  "json"
+ ],
+ "infobox_animal": [
+  "name",
+  "level",
+  "pen",
+  "food",
+  "muck",
+  "breeding",
+  "breeding_chance",
+  "produces",
+  "growth",
+  "xp",
+  "beans",
+  "buyer"
+ ],
+ "infobox_appearance": [
+  "name",
+  "gender",
+  "type",
+  "swatches",
+  "male_idkit",
+  "female_idkit",
+  "json"
+ ],
+ "infobox_artefact": [
+  "name",
+  "culture",
+  "dig_site",
+  "excavation_hotspot",
+  "chronotes",
+  "description"
+ ],
+ "infobox_blueprint": [
+  "name",
+  "technology",
+  "type",
+  "json"
+ ],
+ "infobox_bonuses": [
+  "combat_class",
+  "equipment_slot",
+  "equipment_type",
+  "weapon_damage",
+  "weapon_accuracy",
+  "attack_style",
+  "attack_range",
+  "equipment_armour",
+  "equipment_life_points",
+  "weapon_attack_speed",
+  "prayer_bonus",
+  "strength_bonus",
+  "ranged_bonus",
+  "magic_bonus",
+  "necromancy_bonus",
+  "equipment_tier",
+  "degradation_charges",
+  "invention_tier",
+  "is_cosmetic_recolour",
+  "has_integer_bonuses",
+  "pvm_damage_reduction",
+  "pvp_damage_reduction",
+  "json"
+ ],
+ "infobox_buff": [
+  "id",
+  "historical_id",
+  "json"
+ ],
+ "infobox_buff_details": [
+  "json"
+ ],
+ "infobox_collection": [
+  "level",
+  "name",
+  "first",
+  "first_quantity",
+  "recurring",
+  "recurring_quantity",
+  "chronotes",
+  "collector",
+  "achievement",
+  "artefacts",
+  "release_date"
+ ],
+ "infobox_collection_artefacts": [
+  "collection",
+  "artefact",
+  "index"
+ ],
+ "infobox_collection_log": [
+  "collector",
+  "id"
+ ],
+ "infobox_cosmetic_override": [
+  "components",
+  "json"
+ ],
+ "infobox_event": [
+  "end_date_text",
+  "end_date",
+  "end_year",
+  "end_month",
+  "end_day"
+ ],
+ "infobox_excavation_cache": [
+  "json"
+ ],
+ "infobox_excavation_hotspot": [
+  "culture",
+  "level",
+  "experience",
+  "excavationsite",
+  "league_region",
+  "hotspots",
+  "dig_site",
+  "materials",
+  "artefacts",
+  "drops"
+ ],
+ "infobox_excavation_hotspot_location": [
+  "site",
+  "instances",
+  "map_args"
+ ],
+ "infobox_excavation_site": [
+  "site_name",
+  "dig_site",
+  "json"
+ ],
+ "infobox_familiar": [
+  "name",
+  "level",
+  "summoning_cost",
+  "duration",
+  "basic",
+  "special",
+  "special_cost",
+  "slot",
+  "pouch",
+  "scroll",
+  "json",
+  "dbrow_id"
+ ],
+ "infobox_incantation": [
+  "name",
+  "level",
+  "experience",
+  "target",
+  "runes",
+  "is_members_only",
+  "json",
+  "struct_id"
+ ],
+ "infobox_item": [
+  "item_name",
+  "image",
+  "is_members_only",
+  "item_id",
+  "item_id_historical",
+  "configname",
+  "examine",
+  "league_region",
+  "high_alchemy_value",
+  "low_alchemy_value",
+  "tradeable",
+  "stackable",
+  "bankable",
+  "stacks_in_bank",
+  "lendable",
+  "disassembleable",
+  "noteable",
+  "value",
+  "weight",
+  "version_anchor",
+  "buy_limit",
+  "exchange_page",
+  "location_restriction",
+  "kept_on_death",
+  "calculated_value",
+  "estimated_market_value",
+  "json"
+ ],
+ "infobox_location": [
+  "image",
+  "location",
+  "league_region",
+  "name",
+  "teleport",
+  "music",
+  "banks",
+  "altars",
+  "obelisks",
+  "hotspots",
+  "shops",
+  "featuressection",
+  "is_members_only"
+ ],
+ "infobox_material_cache": [
+  "site",
+  "instances",
+  "map_args"
+ ],
+ "infobox_merchandise": [
+  "version_anchor",
+  "name",
+  "quantity",
+  "sku",
+  "json"
+ ],
+ "infobox_mine_location": [
+  "site",
+  "instances",
+  "map_args",
+  "version"
+ ],
+ "infobox_monster": [
+  "id",
+  "name",
+  "image",
+  "version_anchor",
+  "combat_level",
+  "size",
+  "examine",
+  "league_region",
+  "combat_experience",
+  "thieving_level",
+  "is_members_only",
+  "options",
+  "attack_style",
+  "attack_style_text",
+  "primary_attack_style",
+  "life_points",
+  "weakness",
+  "weakness_text",
+  "weakness_by_class",
+  "susceptible_to",
+  "slayer_category",
+  "slayer_level",
+  "slayer_experience",
+  "assigned_by",
+  "location_restriction",
+  "attack_level",
+  "magic_level",
+  "ranged_level",
+  "defence_level",
+  "melee_max_hit",
+  "magic_max_hit",
+  "ranged_max_hit",
+  "special_max_hit",
+  "melee_accuracy",
+  "magic_accuracy",
+  "ranged_accuracy",
+  "armour",
+  "melee_affinity",
+  "magic_affinity",
+  "ranged_affinity",
+  "weakness_affinity",
+  "is_aggressive",
+  "is_poisonous",
+  "susceptible_to_poison",
+  "susceptible_to_deflect",
+  "susceptible_to_stun",
+  "susceptible_to_drain",
+  "attack_rate",
+  "uses_ability",
+  "uses_prayer",
+  "dropversion",
+  "json"
+ ],
+ "infobox_npc": [
+  "default_version",
+  "image",
+  "is_members_only",
+  "npc_id",
+  "object_id",
+  "configname",
+  "examine",
+  "location",
+  "league_region",
+  "options"
+ ],
+ "infobox_ore": [
+  "name",
+  "level",
+  "core",
+  "ore",
+  "json"
+ ],
+ "infobox_person": [
+  "json"
+ ],
+ "infobox_pop_resource": [
+  "json"
+ ],
+ "infobox_prayer": [
+  "name",
+  "level",
+  "book",
+  "is_members_only",
+  "json"
+ ],
+ "infobox_quest": [
+  "name",
+  "id",
+  "create_id",
+  "configname",
+  "override_sequence",
+  "is_members_only",
+  "voice_over",
+  "official_difficulty",
+  "official_series",
+  "official_nth_in_series",
+  "official_age",
+  "official_timeline",
+  "start_area",
+  "quest_type",
+  "official_combat",
+  "subquest_of",
+  "release_date",
+  "removal_date"
+ ],
+ "infobox_research": [
+  "name",
+  "dig_site"
+ ],
+ "infobox_research_details": [
+  "level",
+  "experience",
+  "json"
+ ],
+ "infobox_scenery": [
+  "object_name",
+  "image",
+  "object_id",
+  "historical_object_id",
+  "npc_id",
+  "configname",
+  "version_anchor",
+  "is_members_only",
+  "scenery_location",
+  "league_region",
+  "location_restriction",
+  "options",
+  "examine"
+ ],
+ "infobox_seed": [
+  "level",
+  "seed",
+  "seedling",
+  "watered_seedling",
+  "sapling",
+  "growing",
+  "grown",
+  "patch",
+  "plant_experience",
+  "patch_experience",
+  "check_experience",
+  "harvest_experience",
+  "max_harvest_action",
+  "harvest_life",
+  "yield_per_harvest",
+  "seed_amount",
+  "protection_choice",
+  "protections_json",
+  "cycle",
+  "cycle_length",
+  "regrow",
+  "regrow_notes",
+  "applicable_growth_potion",
+  "is_able_rapid_growth",
+  "crop_json",
+  "tree_root_json"
+ ],
+ "infobox_shop": [
+  "type",
+  "location",
+  "owner",
+  "is_members_only",
+  "league_region",
+  "json"
+ ],
+ "infobox_skin": [
+  "struct_id",
+  "is_members_only"
+ ],
+ "infobox_spell": [
+  "name",
+  "level",
+  "spellbook",
+  "type",
+  "experience",
+  "target",
+  "runes",
+  "is_members_only",
+  "json",
+  "struct_id"
+ ],
+ "infobox_summoning_trade_in": [
+  "name",
+  "level",
+  "from",
+  "to"
+ ],
+ "infobox_title": [
+  "struct_id",
+  "is_default_version",
+  "is_members_only",
+  "json"
+ ],
+ "infobox_urn": [
+  "name",
+  "uses_skill",
+  "is_exquisite",
+  "filling_restriction",
+  "no_restriction",
+  "experience_to_fill",
+  "crafting_level",
+  "base_experience",
+  "enhanced_experience",
+  "uses_material",
+  "json"
+ ],
+ "infobox_weapon_special_attack": [
+  "name",
+  "image",
+  "weapon",
+  "style",
+  "target",
+  "is_members_only",
+  "json"
+ ],
+ "item_id": [
+  "id"
+ ],
+ "logs": [
+  "source_module",
+  "message"
+ ],
+ "maintenance_templates": [
+  "template",
+  "reason"
+ ],
+ "map": [
+  "location_json",
+  "options",
+  "type",
+  "key"
+ ],
+ "media": [
+  "json"
+ ],
+ "money_making_guide": [
+  "value",
+  "skill",
+  "recurring",
+  "obsolete",
+  "json"
+ ],
+ "music": [
+  "display_name",
+  "music_number",
+  "music_track_id",
+  "is_unlisted",
+  "is_members_only",
+  "sort_string",
+  "file",
+  "release",
+  "duration",
+  "hint",
+  "unlock_detail",
+  "composer",
+  "location",
+  "is_jingle",
+  "json"
+ ],
+ "music_versions": [
+  "track",
+  "version",
+  "date",
+  "change"
+ ],
+ "npc_id": [
+  "id"
+ ],
+ "object_id": [
+  "id"
+ ],
+ "quest": [
+  "icon",
+  "official_length",
+  "official_release_year",
+  "release_year_nth",
+  "requirements",
+  "requirement_skill",
+  "requirement_skill_level",
+  "league_region",
+  "json"
+ ],
+ "quest_id": [
+  "id"
+ ],
+ "quest_rewards": [
+  "quest_points",
+  "rewards",
+  "post_rewards",
+  "music",
+  "rewards_skill",
+  "rewards_skill_xp"
+ ],
+ "recipe": [
+  "sequence",
+  "uses_material",
+  "production_output",
+  "production_main_output",
+  "uses_tool",
+  "uses_process",
+  "uses_facility",
+  "discovery",
+  "is_members_only",
+  "is_boostable",
+  "uses_skill",
+  "ticks",
+  "ticks_secondary",
+  "ticks_note",
+  "source_template",
+  "production_json"
+ ],
+ "release_date": [
+  "date_text",
+  "date",
+  "year",
+  "month",
+  "day"
+ ],
+ "removal_date": [
+  "date_text",
+  "date",
+  "year",
+  "month",
+  "day"
+ ],
+ "research_notes": [
+  "json"
+ ],
+ "resource_locations": [
+  "location",
+  "league_region",
+  "resource_location_type",
+  "skill",
+  "requirements",
+  "resource",
+  "count"
+ ],
+ "resources": [
+  "skill",
+  "resource",
+  "material",
+  "requirements",
+  "location_title",
+  "location",
+  "travel",
+  "x_coordinate",
+  "y_coordinate",
+  "map_id",
+  "plane",
+  "image",
+  "json"
+ ],
+ "ritual_component": [
+  "json"
+ ],
+ "sound_id": [
+  "id"
+ ],
+ "soundtrack": [
+  "title",
+  "release_date",
+  "cover",
+  "link_tidal",
+  "link_bandcamp",
+  "link_qobuz",
+  "link_itunes",
+  "link_spotify",
+  "link_youtube",
+  "link_amazon",
+  "link_deezer",
+  "link_soundcloud",
+  "runefest"
+ ],
+ "sprite_id": [
+  "id"
+ ],
+ "storeline": [
+  "sold_item",
+  "sold_item_image",
+  "sold_item_notes",
+  "stock_limitation",
+  "store_buy_price",
+  "store_sell_price",
+  "store_sell_mods",
+  "store_currency",
+  "store_stock",
+  "store_stock_unique",
+  "store_stock_infinite",
+  "quantity",
+  "pack_amount",
+  "pack_of",
+  "is_historical",
+  "is_members_only",
+  "store_notes",
+  "store_location"
+ ],
+ "struct_id": [
+  "id"
+ ],
+ "test": [
+  "test"
+ ],
+ "tilemarkerpreset": [
+  "author",
+  "title",
+  "location",
+  "description",
+  "tags",
+  "token"
+ ],
+ "transcript": [
+  "npcs",
+  "author",
+  "is_dialogue"
+ ],
+ "update": [
+  "date",
+  "type",
+  "year",
+  "month",
+  "day"
+ ],
+ "usage_cost": [
+  "is_augmented",
+  "json"
+ ],
+ "var_state": [
+  "val",
+  "state"
+ ],
+ "varbit": [
+  "content",
+  "name",
+  "index",
+  "base_var"
+ ],
+ "varbit_state": [
+  "val",
+  "state"
+ ],
+ "varplayer": [
+  "content",
+  "name",
+  "index"
+ ],
+ "voice": [
+  "npc"
+ ]
+}

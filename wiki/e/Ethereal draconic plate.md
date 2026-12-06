@@ -1,0 +1,59 @@
+# Ethereal draconic plate
+
+Bron: https://runescape.wiki/w/Ethereal_draconic_plate (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37264841 · 2026-11-13
+
+{{Havenhythe content}}
+{{Infobox Item
+|name = Ethereal draconic plate
+|image = 
+|release = 23 March 2026
+|update = Havenhythe Out Now
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|value = 0
+|alchable = No
+|destroy = Drop
+|options = Use, Drop, Examine
+|kept = alwaysinclwild
+|examine = A lined draconic plate imbued with an ethereal outer layer.
+|weight = 4.615
+|configname = masterwork_craft_draconic_ethereal_plate
+|id = 60543
+}}
+
+Ethereal draconic plates are items used in the crafting process of masterwork ranged armour. It is made by imbuing a lined draconic plate (unimbued), which requires level 90 Magic (this can be done by selecting 'Imbue' on the plate). Ethereal draconic plates are used directly in the crafting of masterwork ranged armour - 12 total are needed to make a complete set of armour.
+
+Imbuing the lined plate requires 125 progress steps of {{ticks|4}} each (300 total seconds), where each step awards 10 Magic experience. 
+
+12 ethereal draconic plates total are needed to make a complete set of armour, which takes precisely 1 hour.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 500
+|skill1 = magic
+|skill1lvl = 90
+|skill1exp = 1250
+| achievement1 = It Should Have Been Called Chinskin
+|mat1 = Lined draconic plate (unimbued)
+|mat1qty = 1
+|mat1cost = calcvalue
+|output1 = Ethereal draconic plate
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Havenhythe Out Now|date=23 March 2026}}
+** Added to game.
+}}
+
+{{Masterwork ranged equipment}}

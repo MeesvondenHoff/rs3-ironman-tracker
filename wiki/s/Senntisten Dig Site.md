@@ -1,0 +1,185 @@
+# Senntisten Dig Site
+
+Bron: https://runescape.wiki/w/Senntisten_Dig_Site (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37109916 · 2026-07-20
+
+{{Infobox Location
+|name = Senntisten Dig Site
+|image = Senntisten Dig Site entrance.png
+|release = 16 August 2021
+|update = This Week in RuneScape: Ninja Strike 25 & Senntisten Archaeology
+|location = Senntisten
+|leagueRegion = Misthalin
+|members = Yes
+|music = The City of Senntisten <br/>Azzanadra's Cathedral
+|map = {{Map|mtype=square|mapID=28|3332,3452}}
+}}
+
+The Senntisten Dig Site is a mini-dig site located in Senntisten, requiring level 60 Archaeology to be interacted with. The excavations are recorded as part of the Zarosian culture grouping in the Archaeology journal.
+
+At level 60 you can excavate the areas inside of the Cathedral.
+
+The level 63 and 64 excavation sites in the north-west area are in the Nodon Front of the Elder God Wars Dungeon. The monsters there are aggressive unless the Shard of Erebus is equipped. 
+
+==Dig site info==
+{{Infobox Dig Site
+|name = Senntisten Dig Site
+|manager = Player character, Intern Jimmy
+|requirements = {{Skillreq|Archaeology|60}}
+}}
+
+==Requirements==
+In order to unlock this digsite, players first need to obtain level 60 Archaeology.
+
+For low-level players a shard of Erebus is not absolutely necessary but helpful for travelling to the three excavations within the Nodon Front, as it prevents monster aggression in the area. While monsters do not generally attack while the player is adjacent to the remains itself, for the Inquisitor remains in particular it is possible to take aggro if the monsters are being fought by other players.
+
+==Getting there==
+Any of the following may be used to get to Senntisten Dig Site.
+* Pontifex shadow ring: Teleport to the cathedral. The cathedral is in the south-eastern Senntisten Dig Site.
+* Archaeology journal: Teleport to Archaeology Campus, use the dig sites map in Archaeology Guild in the west and select Senntisten. Leads to the eastern Senntisten Dig Site.
+* Master archaeologist's outfit: While wearing full outfit, right click on master archaeologist's hat, and teleport to Senntisten. Leads to the eastern Senntisten Dig Site.
+* Gnome glider: Fly to Lemanto Andra, leading just west of the Varrock Dig Site. Walk north-east to the ancient door. Leads to the north-eastern Senntisten Dig Site.
+* Dig Site pendant: Teleport using the following options.
+** Varrock Dig Site: Walk north-west to the ancient door. Leads to the north-eastern Senntisten Dig Site.
+** Varrock Dig Site: Walk west, use the dig sites map in Archaeology Guild, and teleport to Senntisten. Leads to the eastern Senntisten Dig Site.
+** Senntisten Temple: Walk west to the ancient door. Leads to the north-eastern Senntisten Dig Site.
+* Boss portal attuned to Kerapac, the bound: Leads to the western Senntisten Dig Site.
+* Reaper portal with assignment for Kerapac, the bound: Leads to the western Senntisten Dig Site.
+
+==Features==
+
+The Senntisten Dig Site's base camp is located north-east of the cathedral or south-east of the main entrance to the city. As with all dig sites, it features an archaeologist's workbench, a bank chest and a material storage container.
+
+There are two materials carts in the dig site: one in Senntisten - Cathedral excavation site and one in Senntisten - Marketplace excavation site.
+
+==Excavation==
+The excavation sites in the dig site collectively contain six different excavation hotspots containing a total of 18 different artefacts.
+
+The soil for this dig site is ancient gravel, and excavating at any of the hotspots also yields ancient glass shards that can be used to repair the shadow, ice, blood, and smoke broken stained glass windows in the city's cathedral.
+
+===Excavation sites===
+Senntisten Dig Site hosts the following excavation sites.
+* Senntisten - Cathedral excavation site
+* Senntisten - Marketplace excavation site
+* Senntisten - Colosseum excavation site
+* Senntisten - Bridge excavation site
+
+===Excavation hotspots===
+{{ExcavationHotspotList}}
+
+Reaching the citizen remains requires the completion of the Crossing that Bridge research.
+
+==Map==
+{{Map:Senntisten Dig Site}}
+
+==Mysteries==
+{{Main|Mysteries}}
+{{Mysteries table|Zarosian|digsite=Senntisten Dig Site}}
+
+==Research==
+{{Main|Research#Senntisten_research}}
+; Zarosian culture research
+{{ResearchTableHead|lighttable=yes|id=Research - Senntisten}}
+{{ResearchLine|name=The Hidden Chamber}}
+{{ResearchLine|name=Prime Real Estate}}
+{{ResearchLine|name=Complete the Pattern, Solve the Puzzle}}
+{{ResearchLine|name=Are You Not Entertained? (research)}}
+{{ResearchLine|name=Crossing that Bridge}}
+{{ResearchTableBottom}}
+
+{{Multimap
+|map1={{Map
+|mtype=pin
+|width=550
+|height=530
+|mapID=735
+|zoom=2
+|x=1740
+|y=1275
+|x:1744,y:1257,title:The Hidden Chamber,desc:Study the cathedral bookcase found in the northwestern corner of the cathedral in Senntisten
+
+|x:1682,y:1322,title:Prime Real Estate,desc:Study the market stall outside of the colosseum gateway in Senntisten
+
+|x:1706,y:1217,title:Complete the Pattern&comma; Solve the Puzzle,desc:Study the table in a small house at the far south end of the Nodon Front south-west from the cathedral and east of the house where Naressa is
+
+|x:1792,y:1310,title:Crossing that Bridge,desc:Study the scaffolding north of intern Jimmy after obtaining the Inquisitior's Memoirs (page 5) during solving Secrets of the Inquisition mystery
+}}
+
+|map2={{Map
+|mtype=pin
+|width=325
+|height=325
+|mapID=736
+|zoom=2
+|x=352
+|y=160
+|x:348,y:157,title:Are You Not Entertained?,desc:Study the Gladiator Bones found in the middle of the Colosseum in Senntisten.
+}}
+}}
+
+==Collections==
+{{See also|Eblis#Archaeology collections|Collections}}
+Eblis is the Senntisten-specific collector. Before completing Desert Treasure, he can be found in the Kharidian Bandit Camp, and after completing the quest at the Bandit Camp lodestone in the Kharidian Desert.
+
+The collections below are fulfilled with items from the Senntisten Dig Site.
+{{Collections list table|site=Senntisten}}
+
+==Rewards==
+===Relics===
+The dig site adds one new Archaeology relic which may be added to the mysterious monolith at the Archaeology Campus for a new relic power:
+* Aurelius's Mask, which can be used to unlock Shadow's Grace. Shadow's Grace grants all the benefits of the Mobile perk for 50 monolith energy: you'll get a 50% reduction on the cooldown for movement abilities like Surge or Barge, but they won't generate adrenaline.
+
+==Personalities==
+
+==Music unlocked==
+* Azzanadra's Cathedral
+* The City of Senntisten
+* The Cursed Warrior
+
+==Achievements==
+{{Main|Zarosian achievements}}
+
+*{{Achievement|Zarosian Expert}}
+**{{Achievement|Velucia: Museum - Zarosian V}}
+**{{Achievement|Velucia: Museum - Zarosian VI}}
+**{{Achievement|Velucia: Museum - Zarosian VII}}
+**{{Achievement|Eblis: Finery of the Inquisition}}
+**{{Achievement|Eblis: Religious Iconography}}
+**{{Achievement|Eblis: Urns of the Empire}}
+**{{Achievement|Eblis: Entertaining the Masses}}
+**{{Achievement|Eblis: Imperial Sorcery}}
+*{{Achievement|Mastery - Senntisten}}
+**{{Achievement|Mysteries - Senntisten}}
+***{{Achievement|Empty Children}}
+***{{Achievement|Night Theatre}}
+***{{Achievement|Secrets of the Inquisition}}
+**{{Achievement|Research - Senntisten}}
+**{{Achievement|Pane in the glass}}
+
+==Update history==
+{{UH|
+* {{UL|type=ninja|update=This Week In RuneScape: Scattershot Ninja Strike|date=17 January 2022}}
+** Added mini Summoning obelisks to all main Archaeology dig sites, including the Archaeology Campus.
+
+* {{UL|type=patch|update=This Week In RuneScape: The Glacor Front & Leonard's Lucky Dip|date=31 August 2021}}
+** Players can no longer excavate more ancient glass shards than are necessary to fully repair Senntisten Cathedral's windows.
+** Uncovering mysteries no longer sends multiple chat messages.
+** The Ancient Statue now has a chat head animation.
+** Fixed a typo in Eblis' dialogue.
+
+* {{UL|type=patch|update=This Week In RuneScape: Yak Track - Path of the Creators|date=23 August 2021}}
+** Beautiful stained-glass windows now appear in Senntisten's cathedral.
+
+* {{UL|type=hotfix|update=This Week In RuneScape: Yak Track - Path of the Creators|date=23 August 2021}}
+** Clicking outside the interface no longer prevents players from unlocking the special research: Complete the Pattern, Solve the Puzzle.
+
+* {{UL|type=patch|update=This Week In RuneScape: September Skilling Bundle|date=6 September 2021}}
+** Timesprites are now visible when travelling between excavation hotspots in Senntisten.
+** Fixed some graphical issues where multiple Archaeology icons were visible within Senntisten.
+** Decorative shovels in Senntisten can no longer be interacted with.
+
+* {{UL|type=update|update=This Week in RuneScape: Ninja Strike 25 & Senntisten Archaeology|date=16 August 2021}}
+** Added to game.
+}}
+
+{{Senntisten Dig Site}}
+{{Dig sites}}

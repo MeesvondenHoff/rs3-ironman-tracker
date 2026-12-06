@@ -1,0 +1,10 @@
+# Gizmo bag
+
+Bron: https://runescape.wiki/w/Gizmo_bag (runescape.wiki, CC BY-NC-SA 3.0) · revisie 22128079 · 2018-05-14
+
+Gizmo bag may refer to:
+* Small gizmo bag, made at 75 Invention, which holds up to 10 gizmos
+* Medium gizmo bag, made at 95 Invention, which holds up to 15 gizmos
+* Large gizmo bag, made at 118 Invention, which holds up to 20 gizmos
+
+{{Disambig}}

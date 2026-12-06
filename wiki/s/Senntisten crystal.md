@@ -1,0 +1,47 @@
+# Senntisten crystal
+
+Bron: https://runescape.wiki/w/Senntisten_crystal (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37256043 · 2026-11-13
+
+{{Infobox Item
+|name = Senntisten crystal
+|image = 
+|release = 7 November 2016
+|update = The Empty Throne Room - Children of Mah Pre-Release Skilling
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Transmute, Destroy
+|value = 4
+|alchable = No
+|destroy = If you destroy these crystals they will be returned to the storage bin.
+|kept = never
+|examine = Clearly charged with divine potential.
+|weight = 5
+|configname = fotg2_digsite_rubble_div
+|id = 39017
+}}
+
+Senntisten crystals are items found in the Empty Throne Room. They can be collected from the crystal storage bin near the entrance of the throne room. They can be transmuted into yellow, green, blue, or red crystals, requiring level 65 Divination and granting 1.9 experience per crystal - or 19.8 experience for the colour that has a crate empowered. The coloured crystals are then deposited in the relevant crate, giving an additional 19.8 experience (unaffected by the empowered crate).
+
+All Senntisten crystals are removed from the backpack upon leaving the Empty Throne Room.
+
+==Products==
+{{Uses material list}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (7 January 2019)|date=7 January 2019}}
+** The agility and divination activities no longer necessary require the  boxes/refinatrix to be filled.
+
+* {{UL|type=update|update=The Empty Throne Room - Children of Mah Pre-Release Skilling|date=7 November 2016}}
+** Added to game.
+}}
+
+{{The Empty Throne Room}}

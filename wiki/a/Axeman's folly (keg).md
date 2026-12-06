@@ -1,0 +1,100 @@
+# Axeman's folly (keg)
+
+Bron: https://runescape.wiki/w/Axeman's_folly_(keg) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37254102 · 2026-11-13
+
+{{External|os}}
+{{Infobox Item
+|version1 = (1)
+|version2 = (2)
+|version3 = (3)
+|version4 = (4)
+|name1 = Axeman's folly (1)
+|name2 = Axeman's folly (2)
+|name3 = Axeman's folly (3)
+|name4 = Axeman's folly (4)
+|image1 = 
+|image2 = 
+|image3 = 
+|image4 = 
+|release = 11 July 2005
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|actions = Drink
+|actions_bank = Drink
+|value = 1
+|destroy = Drop
+|kept = reclaimable
+|exchange = gemw
+|examine1 = This keg contains 1 pint of Axeman's Folly.
+|examine2 = This keg contains 2 pints of Axeman's Folly.
+|examine3 = This keg contains 3 pints of Axeman's Folly.
+|examine4 = This keg contains 4 pints of Axeman's Folly.
+|weight = 0.028
+|configname1 = keg_axemans_folly_1
+|id1 = 5819
+|configname2 = keg_axemans_folly_2
+|id2 = 5821
+|configname3 = keg_axemans_folly_3
+|id3 = 5823
+|configname4 = keg_axemans_folly_4
+|id4 = 5825
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+|version3 = 
+|version4 = 
+}}
+Axeman's folly is a keg containing one to four pints of the axeman's folly drink. It's made by using a calquat keg with a finished barrel of ale after brewing axeman's folly. The brewing process makes eight pints of ale, which is enough for two full kegs. The keg can be directly drunk and has the exact same effects as drinking a glass of axeman's folly. Beer glasses can also be used on the keg, putting one of the pints into the glass. A glass of axeman's folly can't be put back into the keg after coming out.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|ticksnote = 
+|facility = Brewery
+|skill1 = Cooking
+|skill1lvl = 49
+|skill1boostable = 
+|skill1exp = 413
+|mat1 = Bucket of water
+|mat1qty = 2
+|mat2 = Barley malt
+|mat2qty = 2
+|mat3 = Oak roots
+|mat4 = Ale yeast
+|mat5 = Calquat keg
+|mat5qty = 2
+|output1 = Axeman's folly (4)
+|output1qty = 2
+}}
+
+==Instructions==
+# Use 2 buckets of water on the fermenting vat
+# Use 2 barley malt on the fermenting vat
+# Optional: Use 1 the Stuff on the fermenting vat, increasing the chance to mature the ale from 5% to 64%
+# Use 1 oak root on the fermenting vat
+# Use 1 ale yeast on the fermenting vat
+# Wait 1 to 1.5 days (or up to 5 days if the stuff was used) until the beer has fermented
+# Use 2 calquat kegs on the completed ale in the fermenting vat
+
+==Disassembly==
+{{Disassembly
+|level = 49
+|category = food
+|special = 
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Farming|date=11 July 2005}}
+** Added to game.
+}}
+
+{{Ale}}

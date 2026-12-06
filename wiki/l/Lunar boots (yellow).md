@@ -1,0 +1,59 @@
+# Lunar boots (yellow)
+
+Bron: https://runescape.wiki/w/Lunar_boots_(yellow) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37254353 · 2026-11-13
+Categorieën: Power armour
+
+{{Infobox Item
+|name = Lunar boots
+|image = 
+|release = 21 September 2011
+|update = Members' Loyalty Programme – The New Batch
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|actions = Wear, Destroy
+|value = 100
+|destroy = The Oneiromancer might be able to help you get another.
+|kept = reclaimable
+|ikod = 10000
+|examine = Mystical foot protection. They're also yellow.
+|weight = 0.907
+|configname = lunar_boots_yellow
+|id = 22263
+}}
+
+The lunar boots are a piece of lunar equipment worn in the footwear slot. Level 60 Magic and 40 Defence are required to wear lunar boots. It can be recoloured into blue, green, and red or back to its original colour by using them on Diango after purchasing the Lunar Equipment (re-colour) service from Solomon's General Store for 2,000 Loyalty Points or by claiming the Loyalty Point Bundle from the Marketplace.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|isrecolour = y
+|requirements = {{sc|magic|60}}, {{sc|defence|40}}
+|class = magic
+|slot = feet
+|tier = 60
+|type = power
+|armour = 49.1
+|magic = 9.3
+|image = Lunar armour (yellow) equipped (male).png
+|altimage = Lunar armour (yellow) equipped (female).png
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 60
+|category = magic boots
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Members' Loyalty Programme – The New Batch|date=21 September 2011}}
+** Added to game.
+}}
+
+{{Loyalty Recolours}}
+{{Lunar equipment}}
+{{Magic boots}}

@@ -1,0 +1,31 @@
+# Jack the yak
+
+Bron: https://runescape.wiki/w/Jack_the_yak (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37316941 · 2026-12-02
+Categorieën: Not transcribable
+
+{{Infobox NPC
+|name = Jack the yak
+|image = 
+|release = 3 September 2018
+|update = Player Owned Farm
+|race = Yak
+|gender = Male
+|members = Yes
+|quest = No
+|location = Manor Farm
+|options = Pick up
+|examine = He's one knackered yak.
+|map = {{NPC map|npcname=Jack the yak|npcid=25842|mapID=28|plane=0|x=2666|y=3360}}
+|configname = pof_farm_rabbit
+|id = 25843
+|leagueRegion = Kandarin
+}}
+Jack the yak is a Fremennik yak that can be found wandering Manor Farm during the player-owned farm tutorial. Picking him up will convert him into an item. After delivering him to Granny Potterington as a part of the tutorial, he is eventually sold to Prezleek (yak trader) in exchange for 500 beans.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player Owned Farm|date=3 September 2018}}
+** Added to game.
+}}
+
+{{Player-owned farm}}

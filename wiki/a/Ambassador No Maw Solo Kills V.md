@@ -1,0 +1,31 @@
+# Ambassador No Maw Solo Kills V
+
+Bron: https://runescape.wiki/w/Ambassador_No_Maw_Solo_Kills_V (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37277284 · 2026-11-14
+
+{{Achievement sequence|Ambassador No Maw Solo Kills|6}}
+{{Infobox Achievement
+|configname = cheevo_dungeon_ulthven3_solo_kills_v
+|id = 1611
+|name = Ambassador No Maw Solo Kills V
+|description = Defeat the Ambassador solo. (X/75)
+|release = 25 February 2019
+|update = Elite Dungeons - Shadow Reef
+|members = Yes
+|score = 5
+|maincategory = Combat
+|subcategory = Ambassador
+|storymode = no
+|hidden type = 1
+|requirements = 
+* None
+}}
+Ambassador No Maw Solo Kills V is an achievement that requires the player to defeat The Ambassador 75 times solo.
+
+==Update history==
+{{UH|
+* {{UL|type=hidden|update=The Week Ahead: Plugin Beta Starts Today!|date=6 October 2026}}
+** This achievement's subsubcategory, Ambassador, has been moved from the Elite Dungeon: Shadow Reef subcategory to the Combat category. Making it a subcategory itself.
+
+* {{UL|type=update|update=Elite Dungeons - Shadow Reef|date=25 February 2019}}
+** Added to game.
+}}

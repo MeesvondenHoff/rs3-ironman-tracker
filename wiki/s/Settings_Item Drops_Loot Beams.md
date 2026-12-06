@@ -1,0 +1,43 @@
+# Settings/Item Drops/Loot Beams
+
+Bron: https://runescape.wiki/w/Settings/Item_Drops/Loot_Beams (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37041856 · 2026-05-13
+Categorieën: Interface
+
+<noinclude>
+This page is a subcategory of Settings.</noinclude>
+===Loot Beams===
+
+{{See also|Loot beams}}
+Change how rare and high value drops are highlighted.
+* Show loot beams
+** Show Loot beams when the item dropped is above this value.
+** The value set can be in the range of 1,000 to 1,000,000.
+
+====Custom loot beam Animations====
+Any enabled loot beams will be rotated through in a set order.
+* Default
+* Christmas
+* Water
+* Loved Up
+* Rainbow
+* Beach
+* Grave
+* Parcel
+* Floral
+* Snowman
+* Frozen
+* Warped
+* Occult
+* Mariner
+* Corsair
+* Toggle all loot beams off (Turn Off button)
+
+====Show Activity-specific loot beam====
+* Show beams for keys in Dungeoneering
+** Highlights door keys on the floor in Daemonheim.
+* Receive loot beams for easy clue scrolls
+* Receive loot beams for medium clue scrolls
+* Receive loot beams for hard clue scrolls
+* Receive loot beams for elite clue scrolls
+* Receive loot beams for master clue scrolls
+<noinclude></noinclude>

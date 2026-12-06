@@ -1,0 +1,30 @@
+# Novice Provisions Officer
+
+Bron: https://runescape.wiki/w/Novice_Provisions_Officer (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37278629 · 2026-11-14
+
+{{Otheruses|def=no|the other tiers of this achievement chain|Provisions Officer}}
+{{Infobox Achievement
+|name = Novice Provisions Officer
+|image = 
+|description = Gather a total of 500 resources from Archaeology, Fishing, Mining or Woodcutting. (X/500)
+|release = 28 October 2024
+|update = Group Ironman Launch - This Week In RuneScape
+|members = No
+|score = 5
+|maincategory = Skills
+|subcategory = Gathering
+|requirements = 
+* None
+|configname = cheevo_gathering_provisions_1
+|id = 3604
+}}
+Novice Provisions Officer is an achievement that requires the player to gather a total of 500 resources from Archaeology, Fishing, Mining, or Woodcutting.
+
+==Strategy==
+{{:Provisions Officer/Strategy}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Group Ironman Launch - This Week In RuneScape|date=28 October 2024}}
+** Added to game.
+}}

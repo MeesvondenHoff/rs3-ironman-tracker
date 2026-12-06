@@ -1,0 +1,35 @@
+# Animal buyer
+
+Bron: https://runescape.wiki/w/Animal_buyer (runescape.wiki, CC BY-NC-SA 3.0) · revisie 34532888 · 2020-10-04
+
+Animal buyer may refer to:
+
+===Manor Farm===
+* Myfi (rabbit buyer)
+* Henrietta (chicken chaser)
+* Mieliki Tapio (chinchompa collector)
+* Ralph (sheep hugger)
+* Rumbleguts (spider shopper)
+* Zoe (zygomite trader)
+* Milkshake (cow fancier)
+* Prezleek (yak trader)
+* Raptor (dragon expert)
+* Baby Shakes
+
+===Anachronia Dinosaur Farm===
+* Anphi (frog collector)
+* Steven (salamander commander)
+* Papa Mambo (jadinko jailer)
+* Laniakea (varanusaurs dinosaur buyer)
+* General Bentnoze (brutish dinosaur buyer)
+* Glout (arcane associate)
+* Wizard Ilona (spicati selector)
+* Odd Billy (bird fancier)
+* Doric (scimitops handler)
+* Evil Dave (asciatops buyer)
+* Moia (malletops master)
+* Daya (bagrada rex buyer)
+* Thok (rex wrangler)
+* Irwinsson (rex rider)
+
+{{Disambig}}

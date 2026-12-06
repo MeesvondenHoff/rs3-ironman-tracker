@@ -1,0 +1,55 @@
+# Dervish trousers (blue-gold)
+
+Bron: https://runescape.wiki/w/Dervish_trousers_(blue-gold) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37286551 · 2026-11-20
+
+{{Infobox Item
+|name = Dervish trousers
+|image = 
+|release = 28 June 2011
+|update = Members' Loyalty Programme – Now Available!
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|actions = Wear, Recolour, Destroy
+|value = 1
+|alchable = No
+|destroy = Are you sure you want to destroy this item? You can now activate this outfit as an override from the Customisation interface.
+|kept = always
+|examine = Prevents sunburn.
+|weight = 0.907
+|configname = loy_arabian_male_legs_v1
+|id = 20990
+}}
+
+The blue-gold dervish trousers are part of the dervish outfit item set. They give no bonuses and are a cosmetic item. The full outfit can be stored in the Fancy dress box of a costume room, but it will be reverted back to its original colours. If it is lost, it can be reclaimed from Diango's Item Retrieval. When a player has their gender changed by the Makeover Mage while possessing this, a message will appear in the chatbox that says "The piece of clothing magically changes.", and its gender and appearance will change.
+
+It can be recoloured by using the 'recolour' option. The available colours for this are:
+
+*Blue/gold
+*Maroon
+*Green/yellow
+*Blue/red
+*Blue
+
+The Dervish trousers have an analogous override as part of the Dervish cosmetic override set. They can be recoloured, but fewer parts get recoloured than in the item form.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = none
+|slot = legs
+|tier = 0
+|image = Dervish trousers (blue-gold) equipped.png
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Members' Loyalty Programme – Now Available!|date=28 June 2011}}
+** Added to game.
+}}
+
+{{Members Loyalty Programme}}
+{{Dervish outfit}}

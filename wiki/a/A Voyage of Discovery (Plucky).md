@@ -1,0 +1,28 @@
+# A Voyage of Discovery (Plucky)
+
+Bron: https://runescape.wiki/w/A_Voyage_of_Discovery_(Plucky) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36061263 · 2023-05-09
+
+{{Infobox POP Voyage
+|name = A Voyage of Discovery
+|release = 11 December 2012
+|update = Player-Owned Ports
+|type = trait
+|distance_req = 40000
+|distance_gain = 12000
+|morale = 0
+|combat = 6500
+|seafaring = 0
+|speed = 1200
+|description = Your captain has the opportunity to unlock an innate ability (the Plucky trait) by journeying to the Fistmarks of Genma. (Your captain can have four traits maximum)
+|id = 16830
+}}
+A Voyage of Discovery is a player-owned port voyage that takes place in the Hook.
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports|date=11 December 2012}}
+** Added to game.
+}}

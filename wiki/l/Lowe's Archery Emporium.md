@@ -1,0 +1,117 @@
+# Lowe's Archery Emporium
+
+Bron: https://runescape.wiki/w/Lowe's_Archery_Emporium (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37325449 · 2026-12-05
+Categorieën: Varrock
+
+{{External|os|rsc=Lowe's Archery Store}}
+{{Otheruses|def=no|the shop accessed during Dimension of Disaster|Lowe's Archery Emporium (New Varrock)}}
+{{Infobox Shop
+|name = Lowe's Archery Emporium
+|imageext = 
+|imageint = 
+|release = 4 January 2001
+|update = Runescape beta is now online!
+|members = No
+|location = Varrock
+|leagueRegion = Misthalin
+|owner = Lowe
+|type = archery
+
+|map = {{Area map|3231,3428|3236,3428|3237,3427|3239,3427|3240,3426|3240,3424|3239,3423|3237,3423|3237,3420|3230,3420|3230,3427}}
+|stockconfigname = archeryshop
+}}
+
+Lowe's Archery Emporium is an archery shop that sells bows and arrows. It is run by Lowe and is located to the east of the Varrock square. As of 2 September 2009, Lowe offers free samples to players. Items include 30 bronze arrows, 1 shortbow, and 1 Longbow. This replaces the training bow and the training arrows, which could then be bought from Beefy Bill in the cowfield north of the Lumbridge Mill. Later, the training equipments became non obtainable in the game.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Bronze arrow|stock=30|sell=0|buy=no}}
+{{StoreLine|name=Shortbow|stock=1|sell=0|buy=no}}
+{{StoreLine|name=Longbow|stock=1|sell=0|buy=no}}
+{{StoreLine|name=Bronze javelin|stock=20|sell=0|buy=no}}
+{{StoreLine|name=Bronze bolts|stock=300|sell=0|buy=no}}
+{{StoreLine|name=Iron arrow|stock=100|sell=20|buy=6}}
+{{StoreLine|name=Steel arrow|stock=100|sell=46|buy=13}}
+{{StoreLine|name=Mithril arrow|stock=50|sell=76|buy=22}}
+{{StoreLine|name=Adamant arrow|stock=20|sell=172|buy=51}}
+{{StoreLine|name=Oak shortbow|stock=10|sell=100|buy=30}}
+{{StoreLine|name=Oak longbow|stock=10|sell=160|buy=48}}
+{{StoreLine|name=Willow shortbow|stock=10|sell=200|buy=60}}
+{{StoreLine|name=Willow longbow|stock=10|sell=320|buy=96}}
+{{StoreLine|name=Maple shortbow|stock=5|sell=800|buy=240}}
+{{StoreLine|name=Maple longbow|stock=5|sell=1280|buy=384}}
+{{StoreLine|name=Acadia shortbow|stock=2|sell=1600|buy=480}}
+{{StoreLine|name=Acadia longbow|stock=2|sell=2560|buy=768}}
+{{StoreLine|name=Iron javelin|stock=20|sell=8|buy=2}}
+{{StoreLine|name=Steel javelin|stock=12|sell=37|buy=11}}
+{{StoreLine|name=Mithril javelin|stock=8|sell=98|buy=29}}
+{{StoreLine|name=Adamant javelin|stock=4|sell=246|buy=73}}
+{{StoreLine|name=Leather gloves|stock=10|sell=6|buy=1}}
+{{StoreLine|name=Leather boots|stock=10|sell=6|buy=1}}
+{{StoreLine|name=Leather cowl|stock=10|sell=24|buy=7}}
+{{StoreLine|name=Leather vambraces|stock=10|sell=18|buy=5}}
+{{StoreLine|name=Leather body|stock=10|sell=21|buy=6}}
+{{StoreLine|name=Leather chaps|stock=10|sell=20|buy=6}}
+{{StoreLine|name=Leather shield|stock=10|sell=68|buy=20}}
+{{StoreLine|name=Hard leather gloves|stock=10|sell=200|buy=60}}
+{{StoreLine|name=Hard leather boots|stock=10|sell=200|buy=60}}
+{{StoreLine|name=Hard leather cowl|stock=10|sell=100|buy=30}}
+{{StoreLine|name=Hard leather body|stock=10|sell=170|buy=51}}
+{{StoreLine|name=Hard leather chaps|stock=10|sell=170|buy=51}}
+{{StoreLine|name=Hard leather shield|stock=10|sell=238|buy=71}}
+{{StoreLine|name=Studded leather gloves|stock=10|sell=300|buy=90}}
+{{StoreLine|name=Studded leather boots|stock=10|sell=1000|buy=300}}
+{{StoreLine|name=Studded leather coif|stock=10|sell=200|buy=60}}
+{{StoreLine|name=Studded body|stock=10|sell=850|buy=255}}
+{{StoreLine|name=Studded chaps|stock=10|sell=750|buy=225}}
+{{StoreLine|name=Studded leather shield|stock=10|sell=850|buy=255}}
+{{StoreLine|name=Snakeskin vambraces|stock=5|sell=434|buy=130}}
+{{StoreLine|name=Snakeskin boots|stock=5|sell=250|buy=75}}
+{{StoreLine|name=Snakeskin bandana|stock=5|sell=300|buy=90}}
+{{StoreLine|name=Snakeskin body|stock=5|sell=1250|buy=375}}
+{{StoreLine|name=Snakeskin chaps|stock=5|sell=1175|buy=352}}
+{{StoreLine|name=Green dragonhide vambraces|stock=2|sell=2500|buy=750}}
+{{StoreLine|name=Green dragonhide boots|stock=2|sell=2500|buy=750}}
+{{StoreLine|name=Green dragonhide coif|stock=2|sell=3900|buy=1170}}
+{{StoreLine|name=Green dragonhide body|stock=2|sell=7800|buy=2340}}
+{{StoreLine|name=Green dragonhide chaps|stock=2|sell=3900|buy=1170}}
+{{StoreLine|name=Green dragonhide shield|stock=2|sell=10400|buy=3120}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=December 2nd Mega-Patch Notes|date=2 December 2026}}
+** Removed carapace armour as it has been changed from ranged to magic armour.
+** Added snakeskin armour.
+
+* {{UL|type=update|update=Mid-Game Rebalance is Live!|date=20 July 2026}}
+** All shieldbows replaced with longbows, yew bows replaced with acadia.
+
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** Lowe's Archery Emporium in Varrock now sells ranged armour and weapons up to T40 (excluding crossbows and including javelins).
+
+* {{UL|type=ninja|update=Patch Notes (9 October 2017)|date=9 October 2017}}
+** Soft, hard and studded leather sets can now be purchased from the Lowe's Archery Emporium.
+
+* {{UL|type=patch|update=Patch Notes (18 April 2016)|date=18 April 2016}}
+** Fixed a graphical issue in Lowe's Archery Emporium.
+
+* {{UL|type=patch|update= Patch Notes (20 December 2010)|date=20 December 2010}}
+** Lowe's Bows archery shop no longer has a gap in the western room.
+
+* {{UL|type=patch|update=Patch Notes (9 November 2010)|date=9 November 2010}}
+** Varrock’s archery shop now stocks hardleather bodies.
+
+* {{UL|type=update|update=Weapons_Update|date=29 March 2005}}
+** Mithril arrows, adamant arrows, willow shortbows, willow longbows, maple shortbows, and maple longbows added to stock for free-to-play.
+
+* {{UL|type=update|update=Runescape beta is now online!|date=4 January 2001}}
+** Added to game.
+}}
+
+==Trivia==
+* Lowe's, together with several other shops, was formerly a common place to find bots purchasing stock for resale to other players in larger quantities.
+* Inside the shop there is a mannequin dressed as Robin Hood.
+
+{{Misthalin shops}}
+{{Sample item}}

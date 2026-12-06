@@ -1,0 +1,56 @@
+# Commander boots
+
+Bron: https://runescape.wiki/w/Commander_boots (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37244317 · 2026-11-13
+
+{{Infobox Item
+|name = Commander boots
+|image = 
+|release = 8 July 2009
+|update = Mobilising Armies
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|options = Wear, Destroy
+|value = 11500
+|destroy = You'll have to buy another using Thaler.
+|kept = always
+|examine = For standing to attention.
+|weight = 0.5
+|configname = mob_reward_lvl2_feet
+|id = 15031
+}}
+
+The commander boots are an item that can be purchased from Stanley Limelight Traders for 30 thaler. It is part of the commander clothing set and is purely cosmetic.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = none
+|slot = feet
+|tier = 0
+|image = Commander outfit (skirt) equipped (male).png
+|altimage = Commander outfit (skirt) equipped (female).png
+}}
+
+==Shop locations==
+{{Shop locations list|Commander boots}}
+
+==Disassembly==
+{{Disassembly
+|level = 1
+|category = clothing
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Mobilising Armies|date=8 July 2009}}
+** Added to game.
+}}
+
+==Trivia==
+*The commander boots were formerly purchased from Commander Loman on the {{floornumber|1}} of the Mobilising Armies office tower by spending 74,600 reward points earned from playing the minigame alongside having a 100+ rank within the minigame.
+
+{{Mobilising Armies}}

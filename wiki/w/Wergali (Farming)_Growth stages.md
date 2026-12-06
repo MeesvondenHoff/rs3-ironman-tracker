@@ -1,0 +1,15 @@
+# Wergali (Farming)/Growth stages
+
+Bron: https://runescape.wiki/w/Wergali_(Farming)/Growth_stages (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36714641 · 2025-05-06
+Categorieën: Farming
+
+{{Growth stages new
+|stage1 = 
+|stage2 = 
+|stage3 = 
+|stage4 = 
+|stage5 = 
+|diseased2 = 
+|diseased3 = 
+|diseased4 = 
+}}<noinclude></noinclude>

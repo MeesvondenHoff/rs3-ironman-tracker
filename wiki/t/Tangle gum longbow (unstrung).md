@@ -1,0 +1,64 @@
+# Tangle gum longbow (unstrung)
+
+Bron: https://runescape.wiki/w/Tangle_gum_longbow_(unstrung) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245539 · 2026-11-13
+Categorieën: Dungeoneering items, Unfinished bows, Tangle gum
+
+{{Infobox Item
+|name = Tangle gum longbow (unstrung)
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|value = 400
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = I need to find a string for this. Used in Fletching (6).
+|weight = 1.332
+|calcvalue = {Smuggler price¦Tangle gum branches}
+|configname = rand_unstrung_longbow_1
+|id = 17722
+}}
+
+Tangle gum longbow (unstrung) is an item that can only be obtained and used while in Daemonheim. It is made by using a knife (in the inventory or tool belt) on Tangle gum branches. When a bowstring is added, it becomes a Tangle gum longbow.
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 7
+|ticks2 = 1
+|ticksnote = When creating a single item
+|tool = Knife (Dungeoneering)
+|skill1 = Fletching
+|skill1lvl = 6
+|skill1boostable = 
+|skill1exp = 5.7
+|mat1 = Tangle gum branches
+|mat1cost = dung
+|output1 = Tangle gum longbow (unstrung)
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:September_Patch_Week#Dungeoneering_Remastered|date=1 September 2026}}
+** Updated examines for all Daemonheim items to remove outdated references to tiers.
+*** Previous examine: I need to find a string for this. (Tier 1)
+
+* {{UL|type=patch|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Renamed from 'Tangle gum longbow (u)' to 'Tangle gum longbow (unstrung)'
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering unfinished bows}}

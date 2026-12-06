@@ -1,0 +1,88 @@
+# Roseblood gloves
+
+Bron: https://runescape.wiki/w/Roseblood_gloves (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245075 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Roseblood gloves
+|name2 = Roseblood gloves (b)
+|image1 = 
+|image2 = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|options1 = Wear, Bind
+|options2 = Wear, Destroy
+|value1 = 1760
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|exchange = No
+|examine = A pair of finely crafted gloves. (Tier 4)
+|weight = 0.2
+|configname1 = rand_gloves_4
+|id1 = 17157
+|configname2 = rand_gloves_4_b
+|id2 = 16188
+}}
+
+Roseblood gloves is an item that can only be obtained and used while training Dungeoneering inside Daemonheim. It may be picked up from the table at the beginning of a dungeon, obtained as a monster drop, or produced using the Crafting skill.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|magic|30}}, {{sc|defence|30}}
+|class = magic
+|slot = hands
+|tier = 30
+|type = tank
+|armour = 22.7
+|life = 150
+|image = Roseblood robe armour equipped (female).png
+|altimage = Roseblood robe armour equipped (male).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 30
+|skill1boostable = 
+|skill1exp = 38.0
+|mat1 = Roseblood cloth
+|mat1cost = no
+|mat2 = Thread (Dungeoneering)
+|mat2txt = Thread
+|mat2cost = No
+|output1 = Roseblood gloves
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 150 life points bonus.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dg gloves}}
+{{Roseblood equipment}}

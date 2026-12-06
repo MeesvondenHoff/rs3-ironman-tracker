@@ -1,0 +1,37 @@
+# Davon's Amulet Store
+
+Bron: https://runescape.wiki/w/Davon's_Amulet_Store (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37119856 · 2026-07-24
+Categorieën: Jewellery
+
+{{External|os=Davon's Amulet Store.|rsc}}
+{{Infobox Shop
+|name = Davon's Amulet Store
+|image = Davon's Amulet Store.png
+|release = 27 February 2002
+|update = Latest RuneScape News (27 February 2002)
+|members = Yes
+|location = Brimhaven
+|leagueRegion = Karamja
+|owner = Davon
+|type = amulet
+|map = {{Map|mtype = square|x = 2803|y = 3152|r = 7}}
+}}
+Davon's Amulet Store is a shop that purchases enchanted amulets and holy symbols. It is run by Davon. It is located south of The Shrimp and Parrot.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Holy symbol|stock=0|sell=300|buy=90}}
+{{StoreLine|name=Amulet of magic|stock=0|sell=900|buy=270}}
+{{StoreLine|name=Amulet of defence|stock=0|sell=1275|buy=382}}
+{{StoreLine|name=Amulet of strength|stock=0|sell=2025|buy=607}}
+{{StoreLine|name=Amulet of power|stock=0|sell=3525|buy=1057}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Latest RuneScape News (27 February 2002)|date=27 February 2002}}
+** Added to game.
+}}
+
+{{Karamja shops}}
+{{Brimhaven}}

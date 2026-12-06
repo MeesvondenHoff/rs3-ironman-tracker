@@ -1,0 +1,52 @@
+# Ugly
+
+Bron: https://runescape.wiki/w/Ugly (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37143233 · 2026-08-05
+
+{{Infobox Monster
+|name = Ugly
+|image = 
+|release = 1 June 2011
+|update = Fremennik Sagas
+|members = Yes
+|race = Chthonian
+|examine = It thinks it scary. Thok show it scary.
+|level = 104
+|lifepoints = 800
+|experience = 0.0
+|aggressive = Yes
+|poisonous = No
+|max_melee = 100
+|max_ranged = 100
+|max_magic = 100
+|max_necromancy = 0
+|max_spec = 0
+|style = melee
+|speed = 4
+|attack = 80
+|ranged = 80
+|magic = 80
+|necromancy = 1
+|acc_melee = 1924
+|acc_ranged = 1924
+|acc_magic = 1924
+|acc_necromancy = 0
+|armour = 628
+|defence = 70
+|weakness = Nothing
+|aff_weakness = 90
+|aff_melee = 55
+|aff_ranged = 45
+|aff_magic = 65
+|immune_to_poison = No
+|restriction = quest
+|id = 5374
+|leagueRegion=Wilderness}}
+Ugly is Thok's name for the nechryael encountered in Thok It To 'Em (saga). They attack Thok when he enters their room, but they do not need to be killed to complete the saga.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Fremennik Sagas|date=1 June 2011}}
+** Added to game.
+}}
+
+{{Thok It To 'Em (saga)}}

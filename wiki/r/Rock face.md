@@ -1,0 +1,34 @@
+# Rock face
+
+Bron: https://runescape.wiki/w/Rock_face (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37188995 · 2026-09-28
+
+{{Infobox Scenery
+|name = Rock face
+|image = File:Rock face.png
+|release = 11 June 2013
+|update = Triskelion Treasures
+|members = Yes
+|quest = No
+|location = Fremennik Province
+|actions = Open, Examine
+|examine = This rock has a hollow carving in which a triskellion-shaped key could fit.
+|map = {{Object map|objectname=Rock face|objectid=84472|x:2787,y:3585}}
+|leagueRegion = Fremennik
+|id = 84472,84744,84745,84746
+}}
+The rock face is a carving found in the wall south of the entrance to the Fremennik Slayer Dungeon, south-east of the fairy ring {{fairycode|ajr}}. Players can bring a completed crystal triskelion key to it to receive a reward.
+
+==Rewards==
+{{Main|Triskelion Treasures#Rewards}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Gallery==
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Triskelion Treasures|date=11 June 2013}}
+** Added to game.
+}}
+{{Triskelion Treasures}}

@@ -1,0 +1,12 @@
+# Annalise
+
+Bron: https://runescape.wiki/w/Annalise (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36941587 · 2026-02-17
+Categorieën: Characters that do not appear in-game
+
+{{External|os}}
+Annalise is a character mentioned only on page 9 of My notes, a book of pages collected by the player during and after the Barbarian Training miniquest. Annalise was supposedly beloved by the author of the page, who got lost in the Ancient Cavern. The dying author hoped that whoever found their note would pass on regards to Annalise, if she was still alive.
+
+==Mentioned==
+{{MentionedIn}}
+
+{{Ancient Cavern}}

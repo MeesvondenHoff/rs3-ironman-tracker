@@ -1,0 +1,90 @@
+# Deathwarden gloves (tier 40)
+
+Bron: https://runescape.wiki/w/Deathwarden_gloves_(tier_40) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37262624 · 2026-11-13
+
+{{Infobox Item
+|name = Deathwarden gloves
+|image = 
+|release = 7 August 2023
+|update = New Skill: Necromancy - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|value = 800
+|destroy = Drop
+|options = Wear, Use, Drop, Examine
+|options_equipped = Remove, Examine
+|options_bank = Wear
+|kept = reclaimable
+|exchange = gemw
+|gemwname = Deathwarden gloves (tier 40)
+|examine = A pair of necromancer gloves.
+|weight = 0.453
+|configname = necro_underworld_hands_t40
+|id = 55372
+}}
+
+Deathwarden gloves are a piece of the deathwarden robe armour set requiring level 40 Defence to equip. They are obtained by upgrading the tier 30 variant with a piece of lesser ensouled cloth and a spool of lesser ensouled thread after the completion of Kili's Knowledge II.
+
+Starting from a tier 10 variant, upgrading to deathwarden gloves requires a total of three pieces of lesser ensouled cloth and one spool of lesser ensouled thread.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|defence|40}}
+|class = necromancy
+|slot = hands
+|tier = 40
+|type = tank
+|armour = 31.4
+|life = 200
+|attack_range = 1
+|image = Deathwarden gloves (tier 40) equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 5
+|facility = Soul forge
+|skill1 = crafting
+|skill1lvl = 35
+|skill1exp = 75
+|misc1 = Kili's Knowledge II
+|mat1 = Deathwarden gloves (tier 30)
+|mat1qty = 1
+|mat2 = Lesser ensouled cloth
+|mat2cost = no
+|mat2qty = 1
+|mat3 = Lesser ensouled thread
+|mat3cost = no
+|mat3qty = 1
+|output1 = Deathwarden gloves (tier 40)
+|output1qty = 1
+}}
+
+==Products==
+{{Uses material list}}
+
+==Disassembly==
+{{Disassembly
+|name = Deathwarden gloves
+|level = 40
+|category = necromancy gloves
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New Skill: Necromancy - This Week In RuneScape|date=7 August 2023}}
+** Added to game.
+}}
+
+{{Deathwarden equipment}}
+{{Necromancy gloves}}

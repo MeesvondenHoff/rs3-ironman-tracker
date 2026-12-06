@@ -1,0 +1,58 @@
+# Rejuvenation potion
+
+Bron: https://runescape.wiki/w/Rejuvenation_potion (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245510 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|name = Rejuvenation potion
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|edible = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|actions = Drink, Bind, Empty
+|value = 3465
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = A potion that restores prayer and summoning points. (Tier 2)
+|weight = 0.467
+|configname = rand_restoration_potion_2
+|id = 17594
+}}
+
+The rejuvenation potion is a one dose potion only available while training the Dungeoneering skill. Drinking the potion restores 70 + 15% of the maximum prayer points and summoning points, but doesn't boost past a player's actual level.
+
+It is made by adding clean featherfoil and misshapen claw to a vial of water. This requires level 51 Herblore and grants 105.5 experience in Herblore. This potion can only be made in dungeons with high complexity.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 6
+|skill1 = Herblore
+|skill1lvl = 51
+|skill1boostable = Yes
+|skill1exp = 105.5
+|complexity = High
+|mat1 = Featherfoil potion (unfinished)
+|mat1cost = no
+|mat2 = Misshapen claw
+|mat2cost = dung
+|output1 = Rejuvenation potion
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering Herblore}}

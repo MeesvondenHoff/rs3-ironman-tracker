@@ -1,0 +1,102 @@
+# Fletching workbench
+
+Bron: https://runescape.wiki/w/Fletching_workbench (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37165654 · 2026-08-27
+
+{{external|dw=Fletching Bench}}
+{{Otheruses|def=no|the workbench in Fort Forinthry|Fletching workbench (Fort Forinthry)}}
+{{Infobox Scenery
+|name = Fletching workbench
+|image = Fletching workbench.png
+|release = 9 December 2024
+|update = 110 Woodcutting and Fletching Launching Today! - This Week In RuneScape
+|members = Yes
+|f2pvisible = Yes
+|quest = No
+|location = Varies
+|options = Use, Ammo, Fletch, String, Examine
+|examine = A workbench for fletchcraft.
+|marker = 
+|map = See Locations
+|id = 131892, 131893
+|leagueRegion=Asgarnia,Tirannwn,Misthalin,Kandarin
+}}
+Fletching workbenches are scenery objects that allow the creation of various Fletching products. It is indicated by the  icon on the minimap. 
+
+Interacting with them is required only for the upgrade of martial variants of eternal magic shortbows, primal crossbows, and off-hand primal crossbows. Creating eternal magic shortbows, primal crossbows, and their variants is slightly faster at one compared to doing it anywhere else. Although the workbenches appear in locations accessible on free-to-play worlds, interacting with them is only possible on members worlds.
+
+==Locations==
+Note that the fletching workbench in Fort Forinthry is a different workbench. It provides additional benefits once the Ranger's Workroom is built.
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = City of Um
+|mem = No
+|requirements = {{QuestIcon|Necromancy!}}
+|mapID = -1
+|plane = 1
+|objectid:131893,x:1136,y:1794
+|leagueRegion = Misthalin
+}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = Cadarn district of Prifddinas
+|mem = Yes
+|requirements = {{QuestIcon|Plague's End}}
+|mapID = 28
+|plane = 0
+|objectid:131893,x:2283,y:3348
+|leagueRegion = Tirannwn
+}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = Ranging Guild
+|requirements = {{Skillreq|Ranged|40}}
+|mem = Yes
+|mapID = 28
+|plane = 0
+|objectid:131893,x:2671,y:3431
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = Hickton's Archery Emporium in Catherby
+|mem = Yes
+|mapID = 28
+|plane = 0
+|objectid:131893,x:2826,y:3457
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = Burthorpe, south of Burthorpe mine
+|mem = No
+|mapID = 28
+|plane = 0
+|objectid:131892,x:2883,y:3497
+|leagueRegion = Asgarnia
+}}
+{{ObjectLocLine
+|name = Fletching workbench
+|loc = Lowe's Archery Emporium in Varrock
+|mem = No
+|mapID = 28
+|plane = 0
+|objectid:131893,x:3237,y:3426
+|leagueRegion = Misthalin
+}}
+{{ObjectTableBottom}}
+
+==Products==
+{{Uses facility list}}
+
+==Transcript==
+{{Hastranscript|scenery}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Shooting Star Refresh - This Week In RuneScape|date=16 December 2024}}
+** Upgraded Eternal/Primal fletched weapons can no longer be made or worked on with a portable fletcher, and require a fletching workbench as intended.
+
+* {{UL|type=update|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Added to game.
+}}

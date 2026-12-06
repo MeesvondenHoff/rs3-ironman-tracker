@@ -1,0 +1,35 @@
+# A Joint Acquisition (The Arc) (The Biologist, The Chef)
+
+Bron: https://runescape.wiki/w/A_Joint_Acquisition_(The_Arc)_(The_Biologist,_The_Chef) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36749102 · 2025-06-08
+
+{{Infobox POP Voyage
+|name = A Joint Acquisition
+|release = 7 January 2014
+|update = Player-Owned Ports - The Next Journey
+|type = resources
+|distance_req = 0
+|distance_gain = 2500
+|adventurers = The Biologist, The Chef
+|morale = 0
+|combat = 0
+|seafaring = 1600
+|speed = 400
+|description = The Biologist knows where bamboo can be found; The Chef can smell it a mile away.
+|id = 25915
+}}
+A Joint Acquisition is a player-owned port voyage that takes place in the Arc. When successfully completed, it rewards 250 bamboo and 300 chimes.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Bamboo (player-owned port)|quantity=250|rarity=Always|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsLineRW|name=Chimes (player-owned port)|quantity=300|rarity=Always|raritynotes={{DropNote|name=success}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports - The Next Journey|date=7 January 2014}}
+** Added to game.
+}}

@@ -1,0 +1,64 @@
+# Thigat trap
+
+Bron: https://runescape.wiki/w/Thigat_trap (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245086 · 2026-11-13
+Categorieën: Dungeoneering items, Thigat
+
+{{Infobox Item
+|name = Thigat trap
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|actions = Lay
+|actions_ground = Take, Lay, Examine
+|value = 3000
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = Used to trap bovimastyx. (Tier 7)
+|weight = 0.226
+|configname = rand_trap_7
+|id = 17768
+|leagueRegion = Wilderness
+}}
+
+A thigat trap is a trap used in Dungeoneering requiring 60 Hunter to use and 63 Fletching to craft with a knife, rewarding the player with 141.5 experience. This trap as well as other traps is used to hunt bovimastyx in Daemonheim. Once laid, the bovimastyx will stick its head in the trap and, if successful, the trap will decapitate the bovimastyx. An option will be available to skin the corpse, yielding several hides of the same tier as the bovimastyx.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 8
+|ticks2 = 1
+|ticksnote = When creating the first item
+|tool = Knife (Dungeoneering)
+|skill1 = Fletching
+|skill1lvl = 63
+|skill1boostable = 
+|skill1exp = 141.6
+|mat1 = Thigat branches
+|mat1cost = dung
+|output1 = Thigat trap
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (31 August 2011)|date=31 August 2011}}
+** This trap can no longer be laid through tables.
+
+* {{UL|type=patch|update=Patch Notes (28 June 2011)|date=28 June 2011}}
+** It is now possible to drop this trap and select the ‘Lay’ option.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering Hunter}}
+{{Thigat equipment}}

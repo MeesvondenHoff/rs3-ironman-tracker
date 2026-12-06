@@ -1,0 +1,80 @@
+# Reinforced slayer helmet (e) (green)
+
+Bron: https://runescape.wiki/w/Reinforced_slayer_helmet_(e)_(green) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37254219 · 2026-11-13
+Categorieën: Equipment applied cosmetic changes, Bonus damage against specific monsters equipment
+
+{{Deleted content}}
+{{Infobox Item
+|name = Reinforced slayer helmet (e)
+|image = 
+|release = 21 January 2014
+|update = Slayer Helmet and Social Slayer Update
+|removal = 4 June 2018
+|removalupdate = Menaphos Birthday Celebrations
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|actions = Convert
+|actions_bank = Activate
+|value = 650
+|destroy = Drop
+|kept = reclaimable
+|examine = Tier 1 upgraded full slayer helmet. This green helm has been enchanted to hold summoning scrolls.
+|weight = 2.267
+|restriction = removed
+|configname = slayer_helmet_allcombats_uncharged_green_tier1
+|id = 30666
+}}
+
+The green reinforced slayer helmet (e) was a level 30 slayer helmet with bonuses equivalent to a hybrid mithril full helm. It was made by upgrading a full slayer helmet for 100 Slayer points at any Slayer Master, although subsequent upgrades would only cost 10 Slayer points. It had the following effects from its components:
+* It provided a 12.5% boost in damage and accuracy on Melee, Ranged, and Magic attacks against the player's current Slayer assignment
+* Like earmuffs, it deafened the screams of banshees
+* Like a face mask, it protected players from the dust in the Smoke Dungeon and from stat-draining attacks by dust devils
+* Like a nose peg, it blocked stat-draining attacks by aberrant spectres
+* Like a spiny helmet, it protected players from wall beasts
+
+The slayer helmet is an all-class item, which means its armour stat is used in full when defending against any style. It can also be used as an enchanted gem.
+
+It had been enchanted to hold summoning scrolls by Pikkupstix. Up to 900 combat scrolls could be stored in it by using them on the helmet. It could be unenchanted by talking to Pikkupstix again.
+
+For 500 Slayer points (or 50 Slayer points any time after first purchased), players can upgrade the helmet to fuse rings of slaying and ferocious rings, gaining some of the benefits of both.
+
+For 4,000 Loyalty points, players can buy the ability to change the colour of their slayer helmet, and this works for all variations of slayer helmets except the most basic slayer helmet. By using the helmet on Xuan or Dilwyn, it can be recoloured to the colours blue, yellow, red, and green. Recolouring the full slayer helmet also changes the colour of the backplate to pastel pink. This ability cannot be refunded, but once bought, players can change the colour of their helmet as many times as they like. The pink backplate can only be removed/changed by reverting to the original colour. The four versions of this helm were:
+* {{plink|Reinforced slayer helmet (e) (red)}}
+* {{plink|Reinforced slayer helmet (e) (blue)}}
+* {{plink|Reinforced slayer helmet (e) (green)}}
+* {{plink|Reinforced slayer helmet (e) (yellow)}}
+
+The reinforced slayer helmet can be upgraded to the tier 2 upgraded helmet, the strong slayer helmet, for 400 Slayer points, giving it better stats and a higher requirement to wear. If a player has upgraded the helmet at least once before but disassembled or lost it, it can be re-upgraded for only 40 Slayer points.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|isrecolour = y
+|requirements = {{sc|defence|30}}
+|class = all
+|slot = head
+|tier = 45
+|armour = 90.8
+|image = Reinforced slayer helmet (e) (green) equipped.png
+}}
+
+==Disassembly==
+{{Disassembly
+|level = 30
+|category = hybrid helm
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Slayer Helmet and Social Slayer Update|date=21 January 2014}}
+** Added to game.
+}}
+
+==Trivia==
+* As of an update on 4 June 2018, all enchanted and charged slayer helmet variants were removed from the game and replaced with their unenchanted variants.
+
+{{Removed slayer helmet variants}}

@@ -1,0 +1,59 @@
+# Necromancy potion (Dungeoneering)
+
+Bron: https://runescape.wiki/w/Necromancy_potion_(Dungeoneering) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37265149 · 2026-11-13
+
+{{Dgvariant}}
+{{Infobox Item
+|name = Necromancy potion
+|image = 
+|release = 11 May 2026
+|update = Dungeoneering Remastered: Dive in Today!
+|members = Yes
+|quest = No
+|restriction = dungeoneering
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = restricted
+|noteable = Yes
+|value = 4510
+|destroy = Drop
+|options = Drink, Bind, Use, Empty, Drop, Examine
+|kept = reclaimable
+|examine = A potion that increases a person's necromancy abilities. (Tier 2)
+|weight = 
+|configname = rand_necromancy_potion_2
+|id = 61361
+}}
+
+A necromancy potion is a one-dose potion only available inside Daemonheim. Drinking the potion boosts the player's Necromancy level by 2 + 12% (rounded down).
+
+{{Dungeoneering Potion Boost Table|2|12|is120=y}}
+
+It is made by adding clean featherfoil and twisted root to a vial of water. This requires level 42 Herblore and grants 89 experience in Herblore. This potion can only be made in dungeons with high complexity.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|skill1 = herblore
+|skill1lvl = 42
+|skill1exp = 89.0
+|complexity = High
+|mat1 = Featherfoil potion (unfinished)
+|mat1qty = 1
+|mat1cost = no
+|mat2 = Twisted root
+|mat2qty = 1
+|mat2cost = no
+|output1 = Necromancy potion (Dungeoneering)
+|output1cost = No
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Remastered: Dive in Today!|date=11 May 2026}}
+** Added to game.
+}}
+
+{{Dungeoneering Herblore}}

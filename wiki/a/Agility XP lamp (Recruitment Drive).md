@@ -1,0 +1,35 @@
+# Agility XP lamp (Recruitment Drive)
+
+Bron: https://runescape.wiki/w/Agility_XP_lamp_(Recruitment_Drive) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37257179 · 2026-11-13
+
+{{Infobox Item
+|name = Agility XP lamp
+|image = 
+|release = 6 November 2017
+|update = Going Like Clockwork - Revolution Updates
+|members = Yes
+|quest = No
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Rub, Destroy
+|value = 1
+|alchable = No
+|destroy = If you destroy this item, you cannot reclaim it.
+|kept = always
+|examine = Rub this lamp to get experience. (Recruitment Drive)
+|weight = 0.1
+|configname = recruitment_drive_reward_agility_lamp
+|id = 41366
+}}
+
+Agility XP lamp is a lamp rewarded by completion of Recruitment Drive. It gives 1,000 Agility experience.
+==Update history==
+{{UH|
+* {{UL|type=update|update=Going Like Clockwork - Revolution Updates|date=6 November 2017}}
+** Added to game.
+}}
+
+{{Recruitment Drive}}

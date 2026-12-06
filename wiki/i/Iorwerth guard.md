@@ -1,0 +1,166 @@
+# Iorwerth guard
+
+Bron: https://runescape.wiki/w/Iorwerth_guard (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37166210 · 2026-08-29
+Categorieën: Guards
+
+{{Infobox Monster
+|name = Iorwerth guard
+|image = 
+|release = 22 September 2014
+|update = Prifddinas - Lost City of the Elves
+|members = Yes
+|options = Attack
+|examine = A Clan Iorwerth guard.
+|level = 122
+|lifepoints = 10000
+|experience = 500.0
+|aggressive = No
+|poisonous = No
+|slaylvl = 1
+|slayxp = 608
+|slayercat = Elves
+|assigned_by = sumona, chaeldar, kuradal, morvran, laniakea
+|max_melee = 1899
+|max_ranged = 0
+|max_magic = 0
+|max_necromancy = 0
+|max_spec = 0
+|style = melee
+|primarystyle = melee
+|speed = 6
+|attack = 85
+|ranged = 0
+|magic = 0
+|necromancy = 1
+|acc_melee = 2178
+|acc_ranged = 0
+|acc_magic = 0
+|acc_necromancy = 0
+|abilities = Slice,Sever,Smash,Backhand,Slaughter,Hurricane,Meteor Strike,Overpower,Dismember,Punish,Assault,Berserk,Quake,Freedom
+|armour = 1694
+|defence = 90
+|weakness = Fire
+|aff_weakness = 90
+|aff_melee = 60
+|aff_ranged = 50
+|aff_magic = 70
+|immune_to_poison = No
+|immune_to_deflect = No
+|immune_to_stun = No
+|immune_to_drain = No
+|leagueRegion = Tirannwn
+|id = 19877
+}}
+Iorwerth guard is a type of elf who can be fought in the Iorwerth Clan district of Prifddinas. They can use abilities against the player in combat. Their adrenaline works differently to that of players - it starts at 50%, and never changes. This means they can always use enhanced abilities, but never ultimates. Their adrenaline can be Siphoned or drained by Leech Adrenaline, but it doesn't seem to affect their ability to use enhanced abilities. These elves do not die when their life points reach zero; instead, they kneel on the ground, drop some items and say "I am bested. I commend you." Since they never actually die, debuffs like Quake, Goliath Gloves, Ancient Curses and even Storm Shards remain when they are on the ground. They wield crystal halberds and therefore can hit players from one square away as well as up close. This should be taken into consideration when fighting them. They can also use Smash deactivating Protection prayers and Deflect Curses, and are also capable of lowering Defence levels with Quake.
+
+Iorwerth guards have a high accuracy and can quickly deplete your life points especially when your defence is lowered. Since they are weak to magic spells, one could find it easier to cast Bind (12s), Snare (18s) or Entangle (24s) on them, stopping them from moving and quickly finishing them with a high level fire spell. This method allows one user to kill the guards without taking any damage.
+
+==Locations==
+{{LocTableHead}}
+{{LocLine
+|loc=Prifddinas
+|lvls=122
+|mem=yes
+|requirements = {{QuestIcon|Plague's End}}
+|mapID=28
+|npcid:19877,x:2172,y:3300|npcid:19879,x:2174,y:3302|npcid:19879,x:2189,y:3301
+|npcid:19879,x:2192,y:3320|npcid:19877,x:2196,y:3302|npcid:19879,x:2199,y:3295
+|npcid:19879,x:2200,y:3323|npcid:19877,x:2193,y:3330
+|leagueRegion = Tirannwn}}
+{{LocTableBottom}}
+
+==Drops==
+{{DropLogProject|jagex=yes}}
+
+{{Average drop value}}
+
+===Prifddinas drops===
+This table rolls before the rest of the drops, and skips other drops if a drop is selected (except charms and rare drop table).
+{{DropsTableHead}}
+{{DropsLine|name=Crystal weapon seed|quantity=1|rarity=133/100000}}
+{{DropsLine|name=Crystal armour seed|quantity=1|rarity=133/100000}}
+{{DropsLine|name=Crystal tool seed|quantity=1|rarity=133/100000}}
+{{DropsLine|name=Attuned crystal weapon seed|quantity=1|rarity=40/100000|gemw=No|alch=yes}}
+{{DropsLine|name=Attuned crystal armour seed|quantity=1|rarity=40/100000|gemw=No|alch=yes}}
+{{DropsLine|name=Crystal acorn|quantity=1|rarity=1/100000|gemw=No|alch=yes}}
+{{DropsLineTriskelion|rarity=50/100000}}
+{{DropsTableBottom}}
+
+===Clues===
+Clues roll after the Prifddinas drops, and skips other drops if selected (except charms and rare drop table).
+{{DropsTableHead}}
+{{DropsLine|name=Sealed clue scroll (hard)|quantity=1|rarity=10/1280|gemw=no}}
+{{DropsLine|name=Sealed clue scroll (elite)|quantity=1|rarity=396/128000|raritynotes={{DropNote|This drop only attempts to roll should you fail to roll a hard clue. Should you get this item, there's a 1% chance it'll be upgraded to a sealed clue scroll (master).}}|gemw=no}}
+{{DropsLine|name=Sealed clue scroll (master)|quantity=1|rarity=4/128000|gemw=no}}
+{{DropsTableBottom}}
+
+===Herbs===
+{{DropsTableHead}}
+{{DropsLine|name=Grimy irit|quantity=2 (noted)|rarity=14/128}}
+{{DropsLine|name=Grimy cadantine|quantity=2 (noted)|rarity=14/128}}
+{{DropsLine|name=Grimy kwuarm|quantity=2 (noted)|rarity=10/128}}
+{{DropsTableBottom}}
+
+===Other===
+{{DropsTableHead}}
+{{DropsLine|name=Nothing|rarity=1/128}}
+{{DropsLine|name=Coins|quantity=8000|rarity=27/128}}
+{{DropsLine|name=Coins|quantity=12000|rarity=14/128}}
+{{DropsLine|name=White berries|quantity=4 (noted)|rarity=12/128}}
+{{DropsLine|name=Limpwurt root|quantity=4 (noted)|rarity=12/128}}
+{{DropsLine|name=Huge plated rune salvage|quantity=1|rarity=6/128}}
+{{DropsLine|name=Large bladed rune salvage|quantity=1|rarity=6/128}}
+{{DropsLine|name=Mithril stone spirit|quantity=8|rarity=12/128}}
+{{DropsTableBottom}}
+
+===Tertiary===
+{{DropsTableHead}}
+{{DropsLine|name=Rare drop table|quantity=1|rarity=1/250|altrarity=1/247|raritynotes={{DropNote|Having tier 3 luck active increases the drop chance to 1/247.}}|gemw=no}}
+{{DropsLineEffigy|level=122}}
+{{DropsLineSpiritGems}}
+{{DropsLineMimic|level=122}}
+{{DropsTableBottom}}
+
+====Charms====
+{{CharmDropTable
+|quantity = 1
+|gold = 214.411/1000
+|green = 379.967/1000
+|crimson = 210.62/1000
+|blue = 80.743/1000
+}}
+
+===Rare drop table===
+{{Rare drop table|1/250}}
+
+==Gallery==
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 2 - Combat Style Modernisation|date=2 March 2026}}
+** Default base hit chances increased:
+*** Magic ('weak'): 65 → 70
+*** Melee ('same'): 55 → 60
+*** Ranged ('strong'): 45 → 50
+
+* {{UL|type=ninja|update=Patch Notes (25 April 2016)|date=25 April 2016}}
+** Improved respawn rates for elves.
+
+* {{UL|type=patch|update=Patch Notes (5 October 2015)|date=5 October 2015}}
+** Drops are no longer hidden by the environment.
+
+* {{UL|type=patch|update=Patch Notes (26 May 2015)|date=26 May 2015}}
+** Brawling gloves dropped by elves in Prifddinas will now be fully charged.
+
+* {{UL|type=ninja|update=Patch Notes (5 January 2015)|date=5 January 2015}}
+** The chance for attuned weapon and armour seeds to drop from killing a Cadarn/Iorwerth elf has been significantly increased.
+
+* {{UL|type=patch|update=Patch Notes (15 December 2014)|date=15 December 2014}}
+** Iorwerth and Cadarn elves can no longer be lured to the Tower of Voices.
+
+* {{UL|type=update|update=Prifddinas - Lost City of the Elves|date=22 September 2014}}
+** Added to game.
+}}
+
+{{Iorwerth Clan}}
+{{Elves}}

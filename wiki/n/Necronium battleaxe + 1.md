@@ -1,0 +1,149 @@
+# Necronium battleaxe + 1
+
+Bron: https://runescape.wiki/w/Necronium_battleaxe_%2B_1 (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37258744 · 2026-11-13
+
+{{Variant|msoh=true|max+=4}}
+{{Infobox Item
+|version1 = new
+|version2 = used
+|version3 = broken
+|name1 = Necronium battleaxe + 1
+|name2 = Necronium battleaxe + 1
+|name3 = Broken necronium battleaxe + 1
+|image1 = 
+|image2 = 
+|image3 = 
+|release = 7 January 2019
+|update = Mining and Smithing Rework
+|members = Yes
+|quest = No
+|tradeable = No
+|tradeable1 = Yes
+|stacksinbank2 = No
+|equipable = Yes
+|equipable3 = No
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|noteable2 = 
+|actions1 = Wield, Check charges
+|actions2 = Wield, Check charges
+|actions_equipped1 = Check charges
+|actions_equipped2 = Check charges
+|value = 13334
+|destroy = Drop
+|kept = reclaimable
+|exchange1 = gemw
+|exchange = no
+|examine1 = A necronium battleaxe which has been upgraded once.
+|examine2 = A used necronium battleaxe which has been upgraded once.
+|examine3 = A broken necronium battleaxe which has been upgraded once.
+|weight = 0.01
+|configname1 = necronium_battleaxe_upgrade_1
+|id1 = 46299
+|configname2 = necronium_battleaxe_upgrade_1_used
+|id2 = 46301
+|configname3 = necronium_battleaxe_upgrade_1_broken
+|id3 = 46302
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+|version3 = 
+}}
+A necronium battleaxe + 1 is a tier 71 melee main-hand weapon. It requires level 70 Attack to wield. It is a  necronium battleaxe that has been upgraded once.
+
+It can be made at a forge and anvil using 2 necronium bars and a  necronium battleaxe, requiring 1,280 progress to complete, granting a total of 1,000 Smithing experience. It can be upgraded to a  necronium battleaxe + 2 with another 4 bars.
+
+{{Degrades|type=broken|charges=20000|cost=280000|extra=msrework}}
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = new
+|requirements = {{sc|attack|70}}
+|class = melee
+|slot = weapon
+|tier = 71
+|degrades = 20000
+|repair_cost = 280000
+|damage = 1057.9
+|accuracy = 1526
+|style = slash
+|attack_range = 1
+|speed = 6
+|image = Necronium battleaxe + 1 equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = varies
+|ticksnote = See smithing page for details.
+|tool = Hammer
+|facility = Anvil
+|skill1 = Smithing
+|skill1lvl = 70
+|skill1boostable = Yes
+|skill1exp = 1000.0
+|mat1 = Necronium bar
+|mat1qty = 2
+|mat2 = Necronium battleaxe
+|output1 = Necronium battleaxe + 1
+}}
+
+===Upgrades===
+{| class="wikitable text-align-center align-left-1"
+! Item
+! Tier
+! Accuracy
+! Damage
+! Bars
+! Cumulative bars
+|-
+| {{plink|Necronium battleaxe}} || 70 || 1486 || 1043.0 || 2 || 2
+|-
+| {{plink|Necronium battleaxe + 1}} || 71 || 1526 || 1057.9 || 2 || 4
+|-
+| {{plink|Necronium battleaxe + 2}} || 72 || 1566 || 1072.8 || 4 || 8
+|-
+| {{plink|Necronium battleaxe + 3}} || 73 || 1608 || 1087.7 || 8 || 16
+|-
+| {{plink|Necronium battleaxe + 4}} || 74 || 1650 || 1102.6 || 16 || 32
+|}
+
+==Products==
+{{Uses material list}}
+
+==Usage cost==
+{{Usage Cost Combat Charge
+|charges = 20000
+|method1desc = Repair NPC, armour stand, whetstone
+|method1item1 = Coins
+|method1qty1 = 280000
+|method1smithing = true
+|method2desc = Reforge at Anvil (takes time)
+|method2item1 = Necronium bar
+|method2qty1 = 3
+}}
+
+==Disassembly==
+{{Disassembly research offcut and manufactured}}
+{{Disassembly
+|special=manufactured
+|alwaysgivesaspecialmaterial=
+|level=70
+|category = battleaxe + 1
+}}
+
+==Update history==
+{{UH|
+* {{UL|update=Game Update: Mining & Smithing Changes|date=3 February 2020}}
+** Adjusted disassembly to give 4 materials per bar used in creating the item from scratch
+
+* {{UL|update=Mining and Smithing Rework|date=7 January 2019}}
+** Added to game.
+}}
+
+{{Necronium equipment}}
+{{Main hand slash weapons}}

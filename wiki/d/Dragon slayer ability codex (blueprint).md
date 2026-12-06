@@ -1,0 +1,37 @@
+# Dragon slayer ability codex (blueprint)
+
+Bron: https://runescape.wiki/w/Dragon_slayer_ability_codex_(blueprint) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37043833 · 2026-05-15
+
+{{Infobox Blueprint
+|name = Dragon slayer ability codex
+|image = Dragon slayer ability codex (blueprint).png
+|release = 19 August 2019
+|update = Clan Cup - Big Game Hunter
+|description = Unlocks an ability that increases damage against dragons when activated.
+|type = Research
+|id = 144
+|dbrowid = 1863
+}}
+Dragon slayer ability codex is a research blueprint of the Dragon Slayer ability codex. It can be bought from the Daemonheim Rewards shop for 100,000 dungeoneering tokens. Level 88 Invention is required to start and complete the discovery of the blueprint on an inventor's workbench.
+
+==Invention info==
+{{Infobox Blueprint details
+|name = Dragon slayer ability codex
+|image = Dragon slayer ability codex (blueprint).png
+|level = 88
+}}
+
+==Shop locations==
+{{Shop locations list|Dragon slayer ability codex (blueprint)}}
+
+==Achievements==
+* {{Achievement|Draught Includer}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Clan Cup - Big Game Hunter|date=19 August 2019}}
+** Added to game.
+}}
+
+{{Blueprints}}
+{{Dungeoneering rewards}}

@@ -1,0 +1,41 @@
+# Hallifred
+
+Bron: https://runescape.wiki/w/Hallifred (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37122396 · 2026-07-25
+
+{{External|os=Hallifred (RuneScape 2 Beta)}}
+{{Cache}}
+{{Infobox NPC
+|name = Hallifred
+|image = 
+|release = 1 December 2003
+|update = RuneScape 2 Beta is Here!
+|removal = January-March 2004
+|removalupdate = 
+|level = 1
+|members = 
+|race = Human
+|quest = The Fremennik Trials
+|location = 
+|gender = Male
+|options = 
+|examine = A viking intellectual.
+|leagueRegion = No
+|map = No
+|histid = 1283
+}}
+Hallifred was an unused non-player character present in the RuneScape 2 beta. He would have appeared in the original version of The Fremennik Trials, then known as "A Viking Quest". Presumably, he would have assigned one of the trials needed to gain admission to the council.
+
+The NPC is very unfinished, lacking any chathead or options. He used a placeholder appearance also used by Peer and Sigmund, slightly resembling the appearance of Swensen the Navigator in the final version.
+
+The NPC was deleted before the end of the beta. Hallifred's equivalent in the final version is Swensen the Navigator, who is still referred to as <code>viking_hallifred</code> internally.
+
+==Update history==
+{{UH|
+* {{UL|type=beta|update=|date=January-March 2004}}
+** Removed from the RuneScape 2 beta.
+
+* {{UL|type=beta|update=RuneScape 2 Beta is Here!|date=1 December 2003}}
+** Added to the RuneScape 2 beta.
+}}
+
+{{The Fremennik Trials}}

@@ -1,0 +1,74 @@
+# Decorated farming urn
+
+Bron: https://runescape.wiki/w/Decorated_farming_urn (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37256832 · 2026-11-13
+
+{{Variant|urns=Yes}}
+{{Infobox Item
+|name = Decorated farming urn
+|image = 
+|release = 24 July 2017
+|update = Stackable Urns & New Types
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Check level, Destroy
+|value = 1
+|alchable = No
+|destroy = If you destroy this urn, you will have to start a new one.
+|kept = always
+|examine = This will collect crop cuttings when I gather yields.
+|weight = 1.36
+|calcvalue = {CVP¦Decorated farming urn (empty)}
+|configname = urns_farming5_started
+|id = 40841
+}}
+
+A decorated farming urn is the resulting urn after the player starts filling a decorated farming urn (empty). While the player carries the urn in their backpack, it will fill up passively as the player gains Farming experience from certain activities, for example gathering yields from Farming patches and produces from animals, checking health of the plants etc., until it is filled with 7,000 experience and becomes a decorated farming urn (full).
+
+The fully filled urn will grant 1,400 Farming experience after teleporting the urn to Ernie. While carrying an urn enhancer, it will instead grant 1,750 experience per teleported urn for a cost of 20 charges.
+
+Making the urns adding a nature rune to the urns requires level 84 Crafting. The Assist System and temporary skill boost can be used to do so. Filling the urns and teleporting the urns does not require a Crafting level.
+
+A Brooch of the Gods can store up to 1,000 empty decorated and exquisite urns of each type, saving backpack space while filling the urns. When wearing the brooch containing empty urns, it will teleport the already partially filled urn into the backpack if it is stored in the bank.
+
+{{Urn lifecycle|tier=Decorated|skill=Farming|rune=nature rune}}
+
+==Farming info==
+{{Infobox Urn
+|skill = farming
+|restrict = None
+|fill = 7000
+|level = 84
+|xp = 1400
+}}
+
+===Exceptions===
+* The urn does not work with seedicide or bagged plants.
+* Checking the health of a fully grown jade vine does not fill the urn.
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Removed specific skill level cap from the examine of all decorated urns, since they currently function above level 99 when the skill's level cap is increased.
+
+* {{UL|type=patch|update=Patch Notes (24 February 2020)|date=24 February 2020}}
+** Wolpertinger familiars now correctly fill farming urns when harvesting bushes.
+
+* {{UL|type=patch|update=Patch Notes (17 June 2019)|date=17 June 2019}}.
+** A crash no longer occurs when completing a large number of farming urns at once on Manor farm.
+
+* {{UL|type=patch|update=Patch Notes (24 September 2018)|date=24 September 2018}}
+** Collecting honey from the Manor Farm apiary will now contribute towards filling your Farming Urns.
+
+* {{UL|type=patch|update=Patch Notes (9 April 2018)|date=9 April 2018}}
+** Harvesting Potato Cactus should now correctly add to farming urns.
+
+* {{UL|type=update|update=Stackable Urns & New Types|date=24 July 2017}}
+** Added to game.
+}}
+
+{{Urns}}

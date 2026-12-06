@@ -1,0 +1,72 @@
+# Eternal magic staff (inert)
+
+Bron: https://runescape.wiki/w/Eternal_magic_staff_(inert) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37264132 · 2026-11-13
+
+{{Infobox Item
+|name = Eternal magic staff (inert)
+|image = 
+|release = 3 March 2025
+|update = 110 Runecrafting & RSAhead Roundup - This Week In RuneScape
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|options = Use, Drop, Examine
+|value = 1280
+|destroy = Drop
+|kept = always
+|exchange = gemw
+|examine = I can imbue this with runic energy at a Runecrafting altar.
+|weight = 0.500
+|configname = eternal_staff_inert
+|id = 58494
+}}
+
+An eternal magic staff (inert) is an item that can be fletched at level 100 Fletching from eternal magic logs.
+
+It can be imbued with pure essence or rune essence at a runecrafting altar to create an eternal magic staff (meagre). With at least level 104 Runecrafting, imbuing at an elemental altar (e.g. fire altar) yields 2 extra progress per essence used, and with at least 106 Runecrafting, imbuing at a catalytic altar (e.g. soul altar) gives 3 extra progress per essence used. It cannot be imbued at the necrotic runecrafting altars.
+
+After the completion of the Crafting to Your Own Rune achievement, ten inert eternal magic staves can also be used to create an unwrapped masterwork staff grip by using one on a runecrafting altar.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|skill1 = Fletching
+|skill1lvl = 100
+|skill1boostable = yes
+|skill1exp = 185
+|mat1 = Eternal magic logs
+|mat1qty = 2
+|output1 = Eternal magic staff (inert)
+|output1qty = 1
+}}
+
+==Upgrades==
+{{Switch infobox
+|text1 = Regular
+|item1 = {{Eternal magic staff upgrades (Regular)}}
+|text2 = Elemental imbuing
+|item2 = {{Eternal magic staff upgrades (Elemental Imbuing)}}
+|text3 = Catalytic imbuing
+|item3 = {{Eternal magic staff upgrades (Catalytic Imbuing)}}
+}}
+
+==Products==
+{{Uses material list}}
+
+==Disassembly==
+{{Disassembly
+|category = staff 4
+|level = 99
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=110 Runecrafting & RSAhead Roundup - This Week In RuneScape|date=3 March 2025}}
+** Added to game.
+}}
+
+{{Eternal magic equipment}}

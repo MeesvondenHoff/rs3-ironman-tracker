@@ -1,0 +1,61 @@
+# Willow shavings
+
+Bron: https://runescape.wiki/w/Willow_shavings (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37264028 · 2026-11-13
+
+{{Infobox Item
+|name = Willow shavings
+|image = 
+|release = 9 December 2024
+|update = 110 Woodcutting and Fletching Launching Today! - This Week In RuneScape
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|value = 0
+|alchable = No
+|destroy = Drop
+|options = Use, Drop, Examine
+|kept = alwaysinclwild
+|examine = A versatile product of planing and shaping wood. Could be fused with eternal magic tree sap.
+|weight = 0.000
+|configname = masterwork_bow_shavings_willow
+|id = 58132
+|calcvalue = {GEP¦Willow logs}
+}}
+
+Willow shavings are an item used in the creation of the masterwork bow. Level 110 Fletching and the completion of the achievement Fletch Quest are required to create the shavings. One set of willow logs creates 1 unit of shavings; 100 of each of the wood, oak, willow, teak, and maple shavings are combined with eternal magic glue to make a soft wood block. Two composite wood blocks (200 shavings) are needed to create a masterwork bow.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 3
+|tool = Knife
+|skill1 = Fletching
+|skill1lvl = 110
+|skill1boostable = Yes
+|skill1exp = 1.0
+|achievement1 = Fletch Quest
+|mat1 = Willow logs
+|output1 = Willow shavings
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Black Celestial Robes Market Pack & RC Patches|date=10 March 2025}}
+** Log shavings used in the masterwork bow creation process are now in a separate Fletching category from their respective wood, as they were previously selected as the default recipe due to their high Fletching level.
+
+* {{UL|type=patch|update=January Patch Week - This Week In RuneScape|date=20 January 2025}}
+** The description of Masterwork Bow Shavings and Heedi now mention eternal magic sap to aid in discovering this step of the Masterwork Bow creation process.
+
+* {{UL|type=update|update=110 Woodcutting and Fletching Launching Today! - This Week In RuneScape|date=9 December 2024}}
+** Added to game.
+}}
+
+{{Masterwork ranged equipment}}

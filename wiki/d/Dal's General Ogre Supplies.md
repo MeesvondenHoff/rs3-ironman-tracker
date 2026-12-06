@@ -1,0 +1,38 @@
+# Dal's General Ogre Supplies
+
+Bron: https://runescape.wiki/w/Dal's_General_Ogre_Supplies (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37122532 · 2026-07-25
+Categorieën: Gu'Tanoth
+
+{{External|os|rsc=Ogre trader General Store}}
+{{Infobox Shop
+|name = Dal's General Ogre Supplies
+|image = Dal's General Ogre Supplies.png
+|release = 7 May 2003
+|update = New - Watch Tower Quest!
+|members = Yes
+|location = Gu'Tanoth
+|owner = Ogre trader (Dal)
+|type = general
+|map = {{NPC map|npcname=Ogre trader (Dal)|x=2518|y=3037}}
+|leagueRegion = Kandarin
+}}
+Dal's General Ogre Supplies is a general store located in the centre of Gu'Tanoth, requiring the Watchtower quest to access. It is run by Dal. 
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Empty pot|stock=30|sell=1|buy=1}}
+{{StoreLine|name=Jug|stock=10|sell=1|buy=1}}
+{{StoreLine|name=Knife|stock=10|sell=25|buy=7}}
+{{StoreLine|name=Bucket|stock=30|sell=2|buy=1}}
+{{StoreLine|name=Tinderbox|stock=10|sell=1|buy=1}}
+{{StoreLine|name=Chisel|stock=10|sell=14|buy=4}}
+{{StoreLine|name=Hammer|stock=10|sell=13|buy=3}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New - Watch Tower Quest!|date=7 May 2003}}
+** Added to game.
+}}
+
+{{Feldip Hills shops}}

@@ -1,0 +1,34 @@
+# The Lightning Ray
+
+Bron: https://runescape.wiki/w/The_Lightning_Ray (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36749549 · 2025-06-08
+
+{{Infobox POP Voyage
+|name = The Lightning Ray
+|release = 7 January 2014
+|update = Player-Owned Ports - The Next Journey
+|type = resources
+|distance_req = 4100000
+|distance_gain = 80000
+|morale = 14250
+|combat = 14250
+|seafaring = 0
+|speed = 3500
+|description = The fabled Lightning Ray has been sighted in the waters off Bladewing Crag. Hunt the beast for fame and glory.
+|id = 25820
+}}
+The Lightning Ray is a player-owned port voyage that takes place in the Shield. When successfully completed, it rewards 120 azure and 984 chimes.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Azure|quantity=120|rarity=Always|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsLineRW|name=Chimes (player-owned port)|quantity=984|rarity=Always|raritynotes={{DropNote|name=success}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports - The Next Journey|date=7 January 2014}}
+** Added to game.
+}}

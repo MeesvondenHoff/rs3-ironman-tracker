@@ -1,0 +1,57 @@
+# Spinomastyx
+
+Bron: https://runescape.wiki/w/Spinomastyx (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37315306 · 2026-12-02
+Categorieën: Spinoleather
+
+{{Infobox NPC
+|name = Spinomastyx
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = No
+|race = Bovimastyx
+|quest = No
+|location = Daemonheim
+|gender = 
+|options = Examine
+|examine = A big, slow creature with a tough leathery hide. (Tier 6)
+|configname = rand_huntable_npc_6
+|id = 11091
+|leagueRegion = Wilderness
+}}
+Spinomastyx are large, slow, dinosaur-like creatures that dwell in Daemonheim. Their skin is a tier 6 resource used to make Ranged armour.
+
+Members can choose to trap the spinomastyx with level 50 Hunter, and successfully trapping a spinomastyx yields 435.5 Hunter experience. In order to trap the spinomastyx, a player must create a bovimastyx trap with the Fletching skill by using a knife (in the inventory or tool belt) on branches. The higher the tier of the branches used to create the trap, the more likely the creature will successfully be caught and killed in the trap. Hunting the creatures successfully will yield between three and seven spinomastyx hides. If the trap fails, the spinomastyx will wave its head at the side of the trap with enough force to dismantle and destroy the trap beyond repair, and another bovimastyx trap will need to be created in order to attempt to trap the creature again.
+
+==Hunter info==
+{{Hunter info
+|name = Spinomastyx
+|level = 50
+|xp = 435.5
+|trap = Bovimastyx trap
+|retaliation = No
+}}
+
+===Loot===
+{{DropsTableHead}}
+{{DropsLineHunt|name=Big bones (Dungeoneering)|quantity=1|rarity=always|gemw=no}}
+{{DropsLineHunt|name=Spinomastyx hide|quantity=3-7|rarity=Always|gemw=no}}
+{{DropsTableBottom}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November Graphical Updates & DXP - This Week In RuneScape|date=6 November 2023}}
+** Mastyx creatures can no longer be killed and their examine text has been updated.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+==Trivia==
+* The spinomastyx could have been named after {{Wp|Spinosaurus}}, one of the biggest therapod dinosaurs that lived.
+
+==See also==
+* Spinoleather armour
+
+{{Dungeoneering Hunter}}
+{{Hunter creatures}}

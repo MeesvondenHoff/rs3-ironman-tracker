@@ -1,0 +1,40 @@
+# Observation: Beauty
+
+Bron: https://runescape.wiki/w/Observation:_Beauty (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37251560 · 2026-11-13
+
+{{Infobox Item
+|name = Observation: Beauty
+|image = 
+|release = 24 November 2014
+|update = Heart of Stone - Elder Gods Quest
+|members = Yes
+|quest = Heart of Stone
+|restriction = quest
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Review, Destroy
+|value = 1
+|alchable = No
+|destroy = You can retrieve these from the shelves in JasKra's chamber.
+|kept = reclaimable
+|examine = Crystallised clairvoyance: This is just footage of a duck.
+|weight = 0.001
+|configname = egq_jas_footage_18
+|id = 33552
+}}
+
+Observation: Beauty is a memory found in JasKra's chamber during Heart of Stone. This memory is not used for anything.
+
+==Reviewing==
+{{Transcript|Observation: Beauty}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Heart of Stone - Elder Gods Quest|date=24 November 2014}}
+** Added to game.
+}}
+
+{{Heart of Stone}}

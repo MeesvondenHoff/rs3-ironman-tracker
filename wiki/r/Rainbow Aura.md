@@ -1,0 +1,66 @@
+# Rainbow Aura
+
+Bron: https://runescape.wiki/w/Rainbow_Aura (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36956469 · 2026-03-04
+
+{{Confuse|Rainbow Trail (aura)}}
+{{Discontinued override|rereleased=yes}}
+{{Infobox Skin
+|name = Rainbow Aura
+|image = No
+|release = 23 April 2019
+|update = Chargebow Fix, Portable Vic & Stroopwafels
+|members = No
+|slot = Aura
+|sgs = No
+|recolour = No
+|dbrow_id = 9749
+|id = 4384
+}}
+Rainbow Aura is a cosmetic override aura unlocked through the rainbow aura token, which can be received during various occurrences of the Rainbow's End promotion on Treasure Hunter since 23 April 2019.
+
+==Cosmetic override==
+{{Infobox Cosmetic override
+|slot = Aura
+|image = Rainbow aura equipped.gif
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|skill = No
+|mat1 = Rainbow aura token
+|output1 = Rainbow Aura
+|output1cost = No
+|output1img = No
+}}
+
+==Release history==
+{{RecurringTableHeader|notes=yes}}
+{{RecurringTableLine|start=18 September 2023|update=Necromancy Patch Week - This Week In RuneScape|end=20 September 2023|content=Rainbow's End}}
+{{RecurringTableLine|release=21 April 2022|update=None|removal=21 April 2022|event=Rainbow's End}}
+{{RecurringTableLine|release=27 January 2022|update=None|removal=31 January 2022|event=Rainbow's End}}
+{{RecurringTableLine|release=1 December 2020|update=TWIR: RuneScape Advent Calendar|removal=24 December 2020|event=Rainbow's End|notes=Via the Christmas Advent Calendar (2020) on 5, 13, and 24 December}}
+{{RecurringTableLine|release=6 October 2020|update=None|removal=12 October 2020|event=Rainbow's End}}
+{{RecurringTableLine|release=14 July 2020|update=None|removal=14 July 2020|event=Rainbow's End|notes=Via 2nd Chance Tuesday}}
+{{RecurringTableLine|release=18 June 2020|update=None|removal=22 June 2020|event=Rainbow's End}}
+{{RecurringTableLine|release=31 March 2020|update=None|removal=31 March 2020|event=Rainbow's End|notes=Via 2nd Chance Tuesday}}
+{{RecurringTableLine|release=27 February 2020|update=None|removal=2 March 2020|event=Rainbow's End}}
+{{RecurringTableLine|release=7 January 2020|update=None|removal=7 January 2020|event=Rainbow's End|notes=Via 2nd Chance Tuesday}}
+{{RecurringTableLine|release=1 December 2019|update=None|removal=24 December 2019|event=Rainbow's End|notes=Via the Christmas Advent Calendar (2019) on 6, 14, and 22 December}}
+{{RecurringTableLine|release=14 November 2019|update=None|removal=18 November 2019|event=Rainbow's End}}
+{{RecurringTableLine|release=9 July 2019|update=None|removal=9 July 2019|event=Rainbow's End|notes=Via 2nd Chance Tuesday}}
+{{RecurringTableLine|release=25 April 2019|update=None|removal=29 April 2019|event=Rainbow's End}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Continued Necromancy Improvements - This Week In RuneScape|date=21 August 2023}}
+** The issue with some cosmetic Auras not being visible while the skilling Auras are active has now been fixed.
+*** This includes Phoenix Aura, Rainbow Aura, Rainbow Gaze, Portable Snowfall, Rose Petal Aura, and River of Souls.
+
+* {{UL|type=update|update=Chargebow Fix, Portable Vic & Stroopwafels|date=23 April 2019}}
+** Added to game.
+}}
+
+{{Rainbow's End}}

@@ -1,0 +1,54 @@
+# Large fallen star (Prayer)
+
+Bron: https://runescape.wiki/w/Large_fallen_star_(Prayer) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37296790 · 2026-11-26
+
+{{R2Rbox/mtx}}
+{{Infobox Item
+|name = Large fallen star (Prayer)
+|image = 
+|release = 30 October 2013
+|update = Squeal of Fortune - Divination Skill Outfits
+|removal = 23 November 2026
+|removalupdate = The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup
+|members = No
+|quest = No
+|tradeable = No
+|bankable = No
+|stacksinbank = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Gain xp, Destroy
+|value = 100
+|convert = 7500
+|alchable = No
+|destroy = Are you sure you want to destroy your prize? You cannot reclaim it.
+|kept = always
+|examine = This star can be drained of energy to give you bonus XP.
+|weight = 0.453
+|restriction = th
+|configname = wof_falling_star_prayer
+|id = 29901
+}}
+
+A large fallen star (Prayer) is a rare and uncommon prize from Treasure Hunter that can be redeemed for bonus experience in the Prayer skill. The bonus experience granted is dependent on level and is equal to 1.2× the experience given by a large XP lamp. Free players can win and redeem them, however the bonus experience received will never be used.
+
+==Experience==
+{{StarXP|cols=3|multiplier=Large}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup|date=23 November 2026}}
+** Removed from game.
+
+* {{UL|type=patch|update=Patch Notes (6 November 2013)|date=6 November 2013}}
+** Prismatic and Prayer falling stars – both bright and normal versions – no longer look the same.
+
+* {{UL|type=update|update=Squeal of Fortune - Divination Skill Outfits|date=30 October 2013}}
+** Added to game.
+}}
+
+==Trivia==
+* Fallen stars were initially available on the Squeal of Fortune.
+
+{{Fallen star}}

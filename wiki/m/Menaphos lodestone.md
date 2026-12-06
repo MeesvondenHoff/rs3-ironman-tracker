@@ -1,0 +1,74 @@
+# Menaphos lodestone
+
+Bron: https://runescape.wiki/w/Menaphos_lodestone (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37319263 · 2026-12-02
+
+{{Otheruses|def=no|the spell with the same name|Menaphos Lodestone (spell)}}
+{{Infobox Scenery
+|version1 = Active
+|version2 = Inactive
+|image1 = Menaphos lodestone.png
+|image2 = Menaphos lodestone (inactive).png
+|name = Menaphos lodestone
+|release = 5 June 2017
+|update = Menaphos - The Gates are Open
+|members = Yes
+|quest = No
+|location = Menaphos
+|actions1 = Examine
+|actions2 = Activate
+|examine1 = Destination for the Home Teleport spell to Menaphos.
+|examine2 = Touch this to activate Menaphos as a Home Teleport destination.
+|map = {{Object map|objectname=Menaphos lodestone|x=3215|y=2716}}
+|configname1 = thas_menaphos_active
+|id1 = 109416
+|configname2 = thas_menaphos_inactive
+|id2 = 109415
+}}
+
+The Menaphos lodestone is part of the Lodestone Network, located in Menaphos. After being activated, it can be teleported to while not in combat by using the Home Teleport and then either clicking its symbol  or by using the keyboard shortcut {{Key press|M}}.
+
+{{clear|left}}
+==Gallery==
+
+==Achievements==
+* {{Achievement|Menaphos (Lodestone achievement)}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=December 2nd Mega-Patch Notes|date=2 December 2026}}
+** Removed the 'Info' option from all lodestones
+** Improved the lodestone unlock cutscenes
+** Reduced the length of the lodestone unlock cutscenes
+** Can now open the lodestone interface while mining
+
+* {{UL|type=patch|update=Patch Notes (18 February 2019)|date=18 February 2019}}
+** The Super prayer renewal buff will no longer display the wrong icon after the player teleports via a Lodestone.
+
+* {{UL|type=ninja|update=Patch Notes (9 July 2018)|date=9 July 2018}}
+** Lodestone tooltips will now display a quest requirement to be unlocked.
+
+* {{UL|type=patch|update=Patch Notes (21 May 2018)|date=21 May 2018}}
+** Lodestones have been graphically updated, alongside this blocking has been removed from around the lodestone.
+** Removed any force walk areas that used to exist on lodestones.
+
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** The "Members Area" lodestone has changed to "Members' Area".
+
+* {{UL|type=ninja|update=Patch Notes (9 October 2017)|date=9 October 2017}}
+** A confirmation prompt has been added when free players upgrade or try to use lodestones in member areas.
+
+* {{UL|type=ninja|update=Patch Notes (2 October 2017)|date=2 October 2017}}
+** Lodestones can now be dragged onto the action bar and activated as a quick teleport.
+
+* {{UL|type=ninja|update=Patch Notes (26 June 2017)|date=26 June 2017}}
+** Quick lodestone teleports now play override landing animations.
+
+* {{UL|type=patch|update=Patch Notes (12 June 2017)|date=12 June 2017}}
+** After using the Menaphos lodestone, the right-click previous destination now displays Menaphos.
+** Joining a friend in Menaphos via the Friends List (if you're eligible) should now correctly teleport you to the Menaphos lodestone.
+
+* {{UL|type=update|update=Menaphos - The Gates are Open|date=5 June 2017}}
+** Added to game.
+}}
+
+{{Lodestone Network}}

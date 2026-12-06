@@ -1,0 +1,35 @@
+# You Don't Hunt Trees
+
+Bron: https://runescape.wiki/w/You_Don't_Hunt_Trees (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36749680 · 2025-06-08
+
+{{Infobox POP Voyage
+|name = You Don't Hunt Trees
+|release = 7 January 2014
+|update = Player-Owned Ports - The Next Journey
+|type = resources
+|distance_req = 140000
+|distance_gain = 24000
+|adventurers = The Trapper
+|morale = 5500
+|combat = 5500
+|seafaring = 0
+|speed = 1600
+|description = Tally ho! The Trapper saw some cherrywood while on an expedition. Go help him collect it.
+|id = 26056
+}}
+You Don't Hunt Trees is a player-owned port voyage that takes place in the Scythe. When successfully completed, it rewards 500 cherrywood and 1100 chimes.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineRW|name=Cherrywood|quantity=500|rarity=Always|raritynotes={{DropNote|name=success|Only if the voyage is successful and assuming no reward modifiers are active.}}}}
+{{DropsLineRW|name=Chimes (player-owned port)|quantity=1100|rarity=Always|raritynotes={{DropNote|name=success}}}}
+{{DropsTableBottom}}
+
+==Transcript==
+{{Hastranscript|voyage}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player-Owned Ports - The Next Journey|date=7 January 2014}}
+** Added to game.
+}}

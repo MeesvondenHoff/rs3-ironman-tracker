@@ -1,0 +1,63 @@
+# Weak artisan's potion
+
+Bron: https://runescape.wiki/w/Weak_artisan's_potion (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245413 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|name = Weak artisan's potion
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|edible = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|actions = Drink, Bind, Empty
+|value = 2035
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = A potion that improves a person's creation skills. (Tier 1)
+|weight = 0.467
+|configname = rand_artisans_potion_1
+|id = 17576
+}}
+
+A weak artisan's potion is a one-dose potion only available in Daemonheim. Drinking the potion boosts the player's Smithing, Crafting, Fletching, Construction, Firemaking, and Invention by 3 + 2% (rounded down) of the player's level in the respective skills. The following table shows the boosts gained at specific level ranges.
+
+{{Dungeoneering Potion Boost Table|3|2|is120=1}}
+
+It is made by adding clean valerian and red moss to a vial of water. This requires level 27 Herblore and gives 68.5 experience. This potion can only be made in dungeons with high complexity.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 6
+|skill1 = Herblore
+|skill1lvl = 27
+|skill1boostable = Yes
+|skill1exp = 68.5
+|complexity = High
+|mat1 = Valerian potion (unfinished)
+|mat1cost = no
+|mat2 = Red moss
+|mat2cost = dung
+|output1 = Weak artisan's potion
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Remastered: Dive in Today!|date=11 May 2026}}
+** Updated artisan's potions to boost Invention.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering Herblore}}

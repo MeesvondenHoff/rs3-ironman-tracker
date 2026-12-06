@@ -1,0 +1,89 @@
+# Megaleather vambraces
+
+Bron: https://runescape.wiki/w/Megaleather_vambraces (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37244957 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Megaleather vambraces
+|name2 = Megaleather vambraces (b)
+|image1 = 
+|image2 = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|options1 = Wear, Bind
+|options2 = Wear, Destroy
+|value1 = 4600
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|exchange = No
+|examine = Wrist protection made from scaly hides. (Tier 9)
+|weight = 0.27
+|configname1 = rand_vambraces_9
+|id1 = 17211
+|configname2 = rand_vambraces_9_b
+|id2 = 16113
+|leagueRegion = Wilderness
+}}
+
+Megaleather vambraces are an item that can only be obtained and used while training Dungeoneering. They may be obtained as a monster drop, or produced using the Crafting skill.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|ranged|80}}, {{sc|defence|80}}
+|class = ranged
+|slot = hands
+|tier = 80
+|type = tank
+|armour = 96.2
+|life = 400
+|image = Megaleather armour equipped (male).png
+|altimage = Megaleather armour equipped (female).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 81
+|skill1boostable = 
+|skill1exp = 81.1
+|mat1 = Megamastyx hide
+|mat1cost = dung
+|mat2 = Thread (Dungeoneering)
+|mat2txt = Thread
+|mat2cost = No
+|output1 = Megaleather vambraces
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 400 life points bonus.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Megaleather equipment}}
+{{Dungeoneering vambraces}}

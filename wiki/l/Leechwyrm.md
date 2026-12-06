@@ -1,0 +1,9 @@
+# Leechwyrm
+
+Bron: https://runescape.wiki/w/Leechwyrm (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37004276 · 2026-04-09
+Categorieën: Races, Creatures that do not appear in-game
+
+Leechwyrms are a type of wyrm that lived in Vampyrium.{{CiteLore|url=https://www.runescape.com/lore/the-old-blood|archivedate=30 September 2018|archiveurl=https://reldo.runescape.wiki/i/11061074|title=The Old Blood|sectitle=no|notes=|name=}}{{CiteNPC|npc=Transcript:The Lord of Vampyrium#The Library{{!}}The Leech-wyrm Winter|quote=It recounts a dry winter in Vampyrium when leech-wyrms moved from the rivers and into the tribelands. Sounds like a pretty grim time to be a vampyre.|loc=The Lord of Vampyrium|name=winter}} They lived in or near rivers{{namedref|winter}} and burrowed in the ground and constructed large warrens, which were noted as a prominent feature in the Vampyrium landscape by Lowerniel Drakan.{{CiteText|text=The Old Blood|author=Lord Drakan|quote=As we stood high on Vampyrium's cliffs, I surveyed my dominion in its raw beauty. The bloodwood copses, just starting to bead with thick, red sap; the lipid pools, the great leechwyrm warrens...and its sky, soft red and bruised with purple cloud.|page=|loc=|notes=|name=}} Lord Malachi's grandfather once slew a giant leechwyrm whose husk was mounted on the wall above Malachi's throne.{{CiteText|text=The Old Blood|author=Lord Drakan|quote=Lord Malachi of House Ghrazi laughed - deep and full - as I approached him and knelt. Indolent and corpulent in ill-fitting ur-maggot leather and dire bat fur, he lounged on his great throne, beneath the wall-mounted husk of a giant leechwyrm, slain by his much-storied grandfather.|page=|loc=|notes=|name=}} There was at least one particularly dry winter that forced the leechwyrms to move from the rivers and into the tribelands where vampyres lived, causing conflict between the two races.{{namedref|winter}}
+
+==References==
+{{Reflist}}

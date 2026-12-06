@@ -1,0 +1,14 @@
+# VarBit/ITEMLOG ITEM RUNE KITESHIELD SARADOMIN
+
+Bron: https://runescape.wiki/w/VarBit/ITEMLOG_ITEM_RUNE_KITESHIELD_SARADOMIN (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37304282 · 2026-11-29
+
+{{Infobox Var
+|type = Varbit
+|index = 38156
+|name = ITEMLOG_ITEM_RUNE_KITESHIELD_SARADOMIN
+|content = Treasure Trail collection log
+|class = Counter
+}}
+The number of Rune kiteshield (Saradomin) logged in the collection log.
+
+{{Similar Vars}}

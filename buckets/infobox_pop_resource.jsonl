@@ -1,0 +1,7 @@
+{"json": "{\"xrate\":\"{#expr:{GEP¦Leviathan ring}/80} round 0\"}", "page_name": "Pearls"}
+{"json": "{\"xrate\":\"{#expr:{Max¦{GEP¦Log-splitting scrimshaw¦1/4}¦{GEP¦Rock-crushing scrimshaw¦1/4}¦{GEP¦Memory-crushing scrimshaw¦1/4}¦{GEP¦Whopper-baiting scrimshaw¦1/4}¦{GEP¦Gem-finding scrimshaw¦1/2}¦{GEP¦Energy-gathering scrimshaw¦1/2}¦{GEP¦Tree-shaking scrimshaw¦1/2}¦{GEP¦Casket-salvaging scrimshaw¦1/2}¦{GEP¦Scrimshaw of cruelty¦1/10}¦{GEP¦Scrimshaw of the elements¦1/10}¦{GEP¦Scrimshaw of vampyrism¦1/10}¦{GEP¦Scrimshaw of magic¦1/10¦}¦{GEP¦Scrimshaw of ranging¦1/10}¦{GEP¦Scrimshaw of attack¦1/10} } round 0 }\"}", "page_name": "Ancient bones"}
+{"json": "{\"xrate\":\"{#expr:{max¦{#expr:{GEP¦Rocktail soup} - {GEP¦Rocktail} }¦{#expr:{GEP¦Sailfish soup} - {GEP¦Sailfish} } } }\"}", "page_name": "Spices"}
+{"json": "{\"xrate\":\"{#expr:{max¦{GEP¦Death Lotus hood¦1/30}¦{GEP¦Death Lotus chestplate¦1/80}¦{GEP¦Death Lotus chaps¦1/50} }  round 0 }\"}", "page_name": "Lacquer"}
+{"json": "{\"xrate\":\"{#expr:{max¦{GEP¦Tetsu helm¦1/30}¦{GEP¦Tetsu body¦1/80}¦{GEP¦Tetsu platelegs¦1/50} } round 0 }\"}", "page_name": "Plate"}
+{"json": "{\"xrate\":\"{GEP¦Reefwalker's cape¦1/80} round 0\"}", "page_name": "Koi scales"}
+{"json": "{\"xrate\":\"{max¦{GEP¦Seasinger's hood¦1/30}¦{GEP¦Seasinger's robe top¦1/80}¦{GEP¦Seasinger's robe bottom¦1/50} } round 0\"}", "page_name": "Chi"}

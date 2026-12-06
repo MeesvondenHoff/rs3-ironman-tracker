@@ -1,0 +1,51 @@
+# Advertisement board
+
+Bron: https://runescape.wiki/w/Advertisement_board (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37269311 · 2026-11-13
+
+{{Infobox Scenery
+|name = Advertisement board
+|image = Advertisement board.png
+|release = 13 September 2021
+|update = This Week In RuneScape: Ninja Strike 26 - Souped Up Statues
+|members = Yes
+|quest = No
+|location = Manor Farm, Anachronia Dinosaur Farm 
+|leagueRegion = Kandarin, Anachronia
+|actions = Place advert
+|examine = Allows you to advertise for a specific animal trader.
+|map = See locations section
+|configname = pof_advertisement_noticeboard
+|id = 121377
+}}
+Advertisement boards are found at Manor Farm and Anachronia Dinosaur Farm and are used to advertise for a specific animal buyer to appear on the player-owned farm. Interacting with the board opens an interface allowing to choose a buyer for each pen size and displaying information on the animals they want, the amount purchased so far and time left until buy limit refresh. Before the boards were introduced, choosing a buyer required talking to Granny Potterington or Prehistoric Potterington.
+
+==Locations==
+{{ObjectTableHead}}
+{{ObjectLocLine
+|name = Advertisement board
+|loc = Manor Farm
+|mem = Yes
+|mapID = -1
+|plane = 0
+|objectid:121377,x:2639,y:3348
+|leagueRegion = Kandarin
+}}
+{{ObjectLocLine
+|name = Advertisement board
+|loc = Anachronia Dinosaur Farm
+|mem = Yes
+|mapID = 28
+|plane = 0
+|objectid:121377,x:3673,y:4300
+|leagueRegion = Anachronia
+}}
+{{LocTableBottom}}
+
+==Update history==
+{{UH|
+* {{UL|type=ninja|update=This Week In RuneScape: Ninja Strike 26 - Souped Up Statues|date=13 September 2021}}
+** Added to game.
+}}
+
+{{Player-owned farm}}
+{{Anachronia Dinosaur Farm}}

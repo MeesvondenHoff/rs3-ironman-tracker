@@ -1,0 +1,30 @@
+# Echo plinth
+
+Bron: https://runescape.wiki/w/Echo_plinth (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36709678 · 2025-04-30
+
+{{Infobox Scenery
+|name = Echo plinth
+|image = 
+|release = 9 January 2017
+|update = Memorial to Guthix - Vic the Trader Returns
+|location = Memorial to Guthix
+|quest = No
+|members = Yes
+|actions = Check
+|examine = A plinth.
+|map = {{NPC map|npcname = Echo plinth|npcid = 23937|mapID = 28|plane = 0|x:2261,y:3552|x:2261,y:3555|x:2269,y:3544|x:2269,y:3563|x:2271,y:3550|x:2271,y:3557|x:2273,y:3543|x:2273,y:3564|x:2274,y:3550|x:2274,y:3557|x:2277,y:3544|x:2277,y:3563}}
+|id = no
+|npcid = 23937
+}}
+Echo plinths are found at the Memorial to Guthix where the player can add engrams to choose and display an echo of Guthix's memories.
+
+==Transcript==
+{{Hastranscript|NPC}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Memorial to Guthix - Vic the Trader Returns|date=9 January 2017}}
+** Added to game.
+}}
+
+{{Memorial to Guthix}}

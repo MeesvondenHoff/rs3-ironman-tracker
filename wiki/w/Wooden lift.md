@@ -1,0 +1,28 @@
+# Wooden lift
+
+Bron: https://runescape.wiki/w/Wooden_lift (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37267847 · 2026-11-13
+
+{{confuse|Wooden lift (Heart of Gielinor)}}
+{{Infobox Scenery
+|name = Wooden lift
+|image = Wooden lift.png
+|release = 7 November 2016
+|update = The Empty Throne Room - Children of Mah Pre-Release Skilling
+|members = Yes
+|quest = No
+|location = The Empty Throne Room
+|actions = Leave
+|examine = Leads back up to the main doors and the surface.
+|map = {{Object map|objectname=Wooden lift|objectid=105580|mapID=709|x=2826|y=12623}}
+|configname = fotg2_digsite_exit
+|id = 105580
+}}
+The wooden lift is used to return to the surface from The Empty Throne Room.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Empty Throne Room - Children of Mah Pre-Release Skilling|date=7 November 2016}}
+** Added to game.
+}}
+
+{{The Empty Throne Room}}

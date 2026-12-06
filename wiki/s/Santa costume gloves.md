@@ -1,0 +1,66 @@
+# Santa costume gloves
+
+Bron: https://runescape.wiki/w/Santa_costume_gloves (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37243735 · 2026-11-13
+Categorieën: Holiday items, Reclaimable from Diango
+
+{{Otheruses|def=no|the green version|Santa costume gloves (green)}}
+{{Currently unobtainable item|Santa costume gloves|rereleased=yes}}
+{{Infobox Item
+|name = Santa costume gloves
+|image = 
+|release = 16 December 2008
+|update = Christmas Event and Quest
+|members = No
+|quest = No
+|tradeable = No
+|equipable = Yes
+|stackable = No
+|disassembly = No
+|actions = Wear, Destroy
+|value = 1
+|destroy = You can get another pair from Diango in Draynor Village.
+|kept = always
+|examine = Some black and jolly gloves.
+|weight = 0.25
+|restriction = limited
+|configname = xmas08_santa_suit_gloves
+|id = 14602
+}}
+
+The Santa costume gloves are part of the Santa suit. The Santa costume gloves, along with the other three pieces of the Santa suit, were originally rewarded during the 2008 Christmas Event.
+
+During the 2025 Christmas Event, the Santa costume was made available in the Christmas Spirit Shop for 3,000 Christmas Spirit.
+
+Players who have lost or destroyed this item can reclaim it for free by speaking to Diango in Draynor Village, or by reclaiming it via the bank interface.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = none
+|slot = hands
+|tier = 0
+|image = Santa costume equipped (male).png
+|altimage = Santa costume equipped (female).png
+}}
+
+==15 Days of Christmas==
+During the 15 Days of Christmas in 2013, this item, along with other Christmas-themed equipment, were given the hybrid style of combat, and stats that scaled with the player's levels. This was so players could use these items in combat to assist in hunting for festive crackers during the event.
+
+==Release history==
+{{RecurringTableHeader}}
+{{RecurringTableLine|start=1 December 2025|update='Let it Snow, The Christmas Village Returns - This Week In RuneScape|end=4 January 2026|content=2025 Christmas event}}
+{{RecurringTableLine|start=16 December 2008|update=Christmas Event and Quest|end=6 January 2009|endupdate=In Pyre Need|content=2008 Christmas event}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (11 January 2016)|date=11 January 2016}}
+** Santa costume gloves are now protected upon death.
+
+* {{UL|type=update|update=Christmas Event and Quest|date=16 December 2008}}
+** Added to game.
+}}
+
+{{Christmas2008}}
+{{Santa costume}}

@@ -1,0 +1,78 @@
+# Skeleton ranger (Battle of Forinthry)
+
+Bron: https://runescape.wiki/w/Skeleton_ranger_(Battle_of_Forinthry) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37180340 · 2026-09-19
+Categorieën: Boss minions
+
+{{Infobox Monster
+|version1 = Story mode
+|version2 = Normal mode (siege)
+|version3 = Normal mode (boss)
+|version4 = Hard mode
+|name = Skeleton ranger
+|image = Skeleton ranger.png
+|release = 20 November 2023
+|update = Vorkath, Battle for Forinthry - This Week In RuneScape
+|members = Yes
+|options = Attack, Examine
+|race = Skeleton
+|examine = Ex-guard, current skeleton.
+|level = 97
+|lifepoints1 = 9000
+|lifepoints2 = 18000
+|lifepoints3 = 18000
+|lifepoints4 = 36000
+|aggressive = No
+|poisonous = No
+|slaylvl = 1
+|slayxp =
+|slayercat = Skeletons, Undead
+|max_melee = 0
+|max_ranged1 = 375
+|max_ranged2 = 1256
+|max_ranged3 = 1875
+|max_ranged4 = 1875
+|max_magic = 0
+|max_necromancy = 0
+|max_spec =
+|style = Ranged
+|primarystyle = Ranged
+|speed = 5
+|attack = 1
+|ranged = 75
+|magic = 1
+|necromancy = 1
+|acc_melee = 
+|acc_ranged = 
+|acc_magic = 
+|acc_necromancy = 
+|abilities =
+|armour = 1299
+|defence = 65
+|weakness = Crush
+|susceptibility = undead
+|aff_weakness = 90
+|aff_melee = 70
+|aff_ranged = 60
+|aff_magic = 50
+|immune_to_poison = No
+|immune_to_deflect = No
+|immune_to_stun = No
+|immune_to_drain =
+|restriction = 
+|leagueRegion = Misthalin
+|id = 30658, 30671, 30685
+}}
+The skeleton rangers are monsters fought during the Zemouregal & Vorkath battle in the siege phase.
+
+Two of them guard the north-western place of power, and two more the western one. While normally unaggressive, they attack the player when the undead giant at the place of power is engaged and the player is in their range.
+
+In story mode they only defend the place of power. In normal mode they also attack the fort along with skeleton archers.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Vorkath, Battle for Forinthry - This Week In RuneScape|date=20 November 2023}}
+** Added to game.
+}}
+
+{{Zemouregal & Vorkath}}
+{{Battle of Forinthry}}

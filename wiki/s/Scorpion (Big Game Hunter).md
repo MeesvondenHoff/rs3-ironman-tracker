@@ -1,0 +1,65 @@
+# Scorpion (Big Game Hunter)
+
+Bron: https://runescape.wiki/w/Scorpion_(Big_Game_Hunter) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37267878 · 2026-11-13
+
+{{Infobox Scenery
+|version1 = Built
+|version2 = Armed
+|name1 = Scorpion (built)
+|name2 = Scorpion (armed)
+|image1 = Scorpion (Big Game Hunter).png
+|image2 = File:Scorpion Armed (Yellow) (Big Game Hunter).png
+|release = 8 July 2019
+|update = Land Out of Time - The journey begins!
+|quest = No
+|members = Yes
+|location = Anachronia
+|examine1 = This trap could be deadly if armed.
+|examine2 = Requires 2 hands to shoot.
+|map = no
+|actions1 = Arm, Arm (golden), Arm (phantasmal), Arm (sky-blue)
+|actions2 = Retrieve spear
+|configname1 = dino_game_trap_built
+|id1 = 113835
+|configname2 = dino_game_trap_armed
+|id2 = 113836
+}}
+The scorpion is a large camouflaged device used in Big Game Hunter that is used to fire poison-tipped spears at any dinosaur located within the encounter. At least one scorpion must be built and armed before the pressure plate can be baited. A warning will be issued if all three scorpions are not yet built; however, this warning can be toggled off (Option 2 will toggle off the warning).
+
+==Building and arming==
+The scorpion is constructed by using one set of jungle logs and one vine - both of which are materials which may be obtained with the instanced encounter - on one of three piles of rubble surrounding the pressure plate located within the centre of each encounter. Once built, it can be armed with a variety of poison-tipped wooden spears; either sky-blue, golden, or phantasmal. In each Big Game Hunter instance, the dinosaurs are weak to a random type of poison. Hitting them with a spear tipped with the poison to which they are weak deals 30,000 damage. Hitting them with spears tipped with the other types of poison deals 15,000 and 7,500 damage, respectively. See Big Game Hunter/Strategies for optimal hunting strategies.
+
+Building and arming the scorpion each take 6 seconds, but can be reduced to 4.2 seconds each when the player unlocks quick traps from the Hunter Mark Shop.
+{| class="wikitable lighttable"
+|-
+! Activity
+! {{scm|Hunter}} experience
+! Time taken (without quick traps)
+! Time taken (with quick traps)
+! Materials required
+|-
+| Build scorpion
+| 250
+| 10 ticks (6 seconds)
+| 7 ticks (4.2 seconds)
+| 1 {{plink|Jungle logs|txt=Jungle log}}<br>1 {{plink|Vine}}
+|-
+| Arm scorpion
+| 250
+| 10 ticks (6 seconds)
+| 7 ticks (4.2 seconds)
+| 1 poison-tipped spear
+|}
+
+==Gallery==
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=This Week In RuneScape - 18/08/20#patch-notes|date=18 August 2020}}
+** Players will no longer be able to keep building Big Game Hunter hotspots after dropping the required item from their Inventory.
+
+* {{UL|type=update|update=Land Out of Time - The journey begins!|date=8 July 2019}}
+** Added to game.
+}}
+
+{{Big Game Hunter}}

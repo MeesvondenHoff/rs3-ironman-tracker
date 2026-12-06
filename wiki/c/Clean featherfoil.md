@@ -1,0 +1,98 @@
+# Clean featherfoil
+
+Bron: https://runescape.wiki/w/Clean_featherfoil (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245060 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|name = Clean featherfoil
+|image = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable = Yes
+|value = 3600
+|destroy = Drop
+|kept = safe
+|exchange = No
+|examine = A fresh herb. (Tier 2)
+|weight = 0.007
+|configname = rand_herb_6
+|id = 17522
+}}
+
+Clean featherfoil is the highest tier 2 herb, and can be obtained by cleaning a grimy featherfoil while training Dungeoneering in Daemonheim's dungeons. Using it requires at least level 42 Herblore, and it can be added to a vial of water to create one of 4 different potions.
+{{clear|left}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|skill1 = Herblore
+|skill1lvl = 41
+|skill1boostable = 
+|skill1exp = 8.6
+|complexity = High
+|mat1 = Grimy featherfoil
+|mat1cost = no
+|output1 = Clean featherfoil
+|output1cost = no
+}}
+
+==Potions==
+It can be used to make the following potions:
+
+{|width="60%" class="wikitable"
+! Potion
+! Level
+! Secondary<br>ingredient
+! XP
+! Effect
+|-
+|Necromancy potion
+|{{Skill clickpic|Herblore|42}}
+|Twisted root
+|89
+|Boosts Necromancy by 2 + 12% of skill level.
+|-
+|Defence potion
+|{{Skill clickpic|Herblore|42}}
+|Void dust
+|89
+|Boosts Defence by 2 + 12% of skill level.
+|-
+|Stat restore potion
+|{{Skill clickpic|Herblore|45}}
+|Red moss
+|93
+|Restores stats (excluding Prayer and Summoning) by 7 + 17% of skill level.
+|-
+|Cure potion
+|{{Skill clickpic|Herblore|48}}
+|Firebreath whiskey
+|98.5
+|Cures poison. Grants immunity to poison and dragonfire for 10 minutes.
+|-
+|Rejuvenation potion
+|{{Skill clickpic|Herblore|51}}
+|Misshapen claw
+|105.5
+|Restores 70 + 15% of the maximum prayer points and summoning points.
+|}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Herb}}
+{{Dungeoneering Herblore}}

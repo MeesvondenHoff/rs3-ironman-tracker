@@ -1,0 +1,99 @@
+# Duskweed orb
+
+Bron: https://runescape.wiki/w/Duskweed_orb (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37249151 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Variant|main hand=Bovistrangler wand}}
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Duskweed orb
+|name2 = Duskweed orb (b)
+|image1 = 
+|image2 = 
+|release = 2 April 2013
+|update = Dungeoneering Dual Wielding and Charming Imp
+|members = No
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|actions1 = Wield, Bind
+|actions2 = Wield, Destroy
+|value1 = 2555
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|exchange = No
+|examine = A globe that glows with magical power. (Tier 6)
+|weight = 1.814
+|configname1 = rand_basic_orb_6
+|id1 = 27947
+|configname2 = rand_basic_orb_6_b
+|id2 = 27819
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+}}
+The duskweed orb is an item that can only be obtained and used while training Dungeoneering inside Daemonheim. It may obtained as a monster drop, or produced using the Crafting skill. Like most orbs in Daemonheim, it provides all elemental runes when equipped. 
+
+It is the strongest off-hand magic weapon craftable by free players inside Daemonheim. 
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|magic|50}}
+|class = magic
+|slot = off-hand weapon
+|tier = 50
+|damage = 0.0
+|accuracy = 850
+|style = spell
+|attack_range = 8
+|speed = 4
+|image = Duskweed orb equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 58
+|skill1boostable = 
+|skill1exp = 61.8
+|mat1 = Duskweed cloth
+|mat1cost = no
+|mat2 = Thread (Dungeoneering)
+|mat2txt = Thread
+|mat2cost = No
+|output1 = Duskweed orb
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources|Duskweed orb}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** Duskweed orb (T6) is now craftable on free worlds.
+
+* {{UL|type=update|update=Dungeoneering Dual Wielding and Charming Imp|date=2 April 2013}}
+** Added to game.
+}}
+
+{{Dungeoneering magic weapons}}
+{{Duskweed equipment}}

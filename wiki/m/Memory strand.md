@@ -1,0 +1,161 @@
+# Memory strand
+
+Bron: https://runescape.wiki/w/Memory_strand (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37327107 · 2026-12-05
+
+{{Confuse|Memory shard}}
+{{Infobox Item
+|name = Memory strand
+|image = 
+|release = 9 January 2017
+|update = Memorial to Guthix - Vic the Trader Returns
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|options = Teleport, Add to Currency Pouch, Destroy
+|value = 0
+|alchable = No
+|destroy = You can get more through Divination.
+|kept = always
+|exchange = No
+|examine = The connections between scattered memories. Speak to Orla at the Memorial to Guthix for more information.
+|weight = 0
+|configname = hog_mote
+|id = 39486
+}}
+
+A memory strand is an item obtained by training Divination outside Daemonheim. It is used along with various amount of Divination energy to charge engrams, which are unlocked by completing Memorial to Guthix.
+
+After completing Memorial to Guthix for the first time, Orla Fairweather will reward the player with 1,000 memory strands. Another three lots of 1,000 can be claimed after reaching level 99 in Divination, after reaching level 120 in Divination, and after reaching 200 million Divination experience. These require you to prestige at least once, and will be placed in the currency pouch, if there is space for them.
+
+Up to 10,000 memory strands can be kept in the currency pouch: {{RSFont|color=#3cb71e|You currently have [number] memory strands. You can use these in the Memorial to Guthix.}}
+
+Upon reaching this cap, no more strands can be obtained: {{RSFont|color=red|You found some memory strands, but your currency pouch is full. Spend some of those you have before gathering more!}}
+
+There is no limit on the amount of memory strands the player can obtain, if they have not been added to the currency pouch.
+
+When the player has 10,000 memory strands in their inventory, they will receive the following message: {{RSFont|color=red|You found [quantity] memory strands, but don't have enough room in your inventory to carry them. Try transferring them to your currency pouch.}}
+
+==Uses==
+
+Memory strands are primarily used to charge engrams. Handing charged engrams to Orla Fairweather grants about 68,000 Divination experience each at 99, unlocks new benefits and allows the player to reach higher level of prestige in the Memorial to Guthix.
+
+After reaching the first level of prestige, players can also hand memory strands directly for Divination experience to Orla by right-clicking her. Every 1,000 strands exchanged gives the same experience as a medium XP lamp. Players wanting to achieve the most experience per memory strand should continue to prestige rather than turning in extra memory strands for experience. To prestige collect and charge all the engrams, hand them in, then right-click the larger butterfly at the memorial. After this, you have to collect the engrams again in order to prestige them further. Doing so will cost the player the same amounts of energies and strands as the third prestige, but gives more than 11 times the amount of experience, at the cost of extra energies and a few minutes to collect engrams. At level 99 Divination, charging and handing in all twelve engrams will grant about 825,228 experience, using 4,104 strands in the process. By comparison, turning in 4,104 strands directly to Orla would result in about 72,822 experience only. 
+
+The strands also allow direct teleportation to the Memorial to Guthix north-west of the Eagles' Peak lodestone. The teleport can be used even if the player does not currently have any memory strands, as long as they are not in combat. It is an effective teleport to the bank chest in the area—not as close as a ring of duelling or TokKul-Zo, but is unlimited, does not take an equipment slot or inventory space, and has no requirements.
+
+1,000 memory strands can be used to reset the timer on prestige perks by using "Unlock-selection" at the fountain of energy.
+
+==Gathering==
+Memory strands can be received from virtually any activity that gives Divination experience, including: gathering memories and energy at energy rifts and in the Hall of Memories, creating Divination products, creating selected enchantments, converting cores at the light rift, transmuting Senntisten crystals, and participating in Colossi Divination.
+
+On average the player may expect to get 288 strands per hour without prestiging, but due to the randomness of how memory strands are obtained and the time spent on not actively gathering, one could get anywhere between 100 and 500 strands per hour. Without prestiging, strands can be obtained once per minute in batches of 17–31 strands at a time with a 20% chance. After prestiging, the upper limit increases by four each time, excluding the fourth prestige, causing players to obtain up to 47 strands per batch after prestiging five times. Unlocking the Seren boost in Hall of Memories increases both the lower and upper limits by five.
+
+If the player cannot or does not want to pay attention while collecting strands, it is recommended to harvest ancestral energy on Uncharted Isles due to the ability to exhaust them without interruption. The player can also collect strands from positive and negative energy springs if the player doesn't wish to use supplies.
+
+They can also be collected from Farming activities if the "Randomly Accessed Memories" perk is active at the player-owned farm (activated by placing an elder ram in the medium pens). They're gathered at 50% and 75% of the normal rate with the tier 1 and tier 2 perks, respectively. The perk works with most activities that provide Farming experience, including foraging mushroom clusters in the Arc, collecting eggs from the pile of dinosaur eggs, or turning manure mounds.
+
+==Teleports==
+{{Teleport map|2264,3554}}
+
+==Prestige==
+As the player prestiges, the strands per hour should increase, on average.
+
+{| class="wikitable text-align-center"
+
+!Prestige
+!Memory strand
+!Memory strands<br>per hour
+!Memory strand<br>with Seren boost
+!Memory strands per hour<br>with Seren boost
+|-
+| 0
+|17-31
+| 288
+|22-36
+| 348
+|-
+| 1
+|17-35
+| 312
+|22-40
+| 372
+|-
+| 2
+|17-39
+| 336
+|22-44
+| 396
+|-
+| 3
+|17-43
+| 360
+|22-48
+| 420
+|-
+| 4
+|17-43
+| 360
+|22-48
+| 420
+|-
+| 5+
+|17-47
+| 384
+|22-52
+| 444
+|}
+{{reflist|group=note}}
+
+==Products==
+{{Uses material list|Memory strand}}
+
+==Drop sources==
+{{Drop sources|Memory strand}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Dailyscape Overhaul|date=16 March 2026}}
+** The Maw has been disabled and Shards are no longer obtainable. You're still able to exchange any remaining Shards with Wythien as well as use any enhancers you already have. 
+
+* {{UL|type=hidden|update=This Week In RuneScape - 01/09/20|date=1 September 2020}}
+** Memory strands and chronotes can once again be interacted with from the favourites list of the currency pouch.
+
+* {{UL|type=patch|update=Patch Notes (1 October 2018)|date=1 October 2018}}
+** All players should once again find they can teleport using the memory strands from the currency pouch in the inventory and from the main currency pouch itself. Should this still not work, we recommend un-favouriting any memory strands you already have and re-adding it.
+
+* {{UL|type=patch|update=Patch Notes (28 August 2018)|date=28 August 2018}}
+** Players can now use favourited memory strands to teleport to the Guthix memorial.
+
+* {{UL|type=ninja|update=Patch Notes (18 June 2018)|date=18 June 2018}}
+** The message received when you have the maximum amount of memory strands stored is now filtered.
+
+* {{UL|type=patch|update=Patch Notes (15 January 2018)|date=15 January 2018}}
+** Memory strands no longer display as rare tokens when made a favourite within the currency pouch.
+
+* {{UL|type=patch|update=Patch Notes (29 August 2017)|date=29 August 2017}}
+** Memory strands once again have a teleport option when stored in the Favourites section of the currency pouch.
+
+* {{UL|type=patch|update=Patch Notes (16 January 2017)|date=16 January 2017}}
+** It is no longer possible to use the memory strand teleport option during combat.
+
+* {{UL|type=hotfix|update=Patch Notes (16 January 2017)|date=11 January 2017}}
+** Players with virtual level 120 Divination will now correctly receive 3,000 memory strands, instead of 2,000.
+
+* {{UL|type=update|update=Memorial to Guthix - Vic the Trader Returns|date=9 January 2017}}
+** Added to game.
+}}
+
+==Trivia==
+* Trying to use the teleport on a free world causes the teleport animation to be played before a message states it can only be done on a members' server.
+* When used from the currency pouch, the 'teleport' option works even when there are 0 strands stored.
+
+{{Memorial to Guthix}}
+{{2017 Easter event}}
+{{Currency}}
+{{Teleportation items}}

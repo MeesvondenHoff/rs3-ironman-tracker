@@ -1,0 +1,35 @@
+# Very smooth stone
+
+Bron: https://runescape.wiki/w/Very_smooth_stone (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37249333 · 2026-11-13
+
+{{Infobox Item
+|name = Very smooth stone
+|image = 
+|release = 29 May 2013
+|update = God Emissaries
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Destroy
+|value = 0
+|alchable = No
+|destroy = You will need to fish for another one.
+|kept = always
+|examine = A very smooth stone fished up from the water for a god emissary job.
+|weight = 0.001
+|configname = godem_skill_artifact_fish
+|id = 28378
+}}
+
+Very smooth stone is an item found during the fifth skill-related assignment given by a God Emissary leader. These can be found along with Smooth stones by using your emissary banner on any type of fishing spot. At least one of these is required to complete the assignment.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=God Emissaries|date=29 May 2013}}
+** Added to game.
+}}
+
+{{God Emissaries}}

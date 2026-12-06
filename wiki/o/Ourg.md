@@ -1,0 +1,31 @@
+# Ourg
+
+Bron: https://runescape.wiki/w/Ourg (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36613286 · 2024-12-20
+Categorieën: Races, Participants in the God Wars, Bandosians, Ourgs
+
+{{External|os}}
+
+The ourgs are a nigh-extinct race of gigantic creatures from Yu'biusk and one of the most powerful races bred by the god Bandos. During the God Wars, they served as living siege engines: battering walls, hurling boulders, and taking on large forces by themselves.{{CiteText |text=History of the Goblins|quote=Ogres and ourgs were living siege engines, capable of battering down city walls or taking on entire enemy units|loc=Lores and Histories|name=war1}}{{CiteText |text=Bandos's Memories|author=Bandos|quote= From the rear lines the ourgs hurl massive boulders into the humans. He has found living siege engines to be far more effective than wooden ones. |page=Memory 10 |loc=The Mighty Fall |notes=Post-Quest |name=war2}} Ourgs see themselves as the apex of Bandos' creations: stronger, smarter, and more loyal than all his other races. Ultimately, these traits led to their downfall. Most of the ourgs fell in battle, fiercely loyal to Bandos even after his eviction from Gielinor.{{CiteNPC |npc=Zarador |quote=We are the apex of Bandos's divine work to reshape life. Stronger, smarter and more loyal than any of the other peoples of Yu'biusk. Ultimately our perfection was our undoing as a species. With a handful of exceptions, my people fought bitterly and to the last even in the seemingly permanent absence of our god. |loc=The Mighty Fall|name=ourgno}}  
+
+Only two ourgs are known to have survived to the present day: General Graardor, who was trapped in ice since the God Wars; and Zarador, the last from a hidden enclave of ourg shamans. 
+==History==
+The war god Bandos discovered the world Yu'biusk sometime after leaving his own. Yu'biusk was originally inhabited by groups of palaeolithic hunter-gatherers.{{CiteText |text=Bandos's Memories |author= |quote=Yu'biusk's people are savages, more backward than even the most primitive tribes of his homeworld. They hunt and gather with barely-worked tools of stone. When they fight, it is in meagre groups without strategy or finesse. |page=Memory 7 |loc=The Mighty Fall |notes=Post-Quest}} After installing himself as their god, Bandos selectively bred the population over millennia. From these original proto-Yu'biuskans, Bandos bred new races into existence. Among them were goblins, orks, ogres – and ourgs.{{CiteNPC |npc=Zarador |quote=To this end he took the native peoples of Yu'biusk and over many thousands of years bred them as you may have seen humans breed animals, to encourage different characteristics. (. . .) At first he divided the population into the larger, slower breeds and the smaller, faster ones. These two were then further split until he had goblins, trolls, ogres, orks, ourgs, cyclopes and so on. |loc=The Mighty Fall}}
+
+At some point on Yu'biusk, the ourgs fashioned the kyzaj weapon to honour their god, as thanks for creating them. The ourgs battled to the death with the weapon, which was noted for its brutality. Bandos was greatly pleased. He adopted its shape as his symbol. And upon his subsequent invasion of Gielinor, he branded his soldiers with it.{{CiteNPC |npc=Zanik |quote= The Kyzaj. It was made by the ourgs. Bandos made them, and they honoured him in return by forging a weapon as brutal as they were. . . . Its shape became the symbol of his power. When he invaded Gielinor, the symbol he branded his soldiers with was modelled on the weapon. |loc=The Mighty Fall}}
+
+The ourgs fought for Bandos during Gielinor's God Wars. They were living siege engines of tremendous power: hurling boulders, battering city walls, and taking on entire units by themselves.{{namedref|war1}}{{namedref|war2}} They also held some of the highest ranks in Bandos' armies. At least by the wars' end, the ourgs were directly beneath Bandos, leading his people via vassals.{{CiteText |text=Bandos |author=Bandos's Memories |quote=Ourgs! Order your vassals to assemble here. Prepare everyone for transport to Yu'biusk.|page=Memory 11 |loc=The Mighty Fall|notes=Post-Quest}} Even after Guthix cast Bandos out, the ourgs kept fighting for their god. Over time, their numbers diminished, until they were all but extinct on Gielinor.{{namedref|ourgno}}
+
+On Yu'biusk, some ourgs had remained. Among them were a tribe known as the Goltholgor. These, too, were eventually rendered extinct. Left a world to himself, Bandos manipulated the races of Yu'biusk into creating stronger and stronger weapons and waging more devastating wars. Powerful weapons of war reduced Yu'biusk to an inhospitable wasteland.{{CiteText |text=The Book of Bandos |author=Bandos|page=Fourth Obelisk |loc=God emissaries}}
+===Present===
+The ourgs of Gielinor were thought to have died out, until the Temple of Lost Ancients thawed out and one of the two surviving ourgs with it, General Graardor. The other is Zarador, the last descendant of a group of ourg shamans that went into hiding at the end of the God Wars. He became Bandos' chief engineer, who led Bandos' followers against Armadyl during Bandos's last war. Both ourgs eventually played a part in the Kyzaj Tournament, with one hosting and the other one participated in the tournament during The Mighty Fall.
+
+In addition, Slash Bash from Zogre Flesh Eaters may have been an undead ourg, if not simply a giant ogre.{{CitePostbag |issue= 39|author=Reldo|letter=From the Pen of Reldo}}
+==Trivia==
+
+* Players can find ourg bones in Zogre coffins, after completion of Zogre Flesh Eaters.
+* It was discovered that Graardor belongs to the ourg race when Armies of Gielinor was released on FunOrb. In that game, the ourg are one of Bandos's units (Graardor is also Bandos's general in the God Wars Dungeon). General Graardor also appears in the "Guthix Awakens" campaign, as do the previously unknown ourgs Blorgak and Yoykrad.
+* In the quest The Chosen Commander, three Ourg statues can be found inside Bandos' throne room. One can be attacked after completion of the quest, one is holding the stone bowl in front of the throne and the last is standing next to the throne.
+{{clear}}
+
+==References==
+{{reflist}}

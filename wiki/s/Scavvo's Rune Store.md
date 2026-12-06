@@ -1,0 +1,71 @@
+# Scavvo's Rune Store
+
+Bron: https://runescape.wiki/w/Scavvo's_Rune_Store (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37108391 · 2026-07-20
+Categorieën: Misthalin
+
+{{External|os=Scavvo's Rune Store.|rsc=Scavvo's Rune Store}}
+{{Infobox Shop
+|name = Scavvo's Rune Store
+|imageext = Champions' Guild exterior.png
+|imageint = Scavvo's Rune Store.png
+|release = 26 July 2001
+|update = Runescape updated (26 July 2001)
+|members = No
+|location = Champions' Guild
+|leagueRegion = Misthalin
+|owner = Scavvo
+|type = weapon
+|icon = No
+|map = {{Map|mtype=square|x=3191|y=3351|r=6|plane=1}}
+}}
+Scavvo's Rune Store is a weapon shop that sells rune equipment. It is run by Scavvo. It is located on the {{FloorNumber|2}} of the Champions' Guild. Players will need to acquire 33 quest points before they can access his shop.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Rune gauntlets|stock=1|sell=8340|buy=250}}
+{{StoreLine|name=Rune armoured boots|stock=1|sell=8340|buy=250}}
+{{StoreLine|name=Rune med helm|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune full helm|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune chainbody|stock=1|sell=41680|buy=1250}}
+{{StoreLine|name=Rune plateskirt|stock=1|sell=25010|buy=750}}
+{{StoreLine|name=Rune platelegs|stock=1|sell=25010|buy=750}}
+{{StoreLine|name=Rune square shield|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune kiteshield|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune mace|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand mace|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune warhammer|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand warhammer|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune dagger|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand dagger|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune sword|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand sword|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune longsword|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand longsword|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune scimitar|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand scimitar|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune claws|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand claws|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune 2h sword|stock=1|sell=33340|buy=1000}}
+{{StoreLine|name=Rune halberd|stock=1|sell=2501|buy=750}}
+{{StoreLine|name=Rune spear|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune hasta|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune pickaxe|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune hatchet|stock=1|sell=8340|buy=250}}
+{{StoreLine|name=Rune battleaxe|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Rune off hand battleaxe|stock=1|sell=16680|buy=500}}
+{{StoreLine|name=Cape (blue)|stock=1|sell=20|buy=6}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (8 January 2018)|date=8 January 2018}}
+** A blue cape can once again be purchased from Scavvo's Rune Store in the Champions' Guild, as it's a possible clue in the Wanted! quest.
+
+* {{UL|type=patch|update=Patch Notes (4 December 2017)|date=4 December 2017}}
+** Scavvo's rune store in the Champions' Guild now sells T50 melee (rune) armour (excluding platebody but including gloves and boots) and weapons (including off-hands axes).
+
+* {{UL|type=update|update=Runescape updated (26 July 2001)|date=26 July 2001}}
+** Added to game.
+}}
+
+{{Misthalin shops}}

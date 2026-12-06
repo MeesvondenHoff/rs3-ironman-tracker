@@ -1,0 +1,68 @@
+# Guthix arrows
+
+Bron: https://runescape.wiki/w/Guthix_arrows (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245733 · 2026-11-13
+Categorieën: Ammunition, Guthix
+
+{{Infobox Item
+|name = Guthix arrows
+|image =     
+|release = 4 August 2010
+|update = Elite Treasure Trails and New Rewards
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = Yes
+|disassembly = Yes
+|actions = Wield
+|value = 300
+|destroy = Drop
+|kept = reclaimable
+|exchange = GEMW
+|examine = Arrows imbued with the power of Guthix.
+|weight = 0
+|configname = trail_guthix_arrow
+|id = 19157
+}}
+
+Guthix arrows are a possible clue scroll reward from any level clue scroll. They were released on 4 August 2010. After being shot as an auto-attack (from a non-chargebow), or if they trigger their special effect with a chargebow auto-attack, they will disappear and cannot be retrieved with Ava's devices. They can be fired from any standard bow, like most arrows.
+
+They have 10% chance to hit a second time, dealing 55-65% ability damage as earth damage. This second hit is guaranteed when using the Guthix bow's special attack, Balanced Shot. This is dealt as an extra hit of non-ability Magic damage, and grants Magic experience.
+
+{{clear|left}}
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|ranged|50}}
+|class = ranged
+|slot = ammo
+|tier = 55
+|damage = 528.0
+|style = Arrows
+}}
+
+==Drop sources==
+{{Drop sources|Guthix arrows}}
+
+==Disassembly==
+{{Disassembly
+|level = 50
+|category = arrows
+|special = 
+}}
+
+==Gallery==
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Necromancy First Look, Golden Cape Hunt, The Beach! - This Week In RuneScape|date=30 May 2023}}
+** Fixed an issue where chargebows always consumed Saradomin, Guthix and Zamorak arrows on normal attacks and added the 10% hit effect to those god arrows regardless of the used bow.
+
+* {{UL|type=update|update=Elite Treasure Trails and New Rewards|date=4 August 2010}}
+** Added to game.
+}}
+
+{{Arrow}}
+{{Treasure trails rewards/Ranged weapons}}

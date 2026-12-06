@@ -1,0 +1,62 @@
+# Fixate charge token
+
+Bron: https://runescape.wiki/w/Fixate_charge_token (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37299005 · 2026-11-27
+
+{{R2Rbox/mtx}}
+{{Infobox Item
+|name = Fixate charge token
+|image = 
+|release = 19 October 2020
+|update = This Week In RuneScape - 19/10/20
+|removal = 23 November 2026
+|removalupdate = The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup
+|members = Yes
+|quest = No
+|restriction = th
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|options = Redeem, Redeem all, Destroy
+|value = 1
+|alchable = No
+|destroy = Your item will be destroyed permanently and it may not be reclaimable.
+|kept = never
+|examine = Use to gain a charge of the 'fixate' spell, which can be used to guarantee the discovery of an archaeology artefact of your choice.
+|weight = 0.000
+|configname = trh172_fixate_recharge_token
+|id = 50684
+}}
+
+The Fixate charge token is a consumable token that can be redeemed to gain an additional charge of the Fixate spell, destroying the token in the process. It could be obtained as a reward from Treasure Hunter and was originally released as part of the Digsite Delve promotion. It has also been given as a reward from Yak Track.
+
+The tokens can be redeemed one by one, or right-clicked to redeem the whole stack at once. Upon redeeming the tokens the charges will be stored in the skilling section of the Magic Book interface. These do not replace the daily charges gained by the master archaeologist's outfit and can be used without wearing it, or even having unlocked it. A maximum of 2,147,483,644 charges may be stored, at which point no further tokens can be redeemed until a charge is used.
+
+Daily charges are always consumed before token charges. Since token charges will only be used if all of the daily charges have already been used, tokens do not need to be stored in the bank and can always be redeemed immediately. However, that daily charges have a soft reset, meaning they will only become available after players have logged out or world hopped.
+
+==Drop sources==
+{{Drop sources}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Gallery==
+
+==Release history==
+{{Incomplete}}
+{{RecurringTableHeader}}
+{{RecurringTableLine|start=5 April 2023|update=Spring Festival & Frank's Free Chest 2 - This Week In RuneScape|end=2 May 2023|content=Frank's Free Chest (April 2023)}}
+{{RecurringTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup|date=23 November 2026}}
+** Removed from game.
+
+* {{UL|type=update|update=This Week In RuneScape - 19/10/20|date=19 October 2020}}
+** Added to game.
+*** Itching to start buffing your Archaeology gains? Then look no further than Digsite Delve, a new Treasure Hunter promotion packed with archaeological finds.
+*** Prizes include such illustrious items as the Restored Artefact Replicator, the Dwarven Archaeology Tool and Fixate Recharge tokens – and if you're looking to top up your Bonus XP, there are plenty of supreme stars to go around too.
+}}
+
+{{Digsite Delve}}

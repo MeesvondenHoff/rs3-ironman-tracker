@@ -1,0 +1,89 @@
+# Change II
+
+Bron: https://runescape.wiki/w/Change_II (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37262495 · 2026-11-13
+Categorieën: Glyphs, NPCs not visible on the minimap
+
+{{Multi Infobox
+|text1 = Scenery
+|item1 = {{Infobox Scenery
+|version1 = Drawn
+|version2 = Depleted
+|name1 = Change II
+|name2 = Change II (depleted)
+|image1 = 
+|image2 = 
+|release = 7 August 2023
+|update = New Skill: Necromancy - This Week In RuneScape
+|members = No
+|quest = 
+|location = City of Um
+|options1 = Draw glyph, Repair, Check durability, Clear, Examine
+|options2 = Repair, Check durability, Clear, Examine
+|examine1 = A tier 2 change glyph, used to necrotise materials from the living world.
+|examine2 = A tier 2 change glyph (depleted), used to necrotise materials from the living world.
+|map = No
+|id = No
+|npcid1 = 30454
+|npcid2 = 30455
+}}
+|text2 = Item
+|item2 = {{Infobox Item
+|name = Change II
+|image = 
+|release = 7 August 2023
+|update = New Skill: Necromancy - This Week In RuneScape
+|members = No
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = N/A
+|value = 1
+|destroy = N/A
+|actions = Use, Drop, Examine
+|kept = reclaimable
+|examine = N/A
+|weight = N/A
+|configname = necro_ritual_glyph_change_ii_dummy
+|id = 55648
+|calcvalue = {#expr: {GEP¦Greater ghostly ink¦2} + {GEP¦Regular ghostly ink} }
+}}
+}}
+
+Change II is a glyph used in Necromancy. It can be drawn at level 60 Necromancy, requiring two greater ghostly ink and one regular ghostly ink and awarding 44 Necromancy experience. It lasts for a total of 12 rituals before depleting, or 14 at the Ungael ritual site.
+
+As it's drawn directly on a glyph spot, players can't obtain it as an item.
+
+==Ritual component info==
+{{Infobox Ritual Component|type=foundational|tier=2}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|facility = Glyph spot
+|skill1 = Necromancy
+|skill1lvl = 60
+|skill1boostable = Yes
+|skill1exp = 44
+|mat1 = Greater ghostly ink
+|mat1qty = 2
+|mat2 = Regular ghostly ink
+|output1 = Change II
+|output1cost = No
+}}
+
+==Products==
+{{Uses material list|Change II}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New Skill: Necromancy - This Week In RuneScape|date=7 August 2023}}
+** Added to game.
+}}
+
+{{Rituals}}

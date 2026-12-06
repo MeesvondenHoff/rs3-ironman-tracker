@@ -1,0 +1,134 @@
+# Wizard hat
+
+Bron: https://runescape.wiki/w/Wizard_hat (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37318834 · 2026-12-02
+
+{{External|os=Blue wizard hat|rsc=Wizardshat (blue)|dw}}
+{{Otheruses|def=no}}
+{{Infobox Item
+|name = Wizard hat
+|image = 
+|release = 4 January 2001
+|update = Runescape beta is now online!
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|options = Wear
+|value = 2
+|destroy = Drop
+|kept = always
+|exchange = gemw
+|examine = A silly pointed hat.
+|weight = 0.453
+|configname = bluewizhat
+|id = 579
+}}
+
+A wizard hat is a hat with small defence bonus, requiring 1 Magic and Defence to wear. These hats are dropped by spellwisps at the Wizards' Tower and also by Imps. The hats can be purchased at Betty's Magic Emporium in Port Sarim and one can be acquired in the quest Wanted!.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = None
+|class = magic
+|slot = head
+|tier = 5
+|type = tank
+|armour = 30.0
+|life=50
+|image = Wizard robe armour (blue) equipped (male).png
+|altimage = Wizard robe armour (blue) equipped (female).png
+}}
+
+==Creation==
+{{Switch infobox
+|text1 = Cloth
+|item1 =
+{{Infobox Recipe
+|members = No
+|ticks = 3
+|tool = Needle
+|skill1 = Crafting
+|skill1lvl = 1
+|skill1exp = 40
+|mat1 = Thread
+|mat1qty = 0.2
+|mat2 = Strip of cloth
+|output1 = Wizard hat
+}}
+|text2 = Blue dye
+|item2 =
+{{Infobox Recipe
+|members = no
+|skill = No
+|skill1lvl = 1
+|skill1exp = 5.0
+|mat1 = Black wizard hat
+|mat2 = Blue dye
+|output1 = Wizard hat
+}}
+|}}
+
+==Products==
+{{Uses material list}}
+
+==Item sources==
+{{Drop sources}}
+
+===Shop locations===
+{{Shop locations list}}
+
+==Disassembly==
+{{Disassembly
+|level = 1
+|category = magic helm
+|special = 
+}}
+
+==Graphical updates==
+===Inventory===
+{{GU|subject=Inventory items
+|{{GUL|date=29 March 2004|update=RS2 Launched!|img=Wizard hat (blue) old.png|name=Wizard hat}}
+|{{GUL|date=31 January 2012|update=|img=Wizard hat.png|name=Wizard hat}}
+}}
+
+===Detailed===
+{{GU|subject=DIIs
+|{{GUL|date=29 March 2004|update=RS2 Launched!|img=Wizard hat (blue) detail old.png|name=Wizard hat}}
+|{{GUL|date=31 January 2012|update=|img=Wizard hat detail.png|name=Wizard hat}}
+}}
+
+===Equipped===
+{{GU|subject=Equipped
+|{{GUL|date=|update=|img=Wizard hat equipped old.png|name=Wizard hat}}
+|{{GUL|date=|update=|img=Wizard robe armour (blue) equipped (male).png|name=Wizard hat}}
+}}
+
+===Chathead===
+{{GU|subject=Chathead
+|{{GUL|date=|update=|img=Wizard hat chathead old.png|name=Wizard hat}}
+|{{GUL|date=|update=|img=Wizard hat chathead.png|name=Wizard hat}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=April Patch Week|date=7 April 2026}}
+** Armour and life points values set to tier 5:
+*** Armour: 22.0 → 30.0
+*** Life points: 0 → 50
+
+* {{UL|type=patch|update=Patch Notes (16 April 2013)|date=16 April 2013}}
+** The way hair works with the classic blue wizard hat and it's trimmed counterparts has been changed.
+
+* {{UL|type=update|update=Runescape beta is now online!|date=4 January 2001}}
+** Added to game.
+}}
+
+==Trivia==
+* The hat is occasionally required by clues in Treasure Trails.
+* Originally, on the release of the game on 4 January 2001, players could obtain this hat by selecting the Wizard Class, even though the monster "Wizard" which normally drops this hat would not be released for another couple weeks.
+
+{{Wizard equipment}}
+{{Mage hats}}

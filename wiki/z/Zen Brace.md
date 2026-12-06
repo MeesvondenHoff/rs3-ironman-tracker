@@ -1,0 +1,26 @@
+# Zen Brace
+
+Bron: https://runescape.wiki/w/Zen_Brace (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36567436 · 2024-11-01
+
+{{Infobox Emote
+|name = Zen Brace
+|release = 28 October 2024
+|update = Group Ironman Launch - This Week In RuneScape
+|image = Zen Brace emote icon.png
+|members = No
+|sound = No
+|enhancer = No
+|require = This is unlocked by completing Group Ironman Journey Achievements.
+|anim = 
+|time = 
+|id = 50636
+}}
+The Zen Brace emote is in the Group Ironman Pose Pack 1 which can be unlocked by completing one of the Group Ironman achievements, Journey Tier 2. 
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Group Ironman Launch - This Week In RuneScape|date=28 October 2024}}
+** Added to game.
+}}
+
+{{Emote}}

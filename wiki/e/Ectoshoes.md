@@ -1,0 +1,98 @@
+# Ectoshoes
+
+Bron: https://runescape.wiki/w/Ectoshoes (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245245 · 2026-11-13
+Categorieën: Dungeoneering items
+
+{{Infobox Item
+|version1 = unbound
+|version2 = bound
+|name1 = Ectoshoes
+|name2 = Ectoshoes (b)
+|image1 = 
+|image2 = 
+|release = 12 April 2010
+|update = Dungeoneering Skill!
+|members = Yes
+|quest = No
+|tradeable1 = Yes
+|tradeable2 = No
+|equipable = Yes
+|stackable = No
+|disassembly = Restricted
+|restriction = dungeoneering
+|noteable1 = Yes
+|options1 = Wear, Bind
+|options2 = Wear, Destroy
+|value1 = 4040
+|value2 = 0
+|alchable2 = No
+|destroy1 = Drop
+|destroy2 = The only way to unbind an item is to destroy it.
+|kept = safe
+|exchange = No
+|examine = Magically charged shoes.
+|weight = 0.453
+|configname1 = rand_cloth_boots_8
+|id1 = 16925
+|configname2 = rand_cloth_boots_8_b
+|id2 = 15793
+}}
+{{Synced switch
+|version1 = 
+|version2 = 
+}}
+Ectoshoes is an item that can only be obtained and used while training Dungeoneering inside Daemonheim. It may be picked up from the table at the beginning of a dungeon, obtained as a monster drop, or produced using the Crafting skill.
+
+==Combat stats==
+{{Infobox Bonuses
+|bucketname = unbound
+|requirements = {{sc|magic|70}}, {{sc|defence|70}}
+|class = magic
+|slot = feet
+|tier = 70
+|type = tank
+|armour = 74.3
+|life = 350
+|image = Ectorobe armour equipped (female).png
+|altimage = Ectorobe armour equipped (male).png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|tool = Needle (Dungeoneering)
+|skill1 = Crafting
+|skill1lvl = 72
+|skill1boostable = 
+|skill1exp = 73.7
+|mat1 = Ectocloth
+|mat1cost = no
+|mat2 = Thread (Dungeoneering)
+|mat2txt = Thread
+|mat2cost = No
+|output1 = Ectoshoes
+|output1cost = no
+}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Update:September_Patch_Week#Dungeoneering_Remastered|date=1 September 2026}}
+** Updated examines for all Daemonheim items to remove outdated references to tiers.
+*** Previous examine: Magically charged shoes. (Tier 8)
+
+* {{UL|type=patch|update=November PostJam Patch Week - This Week In RuneScape|date=25 November 2024}}
+** Given a 350 life points bonus.
+
+* {{UL|type=update|update=Dungeoneering Skill!|date=12 April 2010}}
+** Added to game.
+}}
+
+{{Dungeoneering boots}}
+{{Ectograss equipment}}

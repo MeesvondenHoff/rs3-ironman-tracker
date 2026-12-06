@@ -1,0 +1,77 @@
+# Keldagrim camouflage outfit
+
+Bron: https://runescape.wiki/w/Keldagrim_camouflage_outfit (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37076823 · 2026-06-22
+Categorieën: Reclaimable from Diango
+
+{{Infobox Set
+|name = Keldagrim camouflage outfit
+|release = 5 May 2016
+|update = Mega May - Meg's Cases - May Weekends - Port Boosts
+|members = Yes
+|quest = No
+|tradeable = restricted
+|equipable = Yes
+|prices = manual
+|currency = Camouflage fragments
+|head = Keldagrim camouflage head
+|headprice = 3600
+|body = Keldagrim camouflage body
+|bodyprice = 3600
+|legs = Keldagrim camouflage legs
+|legsprice = 3600
+|hands = Keldagrim camouflage hands
+|handsprice = 3600
+|feet = Keldagrim camouflage feet
+|feetprice = 3600
+}}
+The Keldagrim camouflage outfit is an elite skilling outfit used in Thieving that can be obtained from combining camouflage fragments at level 80 Thieving and level 20 Invention, requiring 3,600 fragments per piece.
+
+The Keldagrim camouflage outfit can be combined with the Prifddinas camouflage outfit and desert camouflage outfit to make the master camouflage outfit for additional benefits. Pieces of the Keldagrim camouflage outfit can only be traded for other parts of the camouflage outfits. They cannot be traded for anything else.
+
+==Set effects==
+When the full set is worn, it has the following effects:
+* Offers 5 daily teleports to thieving locations (if you have unlocked them): Prifddinas, Pyramid Plunder, the Consortium in Keldagrim, Lletya, Thieves' Guild, and Pollnivneach.
+** The teleport is accessible by equipping the full outfit and right-clicking the head.
+* 5% chance to double pickpocket.
+* 5% chance to avoid being stunned when pickpocketing.
+* 5% increased chance of not being bitten by snakes in Pyramid Plunder.
+* Acts as a lockpick when opening doors in Pyramid Plunder.
+* Acts as the Trahaearn exoskeleton set after completing Plague's End. Does not act as gloves of silence otherwise.{{CiteReddit|url=https://www.reddit.com/r/runescape/comments/15e8k22/comment/ju6g2mz/|title=Glove of Silence doesn't stack with Camo outfit. (Change my mind) |accessdate=28 January 2022|author=Mod Shogun|date=31 July 2023|quote=The camo outfit will give the same bonus as gloves of silence but only if you've done plagues end and you are wearing a full set of camo...if you got full camo(any of the 4) you only need plagues end completed, nothing else.
+if you don't have full camo(any of the 4) but you got the exoskeleton gloves they need to be worn and you will get the GoS benefit. There is no need to have anything in the bank.|archiveurl=https://archive.ph/HkvYc|archivedate=2 August 2023}}
+* Uses the black ibis outfit's bonus experience if owned, even while the set is in the bank or player-owned house.
+
+==Components==
+{{Eq infotable|class=None|noweapon=yes
+|{{Eqinforow|ge=Keldagrim camouflage head}}
+|{{Eqinforow|ge=Keldagrim camouflage body}}
+|{{Eqinforow|ge=Keldagrim camouflage legs}}
+|{{Eqinforow|ge=Keldagrim camouflage hands}}
+|{{Eqinforow|ge=Keldagrim camouflage feet}}
+|maleimage=Keldagrim camouflage outfit equipped (male).png
+|femaleimage=Keldagrim camouflage outfit equipped (female).png
+}}
+
+==Development history==
+Components of the Keldagrim camouflage outfit could be won during the Master Camouflage Outfit Treasure Hunter promotion that ran between 5 and 9 May 2016.
+
+Previously, the outfit could be obtained by exchanging bonus experience for credits in Vic's Store or with a Portable Trader. 
+
+Before 18 May 2026, the outfit could be purchased from the DXP Token Store for 3,200 Double XP Tokens apiece.
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes: Early-Game Rebalance|date=16 February 2026}}
+** Increased the drop rate of the Sceptre of the Gods from 1/625 to 1/480.
+*** Removed the increased chance from the camouflage outfit - the tooltip has been updated.
+** Black Ibis outfit drop rate improved from 1/2,300 to 1/800.
+*** Removed the increased chance from the camouflage outfit - the tooltip has been updated.
+
+* {{UL|type=update|update=Mega May - Meg's Cases - May Weekends - Port Boosts|date=3 May 2016}}
+** Added to game.
+}}
+
+==References==
+{{Reflist}}
+
+{{Camouflage outfits}}
+{{Elite skilling outfits}}

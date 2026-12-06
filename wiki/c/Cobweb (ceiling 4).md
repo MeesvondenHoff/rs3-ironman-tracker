@@ -1,0 +1,86 @@
+# Cobweb (ceiling 4)
+
+Bron: https://runescape.wiki/w/Cobweb_(ceiling_4) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37274435 · 2026-11-14
+
+{{Construction update content}}
+{{variant
+|floor 1=cobweb (1)
+|floor 2=cobweb (2)
+|floor 3=cobweb (3)
+|floor 4=cobweb (4)
+|ceiling 1=cobweb (ceiling 1)
+|ceiling 2=cobweb (ceiling 2)
+|ceiling 3=cobweb (ceiling 3)
+|all=cobweb
+}}
+{{Multi infobox
+|text1=Item
+|item1=
+{{Infobox Item
+|name = Cobweb
+|image = 
+|release = 13 July 2026
+|update = Player Owned Housing Rework Out Now!
+|members = No
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|value = 10
+|destroy = If you destroy this item you will need to construct another.
+|options = Use, Destroy, Examine
+|kept = always
+|examine = Hope there are no spiders hiding!
+|weight = 
+|configname = construction_house_furniture_cobweb_ceiling_v4
+|id = 62693
+}}
+|text2=Scenery
+|item2=
+{{Infobox Scenery
+|name = Cobweb
+|image = Cobweb (ceiling 4, scenery).png
+|release = 13 July 2026
+|update = Player Owned Housing Rework Out Now!
+|members = No
+|quest = No
+|location = Player-owned house
+|options = Move, Examine
+|examine = Hope there are no spiders hiding!
+|configname = construction_house_furniture_cobweb_ceiling_v4
+|id = 138502
+}}
+}}
+
+A cobweb is a piece of furniture used in the Construction skill. It is constructed at a furniture workbench.
+
+Depositing the item into the player's furniture storage will enable them to place the decor item in their player-owned house.
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = 4
+|tool = Hammer, Saw
+|facility = Furniture workbench
+|skill1 = Construction
+|skill1lvl = 1
+|skill1boostable = Yes
+|skill1exp = 6
+|mat1 = Thread
+|mat1qty = 10
+|output1 = Cobweb (ceiling 4)
+|output1img = Cobweb (ceiling 4).png
+|output1cost = no
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Player Owned Housing Rework Out Now!|date=13 July 2026}}
+** Added to game.
+}}
+
+{{Furniture}}
+{{BucketPut|furniture|category=Decor|subcategory=Miscellaneous}}

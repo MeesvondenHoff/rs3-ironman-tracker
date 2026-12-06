@@ -1,0 +1,50 @@
+# Curse tablet (damaged)
+
+Bron: https://runescape.wiki/w/Curse_tablet_(damaged) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37261247 · 2026-11-13
+
+{{Otheruses|the damaged variant|the restored variant|Curse tablet}}
+{{Infobox Item
+|name = Curse tablet (damaged)
+|image = 
+|release = 16 August 2021
+|update = This Week in RuneScape: Ninja Strike 25 & Senntisten Archaeology
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|gimstorage = Yes
+|stackable = No
+|value = 1
+|alchable = No
+|disassembly = No
+|destroy = You will have to find another through Archaeology.
+|actions = Inspect, Use, Destroy, Examine
+|kept = always
+|weight = 0.001
+|configname = arch_restoration_curse_tablet_damaged
+|id = 51882
+|examine = A curse tablet that can be restored.
+}}
+{{ArtefactIntro|faction=Zarosian|hotspot=Ministry remains|digsite=Senntisten Dig Site|level=60|detail=yes|damaged=yes}}
+
+{{Clear|left}}
+==Sources==
+{{Drop sources|Curse tablet (damaged)}}
+
+==Products==
+{{Uses material list|Curse tablet (damaged)}}
+
+==Restored artefact info==
+
+The below information is for the restored variant of this damaged artefact (see products above).
+{{Infobox Artefact page|Curse tablet}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=This Week in RuneScape: Ninja Strike 25 & Senntisten Archaeology|date=16 August 2021}}
+** Added to game.
+}}
+
+{{Senntisten Dig Site}}
+{{Artefacts}}

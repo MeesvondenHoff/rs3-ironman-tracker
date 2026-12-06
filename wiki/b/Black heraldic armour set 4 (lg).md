@@ -1,0 +1,54 @@
+# Black heraldic armour set 4 (lg)
+
+Bron: https://runescape.wiki/w/Black_heraldic_armour_set_4_(lg) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245903 · 2026-11-13
+Categorieën: Free-to-play items that require membership to obtain, Treasure Trails sets
+
+{{MFArmourSet}}
+{{Infobox Item
+|name = Black heraldic armour set 4 (lg)
+|image = 
+|release = 4 August 2010
+|update = Elite Treasure Trails and New Rewards
+|members = No
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = No
+|disassembly = No
+|noteable = Yes
+|actions = Drop
+|value = 20
+|alchable = No
+|destroy = Drop
+|kept = reclaimable
+|exchange = No
+|examine = Grand Exchange set containing a full helm, platebody, legs and kiteshield.
+|weight = 2.267
+|configname = set_black_h4_l
+|id = 19526
+}}
+
+Black heraldic armour set 4 (lg) is an item obtained by exchanging a set of items with a Grand Exchange clerk via their right-click "Exchange" option, followed by the "Sets" tab and clicking on the appropriate item set within the Item Sets interface.
+Sets are commonly used to reduce the amount of bank space taken up, which is especially useful for free-to-play players.
+==Exchange==
+{{ItemExchange
+|showGE=yes
+|facility=Grand Exchange clerk
+|compare=yes
+|left1=Black helm (h4)
+|left2=Black platebody (h4)
+|left3=Black platelegs (h4)
+|left4=Black shield (h4)
+|right1=Black heraldic armour set 4 (lg)
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (24 April 2012)|date=24 April 2012}}
+** Some sets can no longer be traded via the Grand Exchange. These sets were struggling to follow the price of their components, leading to scamming and feedback from players about the discrepencies.
+* {{UL|type=update|update=Elite Treasure Trails and New Rewards|date=4 August 2010}}
+** Added to game.
+}}
+{{Item set}}
+{{Heraldic armour}}
+{{Black equipment}}

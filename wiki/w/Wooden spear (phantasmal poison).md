@@ -1,0 +1,52 @@
+# Wooden spear (phantasmal poison)
+
+Bron: https://runescape.wiki/w/Wooden_spear_(phantasmal_poison) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37259565 · 2026-11-13
+
+{{Infobox Item
+|name = Wooden spear (phantasmal poison)
+|image = 
+|release = 8 July 2019
+|update = Land Out of Time - The journey begins!
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|bankable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|value = 1
+|alchable = No
+|destroy = Drop
+|kept = reclaimable
+|examine = Has the potential to pierce the skull of any creature.
+|weight = 0
+|configname = dino_game_spear_poison_2
+|id = 47946
+}}
+
+Phantasmal poisoned wooden spears are items used in Big Game Hunter on Anachronia. It is made by interacting with a phantasmal poison frog while carrying a wooden spear. It should be loaded into a scorpion ballista to be fired at the dinosaur being hunted. The correct poison (phantasmal, golden, or sky-blue; varies by each new dinosaur instance) deals 30,000 damage to the dinosaur - the others deal 15,000 and 7,500.
+
+All wooden spears (as well as other big game hunter items) are removed from the inventory when leaving a big game hunter instance.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 
+|facility = Phantasmal poison frog#Big Game Hunter
+|skill1 = Herblore
+|skill1lvl = 1
+|skill1exp = 
+|mat1 = Wooden spear
+|mat1cost = No
+|output1 = Wooden spear (phantasmal poison)
+|output1cost = No
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Land Out of Time - The journey begins!|date=8 July 2019}}
+** Added to game.
+}}
+
+{{Big Game Hunter}}

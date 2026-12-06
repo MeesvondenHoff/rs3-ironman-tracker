@@ -1,0 +1,45 @@
+# Brana
+
+Bron: https://runescape.wiki/w/Brana (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37314289 · 2026-12-02
+
+{{External|os}}
+{{Infobox NPC
+|name = Brana
+|image = Brana.png
+|release = 3 April 2006
+|update = A Soul's Bane
+|race = Human
+|members = No
+|quest = A Soul's Bane
+|location = Tolna's rift (only during the quest)
+|gender = Male
+|actions = Talk, Examine
+|examine = An old man.
+|map = {{NPC map|npcname=Brana|npcid=3641|mapID=193|x=2969|y=5210}}
+|leagueRegion = Misthalin
+|configname = soulbane_brana
+|id = 3641
+}}
+
+Brana Talvoy is the husband of Launa Talvoy and the father of Tolna Talvoy. In the year 144 of the Fifth Age, his son ran away from home, fed up of the meagre earnings of farming life.{{CiteNPC |npc=Tolna |quote=I can't live with your rules any more. Mother. I'm tired of working hard for very little money. There's great wealth that's mine for the taking! |loc=A Soul's Bane }} He and his wife searched for their son for 25 years, eventually coming upon a rift.{{CiteNPC |npc=Launa |quote=No. You see I haven't seen him for... for.... 25 years now. |loc=A Soul's Bane }}{{CiteNPC |npc=Brana |quote=Sorry, but your mother and I... tried so hard to find you! |loc=A Soul's Bane |name=Search }} Brana went down in the hope of finding Tolna, but when he didn't reappear after several days Launa sent an adventurer down to rescue them both.{{CiteNPC |npc=Launa |quote=My husband went to look, but he hasn't returned for days. |loc=A Soul's Bane }}
+
+Brana managed to defeat the trials of the rift and found his son, now a twisted monster. He tried to reason with his son, reassuring him that he only wanted what was best,{{NamedRef|Search}} but the monster rejected this claim and tried to kill Brana. The adventurer intervened, saving Brana and defeating Tolna's monstrous form, which caused him to revert back to human. The three of them returned to the surface and reconciled their differences.{{CiteNPC |npc=Tolna |quote=I was foolish to ignore my parents' warnings when I ran away that day. Luckily I've been able to patch things up with them so they've returned home with peace of mind. |loc=A Soul's Bane }} Brana then returned home with Launa.
+
+He appears in the Varrock Census of Year 160, Fifth Age, with his occupation listed as a farmer.
+
+==Dialogue==
+{{Speaksin}}
+
+==Family==
+{{Family tree Talvoy}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=A Soul's Bane|date=3 April 2006}}
+** Added to game.
+}}
+
+==References==
+{{Reflist}}
+
+{{A Soul's Bane}}

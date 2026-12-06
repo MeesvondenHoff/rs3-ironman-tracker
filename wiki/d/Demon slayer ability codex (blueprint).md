@@ -1,0 +1,37 @@
+# Demon slayer ability codex (blueprint)
+
+Bron: https://runescape.wiki/w/Demon_slayer_ability_codex_(blueprint) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37043834 · 2026-05-15
+
+{{Infobox Blueprint
+|name = Demon slayer ability codex
+|image = Demon slayer ability codex (blueprint).png
+|release = 19 August 2019
+|update = Clan Cup - Big Game Hunter
+|description = Unlocks an ability that increases damage against demons when activated.
+|type = Research
+|id = 143
+|dbrowid = 1862
+}}
+Demon slayer ability codex is a research blueprint of the Demon Slayer ability codex. It can be bought from the Daemonheim Rewards shop for 100,000 dungeoneering tokens. Level 88 Invention is required to start and complete the discovery of the blueprint on an inventor's workbench.
+
+==Invention info==
+{{Infobox Blueprint details
+|name = Demon slayer ability codex
+|image = Demon slayer ability codex (blueprint).png
+|level = 88
+}}
+
+==Shop locations==
+{{Shop locations list|Demon slayer ability codex (blueprint)}}
+
+==Achievements==
+* {{Achievement|Draught Includer}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Clan Cup - Big Game Hunter|date=19 August 2019}}
+** Added to game.
+}}
+
+{{Blueprints}}
+{{Dungeoneering rewards}}

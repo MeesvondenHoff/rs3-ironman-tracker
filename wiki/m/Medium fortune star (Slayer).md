@@ -1,0 +1,46 @@
+# Medium fortune star (Slayer)
+
+Bron: https://runescape.wiki/w/Medium_fortune_star_(Slayer) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37298608 · 2026-11-27
+
+{{R2Rbox/mtx}}
+{{Infobox Item
+|name = Medium fortune star (Slayer)
+|image = 
+|release = 24 April 2017
+|update = Spring Fayre
+|members = No
+|removal = 23 November 2026
+|removalupdate = The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup
+|quest = No
+|tradeable = No
+|bankable = No
+|stacksinbank = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Gain xp, Destroy
+|value = 100
+|alchable = No
+|destroy = If you destroy this item, you cannot reclaim it.
+|kept = always
+|examine = This star can be drained of energy to give you bonus XP.
+|weight = 0.453
+|configname = mtxfair17_ft_star_slayer
+|id = 40056
+}}
+
+The Medium fortune star (Slayer) was a reward for completing a cloud of destiny in the Slayer skill as part of the Spring Fayre event. It gives bonus experience in Slayer, the amount dependent on the player's Slayer level. It is destroyed upon use.
+
+==Experience==
+{{StarXP|cols=3|multiplier=Medium}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=The Week Ahead: Ghrazi Blood Knights 4k, Late Game Rebalance & MTX Item Cleanup|date=23 November 2026}}
+** Removed from game.
+
+* {{UL|type=update|update=Spring Fayre|date=24 April 2017}}
+** Added to game.
+}}
+
+{{Fortune star}}

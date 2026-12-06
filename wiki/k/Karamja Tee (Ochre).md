@@ -1,0 +1,43 @@
+# Karamja Tee (Ochre)
+
+Bron: https://runescape.wiki/w/Karamja_Tee_(Ochre) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36402154 · 2024-05-10
+
+{{Infobox Merchandise
+|image = Karamja Tee (Orchre).jpg
+|name = Karamja Tee (Orchre)
+|release = 21 November 2022
+|update = Black Friday Bundles - This Week In RuneScape
+|shipped = 25 November 2022
+|price = £25.00
+|collection = apparel
+|link = https://runescape.backstreetmerch.com/products/official-karamja-tee-okre
+|sku = RUNES259
+}}
+Karamja Tee (Ochre) is a product that can be purchased from the official Jagex Store.
+
+==Description==
+<blockquote>
+Official Karamja Tee (Ochre)
+
+Stave off the winter chill with a shirt designed to evoke memories of sunny Karamja, where a warm breeze wafts through the banana trees. Mmm… volcanic!
+
+Discharge print on ethically and sustainably sourced super soft unisex tee base made by Stanley Stella. Available in two colours.
+
+Single jersey, 100% cotton - organic ring spun combed, fabric washed, 180 g/m². Set-in sleeve. 1x1 rib at neck collar. Inside back neck tape in self fabric. Sleeve hem and bottom hem with wide double needle topstitch, with an RS runes official product label sewn over the bottom seam.
+
+Check out the picture of the size chart and make sure you measure up for the right size – please note that garments across the store have slight variations in sizing, so do check the size chart for each tee base!
+
+Sizes given for this garment are for the width of one side of the chest of the actual tee (half the circumference of the chest of the garment) as measured 2.5cm under the bottom of the armhole.
+
+<nowiki>*</nowiki>ALSO AVAILABLE IN RED EARTH
+</blockquote>
+
+==Sizes==
+* S
+* M
+* L
+* XL
+* 2XL
+* 3XL
+
+==Gallery==

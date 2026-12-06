@@ -1,0 +1,58 @@
+# Gorged ancient effigy
+
+Bron: https://runescape.wiki/w/Gorged_ancient_effigy (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37245642 · 2026-11-13
+Categorieën: Experience items
+
+{{Infobox Item
+|name = Gorged ancient effigy
+|image = 
+|release = 15 June 2010
+|update = Ancient Effigies
+|members = Yes
+|quest = No
+|tradeable = No
+|stacksinbank = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|options = Investigate, Destroy
+|value = 100000
+|alchable = No
+|destroy = If you destroy the ancient effigy, you will have to get another from a monster drop.
+|kept = reclaimable
+|examine = It sounds like something is contained within this relic.
+|weight = 1
+|leagueRegion = Global
+|configname = effi_ancient_effigy_level_3
+|id = 18781
+}}
+
+A gorged ancient effigy is a fourth-tier ancient effigy, and represents the final stage of an ancient effigy, requiring the highest skill levels to nourish. A gorged ancient effigy requires one of the two skills in which it requests knowledge to be at level 97 or greater. It will disappear upon investigating, granting 30,000 experience and a dragonkin lamp, which can be used for additional experience.
+
+It can be obtained by imbuing knowledge into a sated ancient effigy, which requires at least level 95 in the skill in which it craves knowledge.
+
+The gorged ancient effigy can be banked until the player either has a sufficient skill level or can receive an assist via the assist system. Receiving an assist to investigate an effigy does not grant the owner of the effigy any experience; the full experience will be granted to the person giving the assist and the owner will keep the dragonkin lamp. Gorged ancient effigies do not stack, either in the inventory or in a bank. 
+
+Dragonkin lamps cannot be banked. Some players choose to keep their gorged ancient effigies in the bank until they are ready to investigate the gorged ancient effigies and obtain the dragonkin lamps from them.
+
+==Rewards==
+{{DropsTableHead}}
+{{DropsLineReward|name=Dragonkin lamp|quantity=1|rarity=Always}}
+{{DropsTableBottom}}
+
+==Drop sources==
+{{Drop sources}}
+
+==Transcript==
+{{Hastranscript|item|Transcript:Ancient effigies}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Ancient Effigies|date=15 June 2010}}
+** Added to game.
+}}
+
+==Trivia==
+* Even though a gorged ancient effigy's value is 100,000 coins, no coins are dropped if a player carrying it is killed in the Wilderness.
+
+{{Effigies}}

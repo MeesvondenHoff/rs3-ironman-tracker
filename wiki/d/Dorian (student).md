@@ -1,0 +1,79 @@
+# Dorian (student)
+
+Bron: https://runescape.wiki/w/Dorian_(student) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37317319 · 2026-12-02
+
+{{External|os=Student#Special cup|rsc=Student#Orange}}
+{{Redirect|Dorian|the NPC at the Conquest minigame|Knight Dorian}}
+{{Infobox NPC
+|name = Dorian (student)
+|image = 
+|release = 9 July 2003
+|update = New Digsite Quest!
+|race = Human
+|members = No
+|quest = The Dig Site
+|location = Varrock Dig Site
+|gender = Male
+|options = Talk to
+|examine = A student busy studying the site.
+|map = {{NPC map|x = 3377|y = 3402|plane = 0}}
+|configname = student3
+|id = 616
+|leagueRegion = Misthalin
+}}
+
+Dorian (student) is located near the Empty Throne Room entrance at the Varrock Dig Site. He is a part of The Dig Site quest, where he asks you to find his special cup in exchange for the exam answers. He is the younger brother of Alpheus.
+
+==Archaeology research==
+Dorian is an intern archaeologist that can be recruited to join a player's research team as a part of the Archaeology skill once the player has completed The Dig Site quest and obtained the assistant qualification; he requires a restored opulent wine goblet in order to join the team.{{clear|left}}
+
+{| class="wikitable"
+! Researcher !! Image !! Location !! Cost to recruit !! Speed buff !! Cost buff !! Description
+|-
+| Dorian
+| 
+| East Varrock Dig Site
+| {{plink|Opulent wine goblet}}
+| 1%
+| 0%
+| A recent graduate with a burgeoning specialisation in cookware, containers and cutlery.
+|}
+
+==Dialogue==
+{{Hasdialogue|npc}}
+
+==Graphical updates==
+===NPCs===
+{{GU|subject=NPCs
+|{{GUL|date=9 July 2003|update=New Digsite Quest!|img=Dorian (student, 2003).png|name=Dorian}}
+|{{GUL|date=29 March 2004|update=RS2 Launched!|img=Dorian (student, 2004).png|name=Dorian}}
+|{{GUL|date=22 August 2006|update=|img=Dorian (student, 2006).png|name=Dorian}}
+|{{GUL|date=2012|update=|img=Dorian (student, 2012).png|name=Dorian}}
+|{{GUL|date=20 May 2019|update=Digsite Update & Wiki Integration|img=Dorian (student).png|name=Dorian}}
+}}
+
+===Chatheads===
+{{GU|subject=chatheads
+|{{GUL|date=29 March 2004|update=RS2 Launched!|img=Dorian (student) chathead (2004).png|name=Dorian's chathead}}
+|{{GUL|date=|update=|img=Dorian (student) chathead.png|name=Dorian's chathead}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Game Update: The New Skill Archaeology is here!|date=30 March 2020}}
+** NPC renamed from 'Student' to 'Dorian (student)'.
+
+* {{UL|type=patch|update=Patch Notes (28 May 2019)|date=28 May 2019}}
+** Patchy skin tones on a couple of NPC's in the newly reworked digsite has been fixed.
+
+* {{UL|type=update|update=Digsite Update & Wiki Integration|date=20 May 2019}}
+** Student has been graphically updated.
+
+* {{UL|type=update|update=New Digsite Quest!|date=9 July 2003}}
+** Added to game.
+}}
+
+{{The Dig Site}}
+{{Desperate Times}}
+{{Research}}
+{{Archaeology}}

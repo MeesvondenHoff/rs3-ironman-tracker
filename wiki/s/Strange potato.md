@@ -1,0 +1,56 @@
+# Strange potato
+
+Bron: https://runescape.wiki/w/Strange_potato (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37246311 · 2026-11-13
+
+{{Infobox Item
+|name = Strange potato
+|image = 
+|release = 24 November 2010
+|update = Herblore Habitat
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = No
+|actions = Drop
+|value = 4
+|alchable = No
+|destroy = Drop
+|kept = reclaimable
+|examine = Oddly seasoned and wriggling.
+|weight = 0.5
+|leagueRegion = Karamja
+|configname = strange_potato
+|id = 19950
+}}
+
+A strange potato is an ingredient of juju gumbo created by using a juju cooking potion on a baked potato. Adding it to tuna and corn finishes the gumbo, granting 50 Cooking experience. Despite the tooltip saying it heals 200 life points, the potato cannot be eaten.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|skill1 = Cooking
+|skill1lvl = 1
+|skill1boostable = 
+|skill1exp = 1
+|mat1 = Baked potato
+|mat2 = Juju cooking potion (1)
+|mat2type = potion
+|output1 = Strange potato
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list}}
+
+==Update history==
+{{UH|
+* {{UL|type=ninja|update=Patch Notes (4 April 2016)|date=4 April 2016}}
+** Juju gumbo and strange potatoes can now be noted, stored in a Beast of Burden and now use the Make-X system.
+
+* {{UL|type=update|update=Herblore Habitat|date=24 November 2010}}
+** Added to game.
+}}
+
+{{Potatoes}}

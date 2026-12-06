@@ -1,0 +1,31 @@
+# Neitiznot Faceguard
+
+Bron: https://runescape.wiki/w/Neitiznot_Faceguard (runescape.wiki, CC BY-NC-SA 3.0) · revisie 36402213 · 2024-05-10
+
+{{Infobox Merchandise
+|image = Neitiznot Faceguard.jpg
+|name = Neitiznot Faceguard
+|release = 
+|price = £8.00
+|collection = apparel
+|link = https://runescape.backstreetmerch.com/products/neitiznot-faceguard
+|sku = RUNES237
+}}
+A Neitiznot faceguard is a product that can be purchased from the official Jagex Store.
+
+==Description==
+<blockquote>
+Official Neitiznot Faceguard Mask
+
+Give yourself the jaw of a Basilisk! Fremennik Isle Quest optional.
+
+Panel is made from 2 layers of viscose material. Cotton stitched/elasticated hem with ear loops.
+
+Machine washable.
+
+17.5 x 13 cm at max width (excluding ear loops)
+
+This face covering is neither a medical device nor personal protective equipment. It should not be used in a clinical setting where the infection risk level through inhalation is high or for antimicrobial or antiviral protection or related uses for infection prevention or reduction or related uses or as a respiratory protection devise or for high risk aerosol-generating procedures. BSI makes no warranties that the face covering prevents infection or the transmission of viruses or diseases.
+
+Facemasks can be returned only and if they are unopened, unworn and sealed in original packaging. Any returns will be inspected upon arrival before a return is processed. We reserve the right to refuse a refund if there is any evidence of use or tamper to the packaging.
+</blockquote>

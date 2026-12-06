@@ -1,0 +1,45 @@
+# Frog repellent
+
+Bron: https://runescape.wiki/w/Frog_repellent (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37259593 · 2026-11-13
+
+{{Infobox Item
+|name = Frog repellent
+|image = 
+|release = 8 July 2019
+|update = Land Out of Time - The journey begins!
+|members = Yes
+|quest = No
+|restriction = surface
+|tradeable = No
+|equipable = No
+|stackable = Yes
+|disassembly = No
+|options = Activate
+|value = 1000
+|alchable = No
+|destroy = Drop
+|kept = reclaimable
+|examine = Removes 1 type of poison frog from the encounter. Lasts until the dinosaurs next go into hiding.
+|weight = 0
+|configname = dino_game_poison_remove
+|id = 48021
+}}
+
+Frog repellent is an item that removes one type of poisonous frog from a Big Game Hunter encounter when activated. It lasts until the encounter is left. It can be bought from the Hunter Mark Shop for 10 Hunter marks.
+
+It cannot be activated outside an encounter. It is possible to activate two of them during an encounter, leaving only the most effective frog remaining. Alternatively having built the tier 3 Hunter Lodge and then using one repellent will yield the same result.
+
+==Shop locations==
+{{Shop locations list|Frog repellent}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Relic Presets & February Mini Strike - This Week In RuneScape|date=10 February 2025}}
+** Frog repellent no longer causes a crash when used at specific location.
+
+* {{UL|type=update|update=Land Out of Time - The journey begins!|date=8 July 2019}}
+** Added to game.
+}}
+==Trivia==
+* Despite its examine message, it has an effect for one encounter instead of losing effect when the dinosaur hides. This makes little practical difference since the frogs cannot be interacted with once the dinosaur has fled.
+{{Big Game Hunter}}

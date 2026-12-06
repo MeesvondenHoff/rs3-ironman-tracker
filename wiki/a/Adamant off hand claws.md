@@ -1,0 +1,109 @@
+# Adamant off hand claws
+
+Bron: https://runescape.wiki/w/Adamant_off_hand_claws (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37248443 · 2026-11-13
+
+{{Variant|max+=2|msoh=true}}
+{{Infobox Item
+|name = Adamant off hand claws
+|image = 
+|release = 20 November 2012
+|update = Evolution of Combat: Now Live!
+|members = No
+|quest = No
+|tradeable = Yes
+|lendable = Yes
+|equipable = Yes
+|stackable = No
+|disassembly = Yes
+|noteable = Yes
+|options = Wield
+|value = 668
+|destroy = Drop
+|kept = reclaimable
+|exchange = gemw
+|examine = A pair of adamant off hand claws.
+|weight = 0.01
+|configname = adamant_claws_o
+|id = 45510
+}}
+
+Adamant off hand claws are a tier 40 melee off-hand weapon. They require level 40 Attack to wield.
+
+They can be made at a forge and anvil using 2 adamant bars, requiring 1,000 progress to complete, granting a total of 340 Smithing experience. They can be upgraded to adamant off hand claws + 1 with another 2 bars.
+
+==Combat stats==
+{{Infobox Bonuses
+|requirements = {{sc|attack|40}}
+|class = melee
+|slot = off-hand weapon
+|tier = 40
+|damage = 192.0
+|accuracy = 628
+|style = Slash
+|attack_range = 1
+|speed = 4
+|image = Adamant claws equipped.png
+}}
+
+==Creation==
+{{Infobox Recipe
+|members = No
+|ticks = varies
+|ticksnote = See smithing page for details.
+|tool = Hammer
+|facility = Anvil
+|skill1 = Smithing
+|skill1lvl = 40
+|skill1boostable = Yes
+|skill1exp = 340.0
+|mat1 = Adamant bar
+|mat1qty = 2
+|output1 = Adamant off hand claws
+}}
+
+===Upgrades===
+{| class="wikitable text-align-center align-left-1"
+! Item
+! Tier
+! Accuracy
+! Damage
+! Bars
+! Cumulative bars
+!Cumulative Xp
+|-
+| {{plink|Adamant off hand claws}} || 40 || 628 || 192.0 || 2 || 2
+|340
+|-
+| {{plink|Adamant off hand claws + 1}} || 41 || 648 || 196.8 || 2 || 4
+|680
+|-
+| {{plink|Adamant off hand claws + 2}} || 42 || 668 || 201.6 || 4 || 8
+|1360
+|}
+
+==Products==
+{{Uses material list}}
+
+==Shop locations==
+{{Shop locations list|Adamant off hand claws}}
+
+==Disassembly==
+{{Disassembly
+|level = 40
+|category = claw base
+}}
+
+==Transcript==
+{{Hastranscript}}
+
+==Update history==
+{{UH|
+* {{UL|update=Game Update: Mining & Smithing Changes|date=3 February 2020}}
+** Adjusted disassembly to give 4 materials per bar used in creating the item from scratch
+
+* {{UL|type=update|update=Evolution of Combat: Now Live!|date=20 November 2012}}
+** Added to game.
+}}
+
+{{Adamant equipment}}
+{{Off-hand slash weapons}}

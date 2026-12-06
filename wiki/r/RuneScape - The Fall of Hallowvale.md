@@ -1,0 +1,61 @@
+# RuneScape - The Fall of Hallowvale
+
+Bron: https://runescape.wiki/w/RuneScape_-_The_Fall_of_Hallowvale (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37059089 · 2026-06-01
+
+{{External|os=RuneScape- The Fall of Hallowvale}}
+{{RSFoH}}
+{{Otheruses|the novel|the war|Fall of Hallowvale}}
+{{Multi infobox
+|text1 = Book
+|item1 = 
+{{Infobox Published Book
+|name = RuneScape: The Fall of Hallowvale
+|image = The Fall of Hallowvale.png
+|author = Robbie MacNiven
+|date = 5 November 2024
+|publisher = Titan Books
+|cover = Mark Montague
+|cost = £9.99, $17.99
+|pages = 400
+|isbn = 9781803366050
+|preceded = The Gift of Guthix
+|succeeded = Shadows of Amascut
+}}
+|text2 = Merchandise
+|item2 = 
+{{Infobox Merchandise
+|name = RuneScape: The Fall of Hallowvale
+|image = RuneScape - The Fall of Hallowvale (Jagex Store).jpg
+|release = 5 November 2024
+|shipped = 5 November 2024
+|price = £9.99
+|collection = home and gift
+|link = https://runescapemerch.co/products/runescape-the-fall-of-hallowvale-1
+|sku = RUNES321
+}}
+}}
+RuneScape: The Fall of Hallowvale is a RuneScape novel written by Robbie MacNiven. It tells the story of vampyre ruler Lowerniel Drakan's conquest of the Icyene kingdom of Hallowvale, leading it to be corrupted into the haunted swampland of Morytania. It was released on 5 November 2024.{{CiteGeneral |url=https://titanbooks.com/71616-runescape-the-fall-of-hallowvale/ |title=RuneScape: The Fall of Hallowvale |author=Robbie MacNiven |accessdate=6 April 2024 |publisher=Titan Books |archiveurl=https://archive.ph/AgO6U|archivedate=7 April 2024}}
+
+==Plot==
+{{Cquote2|
+A thrilling epic of duty, magic and vampyres set in the Third Age that looks at why Lord Drakan invaded Hallowvale. Sure to delight RuneScape fans old and new, this stunning tale shows how and why Hallowvale was taken over.
+
+“I owe you a battle-debt,” Rhea admitted, inclining her head and making the sign of the star.
+
+“Something tells me you will have ample opportunity to return it soon enough, Wolf,” the winged warrior replied.
+
+The city of Hallowvale has stood for centuries, a realm of light safeguarded by winged protectors and the Everlight. But all that will soon change. As the millennia-spanning God Wars grind towards their brutal conclusion, the armies of darkness descend upon the shining city - vampyres, werewolves, and legions of cruel mortal warriors, led by the cunning and malicious Lord Drakan.
+
+The streets are filled with panic, but Queen Efaritay remains confident. Surely Saradomin, Lord of the Light, will save them? Their military will delay the foe until He arrives, the Queen has a secret weapon at her disposal and, if all else fails, the glow of the Everlight will stave off the blood-drinking vyre?
+
+Can the knightly warriors defending Hallowvale stand firm, or will they be undone not by the wicked efforts of their foe, but by the faltering reign of their queen, Efaritay? And why has Drakan become obsessed with claiming Hallowvale for himself?
+
+Faced with desperate choices, the queen adopts a risky strategy to turn the tide. Her choices will echo for eternity as the fate of Hallowvale teeters on the brink.|{{CiteGeneral |url=https://www.penguinrandomhouse.com/books/755749/runescape-the-fall-of-hallowvale-by-titan-books/ |title=RuneScape: The Fall of Hallowvale |author=Robbie MacNiven |accessdate=6 April 2024 |publisher=Penguin Random House |archiveurl=https://archive.ph/Ers9G|archivedate=7 April 2024}}}} 
+
+==References==
+{{Reflist}}
+
+{{The Fall of Hallowvale}}
+{{Media}}
+{{DISPLAYTITLE:RuneScape: The Fall of Hallowvale}}
+{{Restricted title|actual name begins with 'RuneScape:', putting it in the wrong namespace; displaytitle used}}

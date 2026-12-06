@@ -1,0 +1,65 @@
+# Bladed spider
+
+Bron: https://runescape.wiki/w/Bladed_spider (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37141807 · 2026-08-05
+Categorieën: Boss minions
+
+{{otheruses|def=no|the pet|Dave (pet){{!}}Dave}}
+{{Infobox Monster
+|name = Bladed spider
+|image = 
+|release = 28 July 2014
+|update = Araxxor, Twitch Integration and Lobby Update
+|members = Yes
+|options = Attack
+|race = Araxyte
+|examine = Ooh, it's mad. Fights up close in melee.
+|level = 96
+|lifepoints = 3000
+|experience = 150.0
+|aggressive = Yes
+|poisonous = No
+|max_melee = 768
+|max_ranged = 768
+|max_magic = 768
+|max_necromancy = 0
+|max_spec = 0
+|style = melee
+|primarystyle = melee
+|speed = 6
+|attack = 90
+|ranged = 90
+|magic = 90
+|necromancy = 1
+|acc_melee = 2458
+|acc_ranged = 2458
+|acc_magic = 2458
+|acc_necromancy = 0
+|armour = 850
+|defence = 50
+|weakness = Nothing
+|susceptibility = NopeNopeNope
+|aff_weakness = 55
+|aff_melee = 45
+|aff_ranged = 40
+|aff_magic = 55
+|immune_to_poison = No
+|immune_to_deflect = No
+|immune_to_stun = No
+|immune_to_drain = No
+|id = 19458
+|leagueRegion=Morytania}}
+The Bladed spider is a spider that can be spawned by Araxxor and Araxxi. It uses melee attacks, and can be a nuisance for players using ranged.
+
+Bladed spider does not count as a spider for Slayer assignments.
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Patch Notes (23 October 2017)|date=23 October 2017}}
+** The spider minions in the Araxxi fight will now die at the end of her death animation.
+
+* {{UL|type=update|update=Araxxor, Twitch Integration and Lobby Update|date=28 July 2014}}
+** Added to game.
+}}
+
+{{araxxor}}
+{{spiders}}

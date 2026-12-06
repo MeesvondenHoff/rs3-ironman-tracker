@@ -1,0 +1,79 @@
+# Elemental anima stone
+
+Bron: https://runescape.wiki/w/Elemental_anima_stone (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37262057 · 2026-11-13
+
+{{Infobox Item
+|name = Elemental anima stone
+|image = 
+|release = 7 November 2022
+|update = Garden of Kharid & DXP: LIVE Friday! - This Week In RuneScape
+|members = Yes
+|quest = No
+|tradeable = Yes
+|equipable = No
+|stackable = Yes
+|disassembly = Yes
+|actions = Use, Drop, Examine
+|value = 150
+|destroy = drop
+|alchable = Yes
+|kept = reclaimable
+|exchange = gemw
+|examine = A combined anima stone, this can be used when runecrafting to increase the number of elemental runes created.
+|weight = 0
+|configname = rune_multiplier_elemental
+|id = 54018
+}}
+
+Elemental anima stone is an item that can be used when runecrafting to grant +2 to the rune multiplier when crafting elemental runes (air, water, earth, or fire runes). One elemental anima stone is consumed for each rune essence used when runecrafting elemental runes. Powerburst of sorcery has no effect on the additional runes granted by the anima stones. No additional experience is awarded for any anima stones consumed in the process. Elemental anima stones do not benefit crafting the elemental combination runes. 
+
+Elemental anima stones may be obtained from pickpocketing Crux Eqal Knights and druids, as well as from Zemouregal's undead creatures.
+
+Elemental anima stones have no effect when crafting necrotic runes.
+
+==Runecrafting value analysis==
+Ignoring the complexities of profit analysis as a whole when Runecrafting, and evaluating these stones strictly for their +2 rune multiplier, their value can be seen in the table below. Since one is consumed for each rune essence, the value they add is twice the value of the rune you are crafting.
+
+{| class="wikitable sortable align-right-3 align-right-4"
+! colspan="2" | Rune crafted
+! GE price
+! Profit per essence
+|-
+| {{plinkt|Air rune}}
+| {{coins|{{GEP|Air rune}}}}
+| {{coins|({{GEP|Air rune}} * 2) - {{GEP|Elemental anima stone}}}}
+|-
+| {{plinkt|Water rune}}
+| {{coins|{{GEP|Water rune}}}}
+| {{coins|({{GEP|Water rune}} * 2)- {{GEP|Elemental anima stone}}}}
+|-
+| {{plinkt|Earth rune}}
+| {{coins|{{GEP|Earth rune}}}}
+| {{coins|({{GEP|Earth rune}} * 2) - {{GEP|Elemental anima stone}}}}
+|-
+| {{plinkt|Fire rune}}
+| {{coins|{{GEP|Fire rune}}}}
+| {{coins|({{GEP|Fire rune}} * 2) - {{GEP|Elemental anima stone}}}}
+|}
+
+==Drop sources==
+{{Drop sources}}
+
+==Disassembly==
+{{Disassembly
+|level = 10
+|category = default
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=Combat Beta Launch & Community Hitlist Strike - This Week In RuneScape|date=30 October 2023}}
+** Fixed a typo in the elemental anima stone tooltip.
+*** "crafing" was changed to "crafting".
+
+* {{UL|type=update|update=Garden of Kharid & DXP: LIVE Friday! - This Week In RuneScape|date=7 November 2022}}
+** Added to game.
+}}
+
+{{Garden of Kharid}}
+{{Runecrafting}}

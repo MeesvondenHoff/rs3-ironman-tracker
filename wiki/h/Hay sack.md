@@ -1,0 +1,60 @@
+# Hay sack
+
+Bron: https://runescape.wiki/w/Hay_sack (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37241076 · 2026-11-13
+
+{{External|os}}
+{{Infobox Item
+|name = Hay sack
+|image = 
+|release = 11 July 2005
+|update = Farming
+|members = Yes
+|quest = No
+|tradeable = No
+|equipable = No
+|stackable = No
+|disassembly = Yes
+|value = 1
+|destroy = Drop
+|kept = reclaimable
+|examine = A sack filled with hay.
+|weight = 0.113
+|configname = scarecrow_torso
+|id = 6057
+}}
+
+To make a hay sack, use an empty sack on a searchable hay bale or use it on any haystack present. Players may then use a bronze spear on the hay sack to create a hay sack (spear), and a watermelon to make a scarecrow.
+
+To fill the sack with hay, players can use them on hay bales in various locations: north-east of Draynor Village, north of Lumbridge, Mill Road Mill, and inside the Barbarian Outpost Agility Course. Some hay bales, such as those in the chicken pen on Falador Farm, cannot be used to make hay sacks.
+
+==Creation==
+{{Infobox Recipe
+|members = Yes
+|ticks = 1
+|facility = Hay bale, Hay bales, Haystack
+|skill1 = Farming
+|skill1lvl = 23
+|skill1boostable = 
+|skill1exp = 0
+|mat1 = Empty sack
+|output1 = Hay sack
+|output1cost = no
+}}
+
+==Products==
+{{Uses material list}}
+
+==Disassembly==
+{{Disassembly
+|level=1
+|category=default
+}}
+
+==Transcript==
+{{Hastranscript|item}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Farming|date=11 July 2005}}
+** Added to game.
+}}

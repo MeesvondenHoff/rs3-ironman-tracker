@@ -1,0 +1,37 @@
+# Legends' Guild General Store
+
+Bron: https://runescape.wiki/w/Legends'_Guild_General_Store (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37122536 · 2026-07-25
+Categorieën: Kandarin, Legends' Guild
+
+{{External|os=Legends Guild General Store.|rsc}}
+{{Infobox Shop
+|name = Legends' Guild General Store
+|imageext = Legends' Guild exterior.png
+|imageint = Legends' Guild General Store.png
+|release = 20 August 2003
+|update = New - Legends Quest!
+|members = Yes
+|location = {{floornumber|2}} of Legends' Guild
+|owner = Fionella
+|type = general
+|icon = No
+|map = {{NPC map|npcname=Fionella|npcid=932|x=2725|y=3378|plane=1}}
+|leagueRegion = Kandarin
+}}
+The Legends' Guild General Store is a general store run by Fionella. It is located on the {{floornumber|2}} of the Legends' Guild.
+
+==Stock==
+{{StoreTableHead}}
+{{StoreLine|name=Swordfish|stock=10|sell=400|buy=120}}
+{{StoreLine|name=Apple pie|stock=10|sell=140|buy=42}}
+{{StoreLine|name=Attack potion (3)|stock=10|sell=560|buy=168}}
+{{StoreLine|name=Steel arrow|stock=10|sell=46|buy=13}}
+{{StoreTableEnd}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=New - Legends Quest!|date=20 August 2003}}
+** Added to game.
+}}
+
+{{Kandarin shops}}

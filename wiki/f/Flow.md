@@ -1,0 +1,47 @@
+# Flow
+
+Bron: https://runescape.wiki/w/Flow (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37312192 · 2026-12-01
+
+{{Otheruses|the status effect|the Greater Sonic Wave status|Greater Flow|the skilling pet|Flo|the Beach NPC|Flo (The Beach)}}
+{{Infobox Buff
+|name = Flow
+|image = Flow.png
+|release = 9 May 2023
+|update = Graphical Area Updates - This Week In RuneScape
+|members = No
+|displayedon = Self
+|desc = Flow<br>- Your next {{Contrast|#3366FF|Magic ability}} costs {{Contrast|#FFFFFF|10%}} less  {{Contrast|#DEAC18|Adrenaline}}.
+|buffordebuff = Buff
+|cat = Offensive abilities
+|priority = 60
+|timer = Yes
+|stacks = No
+|configname = combatv2_buff_magic_flow_stacks
+|id = 46308
+}}
+Flow is a status effect.
+
+==Status effect info==
+{{Infobox Buff details
+|trigger = Landing a hit with Sonic Wave
+|duration = 
+* 9 seconds
+* Removed upon activating a Magic ability that costs adrenaline
+|effects = 
+* Reduces the adrenaline cost of the next Magic ability by 10%
+* If Anima Charged was active when activating Sonic wave, reduces the adrenaline cost of the next Magic ability by 35%
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Patch Notes: Part 2 - Combat Style Modernisation|date=2 March 2026}}
+** Icon updated
+** Effect: Increases your hit chance by 1% per stack → Reduces the adrenaline cost of the next Magic ability by 10%
+** If Anima Charged was active when activating Sonic wave, reduces the adrenaline cost of the next Magic ability by 35%
+
+* {{UL|type=update|update=Update:Combat Update & Thok's Smashing Buffs- This Week In RuneScape|date=4 March 2024}}
+** 'Flow' renamed to 'Greater Flow' for Greater Sonic Wave to distinguish it from the 'Flow' buff of non-greater Sonic Wave.
+
+* {{UL|type=update|update=Graphical Area Updates - This Week In RuneScape|date=9 May 2023}}
+** Added to game
+}}

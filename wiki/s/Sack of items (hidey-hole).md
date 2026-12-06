@@ -1,0 +1,76 @@
+# Sack of items (hidey-hole)
+
+Bron: https://runescape.wiki/w/Sack_of_items_(hidey-hole) (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37270981 · 2026-11-13
+
+{{Infobox Scenery
+|version1 = Unbuilt
+|version2 = Empty
+|version3 = Full
+|name1 = Sack of animal feed
+|name2 = Sack of items (hidey-hole)
+|name3 = Sack of items (hidey-hole)
+|image1 = 
+|image2 = 
+|image3 = 
+|release = 26 February 2018
+|update = Clue Scroll Overhaul - Lightning Weapons
+|members = Yes
+|quest = None
+|location = Lumbridge windmill
+|options1 = Convert to hidey-hole
+|options2 = Fill
+|options3 = Take items
+|examine = Plenty with which to feed many hungry stomachs.
+|examine3 = I hope the animals don't go hungry.
+|map = {{Object map|objectname=Sack of items|objectid=110516|x:3165,y:3302}}
+|configname1 = trail17_stash_44_lumbridge_mill_unbuilt
+|id1 = 110517
+|configname2 = trail17_stash_44_lumbridge_mill_built
+|id2 = 110518
+|configname3 = trail17_stash_44_lumbridge_mill_filled
+|id3 = 110519
+}}
+The sack of items (hidey-hole) is a hidey-hole located outside Mill lane mill near Lumbridge. Once built, it can be used to store items used for this location's emote clue.
+
+==Hidey-hole info==
+{{Infobox Hidey-hole
+|name = Sack of items
+|requirements =
+* {{Skillreq|Ranged|10}}
+{{ironmanreqs|
+* {{Skillreq|Crafting|22}} recommended
+}}
+|difficulty = Easy
+|items = 
+* {{plink|Sapphire necklace}}
+* {{plink|Polar camo legs}}
+* {{plink|Oak shortbow}}
+}}
+
+==Update history==
+{{UH|
+* {{UL|type=patch|update=TWIR: RuneScape Advent Calendar|date=30 November 2020}}
+** Creating hidey-holes will now correctly prioritise planks in the plank box.
+
+* {{UL|type=ninja|update=Weekly update 26th of November|date=26 November 2018}}
+** Can now be filled while the objects to store are being worn.
+
+* {{UL|type=patch|update=Patch Notes (3 April 2018)|date=3 April 2018}}
+** Achievement Fill Them All will no longer reset every time you remove items from hidey-hole.
+
+* {{UL|type=patch|update=Patch Notes (26 March 2018)|date=26 March 2018}}
+** Withdrawing items from hidey holes will no longer need you to have an extra inventory space more than required.
+** Changed the confirmation message to a tooltip when adding items to a hidey-hole.
+
+* {{UL|type=patch|update=Patch Notes (19 March 2018)|date=19 March 2018}}
+** Emote skip tickets are no longer consumed when completing an emote clue by using the Globetrotter outfit effect with a filled hidey-hole.
+
+* {{UL|type=patch|update=Patch Notes (5 March 2018)|date=5 March 2018}}
+** The 'Fill Them All' achievement no longer completes when building all hidey-holes without filling them.
+
+* {{UL|type=update|update=Clue Scroll Overhaul - Lightning Weapons|date=26 February 2018}}
+** Added to game.
+}}
+
+{{Hidey-holes}}
+{{Parentitle override}}

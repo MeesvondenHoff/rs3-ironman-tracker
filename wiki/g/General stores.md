@@ -1,0 +1,47 @@
+# General stores
+
+Bron: https://runescape.wiki/w/General_stores (runescape.wiki, CC BY-NC-SA 3.0) · revisie 37310024 · 2026-11-30
+Categorieën: Buildings, Shops, General stores
+
+{{External|os=General store|rsc=General Store}}
+General stores are a type of shop found throughout Gielinor. The stores are represented on the map by a  icon. General shops sell a variety of items differing from store to store.
+
+All shops that have the same features as a general store are represented by a  icon in the shop interface.
+
+==Buying and selling items==
+General stores can be used to buy and sell most tradeable items. When selling an item to the general store, the player is given 0.3 times its value, rounded down. When buying an item from the general store, the player is charged according to following:
+* Firstly, if the item has a custom general store pricing, that value is used.
+* Secondly, if the item is smithable, then 10 times the item's value is used.
+* Finally, when the above fails, the item's value is used.
+
+The general stores' stock converges towards the default stock by 1% of the number of items (with a minimum of 1 item) each minute, based on the in-game clock (not based on when you sell the items to the store).
+
+Rare items such as a Santa hat cannot be sold to a general store.
+
+==Unnoting items==
+General stores can also be used to unnote items, which particularly comes in handy to players far from a bank. To do this, sell as many of the items as you want unnoted to the shop and then buy them back. You will lose a variable amount of coins depending on the item. This does not work for all items – only ones that the shop can buy.
+
+Do note, however, that items which are sold to a general store may disappear instantly as the stock updates based on the in-game clock.
+
+==List of general stores==
+{{ShopList|General store}}
+
+==Development history==
+
+The old map icon for the general store, as of 8 May 2007, was . This was changed due to the fact that the general store didn't even sell pots of flour.
+
+In RuneScape Classic, because the Grand Exchange did not exist, general stores (particularly those in Varrock and Falador) were popular locations for trade, especially in crowded worlds such as World 1. Many players would gather at general stores in order to offload items they did not need, or in hopes of obtaining a bargain by finding an item in the store with a higher street price than the price set by the general store. Because the stores could "fill up" on items sold by players, competition for empty slots in such worlds was intense at times.
+
+The Shop Improvement update was introduced on 2 October 2007. Shop stock was split up in two parts, the main stock which contained infinite amounts of basic items, and the player stock which contained items sold by players.
+
+The update of 2 September 2009 removed the infinite stock and replaced it with the current system, whereby the amount of items each store possesses is different for each player. This also led to the increase in street prices of items such as cheese and jugs of water that were once easy to obtain in bulk. The addition of cheese wheels and milk sellers has since made cheese easier to acquire in bulk again.
+
+The update on 11 April 2012 standardised prices in the general store so that buying or selling prices do not change depending on the stock of the item in the shop.
+
+==Update history==
+{{UH|
+* {{UL|type=update|update=Newsletter 1|date=21 January 2001}}
+** Another general store opens in Al Kharid.
+}}
+
+{{Shops}}
