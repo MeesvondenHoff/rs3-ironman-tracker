@@ -18,3 +18,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Kennisbank (staat op branch kennisbank-data, ophalen met research/scripts/haal_kennisbank.sh)
+kennisbank/
