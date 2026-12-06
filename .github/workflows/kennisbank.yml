@@ -13,11 +13,6 @@ on:
         description: "Alles opnieuw ophalen (niet incrementeel)"
         type: boolean
         default: false
-  push:
-    branches: [claude/project-thread-spzer6]   # eerste run vanaf de bouwbranch
-    paths:
-      - research/scripts/build_kennisbank.py
-      - .github/workflows/kennisbank.yml
 
 permissions:
   contents: write
