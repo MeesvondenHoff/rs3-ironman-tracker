@@ -399,7 +399,7 @@ def write_report(out: str, stand: str, pages: dict | None, buckets: list | None)
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", required=True, help="map van de kennisbank (vorige stand mag er al staan)")
-    ap.add_argument("--ns", default="0", help="namespaces, komma-gescheiden (standaard 0 = artikelen)")
+    ap.add_argument("--ns", default="0,10", help="namespaces, komma-gescheiden (standaard 0 = artikelen, 10 = sjablonen; veel tabellen zoals ringvoordelen staan in sjablonen)")
     ap.add_argument("--limit-pages", type=int, help="alleen de eerste N pagina's (proefrun)")
     ap.add_argument("--buckets", help="alleen deze Bucket-tabellen, komma-gescheiden")
     ap.add_argument("--skip-pages", action="store_true")
