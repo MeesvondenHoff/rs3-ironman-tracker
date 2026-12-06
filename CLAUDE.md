@@ -35,6 +35,7 @@ Leeswijzer:
 | `research/Site-review thersguide.md`, `Site-review rs3ironman.md`, `Site-review ironman.guide.md` | Wat uit die sites is overgenomen (inhoud alleen van de RS3-sites; van ironman.guide alleen UX-ideeën, want dat is OSRS). |
 | `research/scripts/build_quest_links.py` | Bouwt `app/src/data/quest-links.json` (Quick guide-link per quest) uit een RuneMetrics-questsnapshot; zie `app/README.md`. |
 | `research/scripts/validate_route.py` | Valideert `route.json` tegen het schema en de quest-snapshot: `python -I research/scripts/validate_route.py "<pad naar RS3 Ironman>"`. |
+| `research/scripts/build_kennisbank.py`, `.github/workflows/kennisbank.yml` | Interne RS3-kennisbank: haalt elke dinsdag alle runescape.wiki-artikelen (opgeschoonde wikitekst, één bestand per pagina) en alle Bucket-tabellen (items, monsters, quests, winkels enz. als JSONL) op en zet ze als één commit op de branch `kennisbank-data`. Ophalen naar `./kennisbank/` (gitignored): `sh research/scripts/haal_kennisbank.sh`. Zie werkregel 9. |
 
 ### Repo en werken vanaf een andere computer
 
@@ -71,6 +72,7 @@ Leeswijzer:
 6. **Bij twijfel** over een regel: de RS3-wikipagina zelf lezen (`https://runescape.wiki/w/<Titel>?action=raw`, met een beschrijvende User-Agent) en de datum van de laatste update controleren.
 7. **Questbeloningen op de questpagina zelf controleren.** De verzameltabellen op de wiki (zoals "Quests for Agility experience") tellen "Additional rewards" mee zonder hun level-eis. Voorbeeld van 2026-11-03: de tabel noemde 10.000 Agility-XP voor Myths of the White Lands, maar die zit in een grot die Agility 55 vraagt; de quest zelf geeft een lamp van 500 XP. Lees dus per quest de secties Rewards en Additional rewards, en noteer beloningen met een eis als latere bonus, niet als directe opbrengst. Geldt voor subagents én voor snelle antwoorden tijdens het gamen.
 8. **Bouwwerk gaat naar een subagent** (op deze computers `bouwer-opus` voor programmeerwerk, `bouwer-sonnet`/`bouwer-haiku` alleen voor mechanisch werk); de hoofdchat verkent, beslist en controleert. Bestaan die agenttypes niet op de computer waar je zit, gebruik dan de gewone agent.
+9. **Eerst de kennisbank, dan de wiki.** Bij een vraag over een item, monster, quest, unlock, boss of strategie: haal de kennisbank op als `./kennisbank/` ontbreekt of ouder is dan een week (`sh research/scripts/haal_kennisbank.sh`), zoek dan met `grep -ril "<term>" kennisbank/wiki`, `kennisbank/index.tsv` en `kennisbank/buckets/*.jsonl`, en lees de gevonden pagina. Bij eisen, drops, getallen en alles wat na de `Stand` in `kennisbank/CHANGES.md` kan zijn veranderd: daarna nog de live wikipagina controleren (werkregel 6). De kennisbank is ruwe wikitekst; de ironman-toets (hoofdstuk 3) blijft nodig.
 
 Bronnen hoofdstuk 1: projectbestanden; Double XP.
 

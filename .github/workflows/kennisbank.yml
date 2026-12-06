@@ -1,0 +1,75 @@
+name: Kennisbank bijwerken
+
+# Haalt de RS3-wiki op (Bucket-tabellen en alle artikelen) en zet het resultaat
+# als één commit op de branch `kennisbank-data` (zonder geschiedenis, zodat de
+# repo niet elke week groeit). Zie research/scripts/build_kennisbank.py.
+
+on:
+  schedule:
+    - cron: "23 5 * * 2"   # dinsdag 05:23 UTC, de dag na de wekelijkse game-update
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Alles opnieuw ophalen (niet incrementeel)"
+        type: boolean
+        default: false
+  push:
+    branches: [claude/project-thread-spzer6]   # eerste run vanaf de bouwbranch
+    paths:
+      - research/scripts/build_kennisbank.py
+      - .github/workflows/kennisbank.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kennisbank
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vorige kennisbank ophalen
+        run: |
+          if git ls-remote --exit-code --heads origin kennisbank-data >/dev/null; then
+            git clone --quiet --depth 1 --branch kennisbank-data \
+              "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kb
+          else
+            mkdir kb && git -C kb init --quiet
+            git -C kb remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+
+      - name: Wiki ophalen
+        id: build
+        continue-on-error: true
+        run: |
+          FULL=""
+          if [ "${{ inputs.full }}" = "true" ]; then FULL="--full"; fi
+          set -o pipefail
+          python -I research/scripts/build_kennisbank.py --out kb $FULL 2>&1 | tee kb/LOG.txt
+
+      - name: Resultaat vastleggen
+        if: steps.build.outcome == 'success'
+        run: |
+          cd kb
+          git config user.name "kennisbank-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --quiet --orphan nieuw
+          git add -A
+          git commit --quiet -m "Kennisbank $(date -u +%Y-%m-%d)"
+          git push --quiet --force origin HEAD:kennisbank-data
+
+      - name: Log bewaren bij een fout
+        if: steps.build.outcome != 'success'
+        run: |
+          mkdir logrepo && cp kb/LOG.txt logrepo/ && cd logrepo
+          git init --quiet
+          git config user.name "kennisbank-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add LOG.txt && git commit --quiet -m "Kennisbank mislukt $(date -u +%Y-%m-%d)"
+          git push --quiet --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:kennisbank-log
+          exit 1
