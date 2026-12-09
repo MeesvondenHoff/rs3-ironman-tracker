@@ -105,7 +105,7 @@ Weggefilterd omdat de wikipagina ze in een minigame, boss-gevecht of tijdelijke 
 
 ## Speciale opkopers (winkels die meer betalen dan alchen of een general store)
 
-Deze NPC's kopen een item voor meer dan 40% van de itemwaarde en meer dan High Alchemy min een nature rune. Opkopers zonder quest- of achievement-eis tellen al mee in de berekeningen hierboven; die met zo'n eis niet, omdat niet bekend is of je die hebt. Prijzen die aan de GE-prijs hangen zijn een momentopname van de kennisbank.
+Deze NPC's kopen een item voor meer dan 40% van de itemwaarde en meer dan High Alchemy min een nature rune. Opkopers zonder quest- of achievement-eis tellen al mee in de berekeningen hierboven; die met zo'n eis niet, omdat niet bekend is of je die hebt. Sommige opkopers betalen een vast deel van de marktprijs; dat bedrag is een momentopname van de kennisbank.
 
 | Item | Opkoper | Plek | Prijs | anders (alch/winkel) | eis |
 |---|---|---|---|---|---|
@@ -187,50 +187,50 @@ Deze NPC's kopen een item voor meer dan 40% van de itemwaarde en meer dan High A
 
 Wiki-geldgidsen herrekend naar ironman-waarde, alleen waar je de levels voor hebt. Grondstoffen tegen winkelprijs. Is de winkelvoorraad (alle winkels samen, bouwt in 7 dagen op) te klein voor een uur, dan staat er een weekbedrag. Terugkerende methodes zijn per keer.
 
-| # | Methode | ironman | GE-waarde/u volgens wiki | eigen grondstof | questeisen |
-|---|---|---|---|---|---|
-| 1 | [Making Stone wall segments](https://runescape.wiki/w/Money_making_guide/Making_stone_wall_segments) | **448k**/u, winkelvoorraad op na 2.1 u per week | 4.22m | - | - |
-| 2 | [Picking cabbages](https://runescape.wiki/w/Money_making_guide/Picking_cabbages) | **110k**/u | 1.45m | - | - |
-| 3 | [Collecting memory shards](https://runescape.wiki/w/Money_making_guide/Collecting_memory_shards) | **85k**/u | 924k | - | - |
-| 4 | [Making wooden frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **1k** per week (winkelvoorraad op na 1 min) | 1.65m | - | - |
-| 5 | [Excavating Castra debris](https://runescape.wiki/w/Money_making_guide/Excavating_Castra_debris) | **41k**/u | 1.05m | - | - |
-| 6 | [Stealing from Vegetable Stalls](https://runescape.wiki/w/Money_making_guide/Stealing_from_vegetable_stalls) | **29k**/u | 1.39m | - | - |
-| 7 | [Excavating Venator remains](https://runescape.wiki/w/Money_making_guide/Excavating_Venator_remains) | **28k**/u | 706k | - | - |
-| 8 | [Claiming all daily area task rewards (per keer)](https://runescape.wiki/w/Money_making_guide/Claiming_all_daily_area_task_rewards) | **27k**/u | 1.18m | - | - |
-| 9 | [Excavating material cache (Third Age iron)](https://runescape.wiki/w/Money_making_guide/Excavating_material_cache_(Third_Age_iron)) | **21k**/u | 613k | - | - |
-| 10 | [Mining adamantite ore](https://runescape.wiki/w/Money_making_guide/Mining_adamantite_ore) | **20k**/u | 1.06m | - | - |
-| 11 | [Mining mithril ore](https://runescape.wiki/w/Money_making_guide/Mining_mithril_ore) | **15k**/u | 521k | - | - |
-| 12 | [Mining limestone and crafting into limestone bricks](https://runescape.wiki/w/Money_making_guide/Mining_limestone_and_crafting_into_limestone_bricks) | **5k**/u | 1.11m | - | Rag and Bone Man/Wish list |
-| 13 | [Picking potatoes](https://runescape.wiki/w/Money_making_guide/Picking_potatoes) | **3k**/u | 923k | - | - |
-| 14 | [Stealing cave goblin wire](https://runescape.wiki/w/Money_making_guide/Stealing_cave_goblin_wire) | **2k**/u | 2.30m | - | Death to the Dorgeshuun |
-| 15 | [Collecting honeycomb](https://runescape.wiki/w/Money_making_guide/Collecting_honeycomb) | **1k**/u | 3.64m | - | - |
-| 16 | [Shearing sheep](https://runescape.wiki/w/Money_making_guide/Shearing_sheep) | **1k**/u | 1.37m | - | - |
-| 17 | [Shearing sheep and spinning balls of wool](https://runescape.wiki/w/Money_making_guide/Shear_Sheep_To_Balls_Of_Wool) | **672**/u | 1.24m | - | - |
-| 18 | [Collecting limpwurt roots](https://runescape.wiki/w/Money_making_guide/Collecting_limpwurt_roots) | **580**/u | 259k | - | - |
-| 19 | [Cutting logs](https://runescape.wiki/w/Money_making_guide/Cutting_logs) | **550**/u | 419k | - | - |
-| 20 | [Picking up eggs at Fred's Farm](https://runescape.wiki/w/Money_making_guide/Picking_up_eggs_at_Fred's_Farm) | **450**/u | 202k | - | - |
+| # | Methode | per uur | eigen grondstof | questeisen |
+|---|---|---|---|---|
+| 1 | [Making Stone wall segments](https://runescape.wiki/w/Money_making_guide/Making_stone_wall_segments) | **448k**/u, winkelvoorraad op na 2.1 u per week | - | - |
+| 2 | [Picking cabbages](https://runescape.wiki/w/Money_making_guide/Picking_cabbages) | **110k**/u | - | - |
+| 3 | [Collecting memory shards](https://runescape.wiki/w/Money_making_guide/Collecting_memory_shards) | **85k**/u | - | - |
+| 4 | [Making wooden frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **1k** per week (winkelvoorraad op na 1 min) | - | - |
+| 5 | [Excavating Castra debris](https://runescape.wiki/w/Money_making_guide/Excavating_Castra_debris) | **41k**/u | - | - |
+| 6 | [Stealing from Vegetable Stalls](https://runescape.wiki/w/Money_making_guide/Stealing_from_vegetable_stalls) | **29k**/u | - | - |
+| 7 | [Excavating Venator remains](https://runescape.wiki/w/Money_making_guide/Excavating_Venator_remains) | **28k**/u | - | - |
+| 8 | [Claiming all daily area task rewards (per keer)](https://runescape.wiki/w/Money_making_guide/Claiming_all_daily_area_task_rewards) | **27k**/u | - | - |
+| 9 | [Excavating material cache (Third Age iron)](https://runescape.wiki/w/Money_making_guide/Excavating_material_cache_(Third_Age_iron)) | **21k**/u | - | - |
+| 10 | [Mining adamantite ore](https://runescape.wiki/w/Money_making_guide/Mining_adamantite_ore) | **20k**/u | - | - |
+| 11 | [Mining mithril ore](https://runescape.wiki/w/Money_making_guide/Mining_mithril_ore) | **15k**/u | - | - |
+| 12 | [Mining limestone and crafting into limestone bricks](https://runescape.wiki/w/Money_making_guide/Mining_limestone_and_crafting_into_limestone_bricks) | **5k**/u | - | Rag and Bone Man/Wish list |
+| 13 | [Picking potatoes](https://runescape.wiki/w/Money_making_guide/Picking_potatoes) | **3k**/u | - | - |
+| 14 | [Stealing cave goblin wire](https://runescape.wiki/w/Money_making_guide/Stealing_cave_goblin_wire) | **2k**/u | - | Death to the Dorgeshuun |
+| 15 | [Collecting honeycomb](https://runescape.wiki/w/Money_making_guide/Collecting_honeycomb) | **1k**/u | - | - |
+| 16 | [Shearing sheep](https://runescape.wiki/w/Money_making_guide/Shearing_sheep) | **1k**/u | - | - |
+| 17 | [Shearing sheep and spinning balls of wool](https://runescape.wiki/w/Money_making_guide/Shear_Sheep_To_Balls_Of_Wool) | **672**/u | - | - |
+| 18 | [Collecting limpwurt roots](https://runescape.wiki/w/Money_making_guide/Collecting_limpwurt_roots) | **580**/u | - | - |
+| 19 | [Cutting logs](https://runescape.wiki/w/Money_making_guide/Cutting_logs) | **550**/u | - | - |
+| 20 | [Picking up eggs at Fred's Farm](https://runescape.wiki/w/Money_making_guide/Picking_up_eggs_at_Fred's_Farm) | **450**/u | - | - |
 
 ## Skilling B: waarde toevoegen aan grondstoffen die je zelf verzamelt
 
 Hier telt de eigen grondstof tegen zijn eigen ironman-waarde: het bedrag is wat het verwerken **extra** oplevert bovenop gewoon alchen of verkopen, als je de grondstof al hebt. Het verzamelen kost apart tijd.
 
-| # | Methode | ironman | GE-waarde/u volgens wiki | eigen grondstof | questeisen |
-|---|---|---|---|---|---|
-| 1 | [Crafting earth battlestaves](https://runescape.wiki/w/Money_making_guide/Crafting_battlestaves) | **463k** per week (winkelvoorraad op na 6 min) | 1.26m | Earth orb | - |
-| 2 | [Opening muddy chests in free-to-play worlds](https://runescape.wiki/w/Money_making_guide/Opening_muddy_chests) | **3.36m**/u | 2.75m | Muddy key | - |
-| 3 | [Opening muddy chests without a Beast of Burden](https://runescape.wiki/w/Money_making_guide/Opening_muddy_chests) | **2.49m**/u | 3.14m | Muddy key | - |
-| 4 | [Making mahogany planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **1.28m**/u | 1.73m | Mahogany logs | New Foundations |
-| 5 | [Turning extra fine sand into blessed sand](https://runescape.wiki/w/Money_making_guide/Blessing_extra_fine_sand) | **336k**/u | 1.32m | Extra fine sand | - |
-| 6 | [Making acadia planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **312k**/u | 1.38m | Acadia logs | New Foundations |
-| 7 | [Stringing maple longbows](https://runescape.wiki/w/Money_making_guide/Stringing_maple_longbows) | **291k**/u | 1.03m | Maple longbow (unstrung) | - |
-| 8 | [Making maple frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **279k**/u | 2.98m | Maple logs | - |
-| 9 | [Making teak frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **266k**/u | 3.14m | Teak logs | - |
-| 10 | [Making mahogany frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **258k**/u | 3.01m | Mahogany logs | - |
-| 11 | [Making acadia frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **243k**/u | 2.94m | Acadia logs | - |
-| 12 | [Fletching arrow shafts](https://runescape.wiki/w/Money_making_guide/Fletching_arrow_shafts) | **206k**/u | 1.58m | Maple logs | - |
-| 13 | [Smithing rune arrowheads](https://runescape.wiki/w/Money_making_guide/Smithing_rune_arrowheads) | **191k**/u | 190k | Rune bar | - |
-| 14 | [Cutting jade](https://runescape.wiki/w/Money_making_guide/Cutting_jade) | **181k**/u | 3.96m | Uncut jade | - |
-| 15 | [Making oak planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **172k**/u | 152k | Oak logs | New Foundations |
+| # | Methode | per uur | eigen grondstof | questeisen |
+|---|---|---|---|---|
+| 1 | [Crafting earth battlestaves](https://runescape.wiki/w/Money_making_guide/Crafting_battlestaves) | **463k** per week (winkelvoorraad op na 6 min) | Earth orb | - |
+| 2 | [Opening muddy chests in free-to-play worlds](https://runescape.wiki/w/Money_making_guide/Opening_muddy_chests) | **3.36m**/u | Muddy key | - |
+| 3 | [Opening muddy chests without a Beast of Burden](https://runescape.wiki/w/Money_making_guide/Opening_muddy_chests) | **2.49m**/u | Muddy key | - |
+| 4 | [Making mahogany planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **1.28m**/u | Mahogany logs | New Foundations |
+| 5 | [Turning extra fine sand into blessed sand](https://runescape.wiki/w/Money_making_guide/Blessing_extra_fine_sand) | **336k**/u | Extra fine sand | - |
+| 6 | [Making acadia planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **312k**/u | Acadia logs | New Foundations |
+| 7 | [Stringing maple longbows](https://runescape.wiki/w/Money_making_guide/Stringing_maple_longbows) | **291k**/u | Maple longbow (unstrung) | - |
+| 8 | [Making maple frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **279k**/u | Maple logs | - |
+| 9 | [Making teak frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **266k**/u | Teak logs | - |
+| 10 | [Making mahogany frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **258k**/u | Mahogany logs | - |
+| 11 | [Making acadia frames (from logs) in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Constructing_frames_from_logs_at_Fort_Forinthry) | **243k**/u | Acadia logs | - |
+| 12 | [Fletching arrow shafts](https://runescape.wiki/w/Money_making_guide/Fletching_arrow_shafts) | **206k**/u | Maple logs | - |
+| 13 | [Smithing rune arrowheads](https://runescape.wiki/w/Money_making_guide/Smithing_rune_arrowheads) | **191k**/u | Rune bar | - |
+| 14 | [Cutting jade](https://runescape.wiki/w/Money_making_guide/Cutting_jade) | **181k**/u | Uncut jade | - |
+| 15 | [Making oak planks in Fort Forinthry](https://runescape.wiki/w/Money_making_guide/Making_planks_in_Fort_Forinthry) | **172k**/u | Oak logs | New Foundations |
 
 ## Bijna binnen bereik (één skill hooguit 10 levels te laag)
 

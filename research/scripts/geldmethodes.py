@@ -475,7 +475,7 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
     r += ["", "## Speciale opkopers (winkels die meer betalen dan alchen of een general store)", "",
           "Deze NPC's kopen een item voor meer dan 40% van de itemwaarde en meer dan High Alchemy min een nature rune. "
           "Opkopers zonder quest- of achievement-eis tellen al mee in de berekeningen hierboven; die met zo'n eis niet, "
-          "omdat niet bekend is of je die hebt. Prijzen die aan de GE-prijs hangen zijn een momentopname van de kennisbank.", "",
+          "omdat niet bekend is of je die hebt. Sommige opkopers betalen een vast deel van de marktprijs; dat bedrag is een momentopname van de kennisbank.", "",
           "| Item | Opkoper | Plek | Prijs | anders (alch/winkel) | eis |", "|---|---|---|---|---|---|"]
     rijen, gezien = [], set()
     for o in w.opkopers:
@@ -509,9 +509,9 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
             tempo = f"**{k(x['netto'] * uren)}** per week (winkelvoorraad op na {uren * 60:.0f} min)"
         elif uren is not None and uren < 40:
             tempo += f", winkelvoorraad op na {uren:.1f} u per week"
-        return (f"| {i} | [{naam}](https://runescape.wiki/w/{x['pagina'].replace(' ', '_')}) | {tempo} | {k(x['ge'])} | "
+        return (f"| {i} | [{naam}](https://runescape.wiki/w/{x['pagina'].replace(' ', '_')}) | {tempo} | "
                 f"{', '.join(x['zelf']) or '-'} | {', '.join(x['quests']) or '-'} |")
-    kop = ["| # | Methode | ironman | GE-waarde/u volgens wiki | eigen grondstof | questeisen |", "|---|---|---|---|---|---|"]
+    kop = ["| # | Methode | per uur | eigen grondstof | questeisen |", "|---|---|---|---|---|"]
     r += ["", "## Skilling A: zonder eigen grondstoffen (alleen winkels of niets)", "",
           "Wiki-geldgidsen herrekend naar ironman-waarde, alleen waar je de levels voor hebt. Grondstoffen tegen winkelprijs. "
           "Is de winkelvoorraad (alle winkels samen, bouwt in 7 dagen op) te klein voor een uur, dan staat er een weekbedrag. "
@@ -555,7 +555,7 @@ def data_json(cfg, w, mon, rune_uitleg, pp, sk, stand) -> dict:
             continue
         intensiteit = {"low": "afk", "moderate": "half", "high": "actief"}.get(x["intensiteit"].lower(), "half")
         rijen.append({"t": "skilling", "n": x["naam"], "w": f"https://runescape.wiki/w/{x['pagina'].replace(' ', '_')}",
-                      "eis": x["skills"], "q": x["quests"], "uur": rond(x["netto"]), "ge": rond(x["ge"]),
+                      "eis": x["skills"], "q": x["quests"], "uur": rond(x["netto"]),
                       "zelf": x["zelf"], "keer": x["terugkerend"], "int": intensiteit, "geschat": 0, "gids": True,
                       "urenWeek": round(x["uren_week"], 2) if x["uren_week"] is not None else None})
     opk = []

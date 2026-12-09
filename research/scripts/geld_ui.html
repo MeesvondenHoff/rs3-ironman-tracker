@@ -173,12 +173,12 @@ function detail(r) {
     return `Combat ${r.cb}, ${fmt(r.lp)} LP, ${fmt(r.pk)} per kill, ${k}` + (r.boss ? ', boss' : '') + (r.geschat > D.s.max_geschat_aandeel ? `<br><span class="warn">${Math.round(r.geschat*100)}% van de opbrengst is geschat</span>` : '');
   }
   if (r.t === 'pickpocket') return `${r.pp} coins per poging`;
-  let d = `Wiki-gids op GE-prijs: ${fmt(r.ge)}/u`;
+  let d = '';
   if (r.zelf?.length) d += `<br>Eigen grondstof: ${esc(r.zelf.join(', '))} (bedrag is wat verwerken extra oplevert)`;
   if (r.urenWeek != null && r.urenWeek < 1) d += `<br><span class="warn">Winkelvoorraad op na ${Math.round(r.urenWeek*60)} min: bedrag is per week</span>`;
   else if (r.urenWeek != null && r.urenWeek < 40) d += `<br><span class="warn">Winkelvoorraad op na ${r.urenWeek.toFixed(1)} u per week</span>`;
   if (r.keer) d += '<br>Bedrag is per keer, niet per uur';
-  return d;
+  return d.replace(/^<br>/, '') || 'Herrekend uit de wiki-geldgids';
 }
 function eisTekst(r) {
   const e = Object.entries(r.eis || {}).filter(([k,v]) => v > 1).map(([k,v]) => `${k} ${v}`);
