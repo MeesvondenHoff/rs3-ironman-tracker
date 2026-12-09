@@ -37,7 +37,15 @@ a{color:inherit;text-decoration-color:var(--st);text-underline-offset:3px}
 .grp button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--st);outline-offset:2px}
 input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;min-height:44px;padding:0 10px}
-#zoek{width:min(100%,340px)}
+#zoek{width:100%}
+.zk{position:relative;width:min(100%,360px)}
+.drop{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(60vh,420px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:var(--plate);border:2px solid var(--ink);border-radius:8px;box-shadow:0 10px 24px rgb(0 0 0 / .25)}
+.drop li{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:8px 10px;min-height:40px;border-radius:5px;cursor:pointer}
+.drop li[aria-selected=true],.drop li:hover{background:color-mix(in srgb,var(--st) 18%,transparent)}
+.drop li span{color:var(--mute);font-size:13px;white-space:nowrap}
+.drop li.kop{cursor:default;font-weight:600;color:var(--mute);font-size:13px;min-height:28px;padding-top:6px}
+.drop li.kop:hover{background:none}
+.snel{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;align-items:start}
 .target{background:var(--plate);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 14px}
 .tname{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
@@ -116,9 +124,9 @@ footer{color:var(--mute);font-size:14px}
     <p class="lede" id="lede">Kies een monster en een stijl. De calculator rekent met de wiki-formules voor trefkans en ability damage en speelt je Revolution-balk na.</p>
   </div>
   <div class="ctl">
-    <input id="zoek" list="mlijst" placeholder="Zoek een monster" aria-label="Monster" autocomplete="off">
-    <datalist id="mlijst"></datalist>
+    <div class="zk"><input id="zoek" role="combobox" aria-expanded="false" aria-controls="zoekDrop" placeholder="Zoek een monster of boss" aria-label="Monster" autocomplete="off"><ul class="drop" id="zoekDrop" role="listbox" hidden></ul></div>
     <div class="grp" role="group" aria-label="Stijl" id="stijl"></div>
+    <div class="snel" id="snel" aria-label="Snel kiezen"></div>
   </div>
 </div></header>
 
@@ -148,8 +156,7 @@ footer{color:var(--mute);font-size:14px}
     <h2 id="pkop">Jouw Magic</h2>
     <div class="gear" id="gear" role="group" aria-label="Uitrusting"></div>
     <div class="kies" id="kies" hidden>
-      <label for="kiesIn" id="kiesLab">Item<input id="kiesIn" list="kiesLijst" autocomplete="off" placeholder="Typ een itemnaam"></label>
-      <datalist id="kiesLijst"></datalist>
+      <label for="kiesIn" id="kiesLab">Item<span class="zk" style="width:100%"><input id="kiesIn" role="combobox" aria-expanded="false" aria-controls="kiesDrop" autocomplete="off" placeholder="Typ een itemnaam"><ul class="drop" id="kiesDrop" role="listbox" hidden></ul></span></label>
       <button type="button" class="btn l" id="kiesLeeg">Leeg</button>
       <button type="button" class="btn" id="kiesDicht">Klaar</button>
     </div>
@@ -213,21 +220,53 @@ if (!P || !P.stijlen) P = structuredClone(START);
 for (const s of ST) P.stijlen[s] = {...START.stijlen[s], ...(P.stijlen[s] || {})};
 const sInst = () => ({overhead_per_kill_s: +P.over, efficientie: P.eff / 100, max_kills_per_uur: 400});
 
-// Monsterlijst: naam + versie, uniek
-const opties = D.monsters.map(m => ({label: m[1] ? `${m[0]} (${m[1]})` : m[0], rij: m}));
-const opNaam = new Map(opties.map(o => [o.label.toLowerCase(), o]));
-document.getElementById('mlijst').innerHTML = opties.map(o => `<option value="${esc(o.label)}">${esc('combat ' + o.rij[2] + ', ' + nl(o.rij[3]) + ' LP')}</option>`).join('');
+// Eigen zoeklijst (een <datalist> toont niets in sommige viewers en apps)
+function zoeker(inp, drop, bron, kies) {
+  let rijen = [], sel = -1, getypt = false;
+  const toon = () => {
+    rijen = bron(getypt ? inp.value.trim().toLowerCase() : '');
+    sel = rijen.findIndex(r => !r.kop);
+    drop.innerHTML = rijen.length ? rijen.map((r, i) => r.kop ? `<li class="kop" role="presentation">${esc(r.kop)}</li>` : `<li role="option" data-i="${i}" aria-selected="${i === sel}">${esc(r.label)}<span>${esc(r.sub || '')}</span></li>`).join('') : '<li class="kop" role="presentation">Niets gevonden</li>';
+    drop.hidden = false; inp.setAttribute('aria-expanded', 'true');
+  };
+  const sluit = () => { drop.hidden = true; inp.setAttribute('aria-expanded', 'false'); };
+  const markeer = () => drop.querySelectorAll('[role=option]').forEach(li => { const ja = +li.dataset.i === sel; li.setAttribute('aria-selected', ja); if (ja) li.scrollIntoView({block: 'nearest'}); });
+  inp.addEventListener('focus', () => { getypt = false; inp.select(); toon(); });
+  inp.addEventListener('input', () => { getypt = true; toon(); });
+  inp.addEventListener('keydown', e => {
+    if (drop.hidden && e.key === 'ArrowDown') { toon(); return; }
+    const stap = d => { let i = sel; do { i += d; } while (rijen[i] && rijen[i].kop); if (rijen[i]) { sel = i; markeer(); } };
+    if (e.key === 'ArrowDown') { e.preventDefault(); stap(1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); stap(-1); }
+    else if (e.key === 'Enter') { e.preventDefault(); if (rijen[sel] && !rijen[sel].kop) { kies(rijen[sel]); sluit(); inp.blur(); } }
+    else if (e.key === 'Escape') sluit();
+  });
+  drop.addEventListener('mousedown', e => { const li = e.target.closest('[role=option]'); if (!li) return; e.preventDefault(); kies(rijen[+li.dataset.i]); sluit(); inp.blur(); });
+  inp.addEventListener('blur', () => setTimeout(sluit, 120));
+}
+const zoekRang = (lijst, q, naam, max = 60) => {
+  const begin = [], erin = [];
+  for (const x of lijst) { const n = naam(x).toLowerCase(); if (n.startsWith(q)) begin.push(x); else if (n.includes(q)) erin.push(x); if (begin.length >= max) break; }
+  return [...begin, ...erin].slice(0, max);
+};
+const monsterLabel = m => m[1] ? `${m[0]} (${m[1]})` : m[0];
+const monsterRij = m => ({label: monsterLabel(m), sub: `combat ${m[2]}, ${nl(m[3])} LP`, m});
+const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
+const vindt = naam => D.monsters.find(m => m[0].toLowerCase() === naam.toLowerCase());
+const bossRijen = BOSSES.map(vindt).filter(Boolean);
+const SLAYER = ["Abyssal demon", "Aberrant spectre", "Greater demon", "Black demon", "Hellhound", "Gargoyle", "Nechryael", "Ankou", "Banshee", "Desert bandit", "Lesser demon", "Hill giant", "Moss giant", "Fire giant", "Blue dragon", "Black dragon", "Iron dragon", "Steel dragon", "Kalphite worker", "Kalphite soldier", "Cockatrice", "Turoth", "Kurask", "Jelly", "Bloodveld", "Crawling hand", "Cave horror", "Mutated jadinko male", "Vyrewatch", "Dagannoth"].map(vindt).filter(Boolean);
+zoeker(document.getElementById('zoek'), document.getElementById('zoekDrop'), q => q
+  ? zoekRang(D.monsters, q, m => m[0]).map(monsterRij)
+  : [{kop: 'Bosses'}, ...bossRijen.map(monsterRij), {kop: 'Slayer en gewone monsters'}, ...SLAYER.map(monsterRij), {kop: `Typ om te zoeken in alle ${nl(D.monsters.length)} monsters`}],
+  r => { P.monster = r.m[0]; P.lp = r.m[3]; teken(); });
 const huidigMonster = () => {
   const r = D.monsters.find(m => m[0] === P.monster && m[3] === P.lp) || D.monsters.find(m => m[0] === P.monster) || D.monsters.find(m => m[0] === 'King Black Dragon');
   return S.monsterObj(r);
 };
 const zoek = document.getElementById('zoek');
-zoek.value = P.monster;
-zoek.addEventListener('change', () => {
-  const o = opNaam.get(zoek.value.trim().toLowerCase()) || opties.find(x => x.rij[0].toLowerCase() === zoek.value.trim().toLowerCase());
-  if (!o) return;
-  P.monster = o.rij[0]; P.lp = o.rij[3]; zoek.value = o.label; teken();
-});
+const SNEL = ["King Black Dragon", "Giant mole", "Kalphite Queen", "K'ril Tsutsaroth", "Abyssal demon", "Hellhound"].map(vindt).filter(Boolean);
+document.getElementById('snel').innerHTML = SNEL.map(m => `<button type="button" class="chip" data-n="${esc(m[0])}">${esc(m[0])}</button>`).join('');
+document.getElementById('snel').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const m = vindt(b.dataset.n); P.monster = m[0]; P.lp = m[3]; teken(); });
 
 const VELDEN = {
   level: s => [s === 'melee' ? 'Strength' : S.STIJLEN[s].skill, 'number', 1, 120],
@@ -300,13 +339,10 @@ document.getElementById('gear').addEventListener('click', e => {
   const k = document.getElementById('kies');
   k.hidden = !open;
   if (open) {
-    const slots = SLOTS_VAN[open] || [open], kl = KL[P.stijl];
-    const lijst = I.filter(i => slots.includes(i[1])).sort((a, b) => ((b[2] === kl) - (a[2] === kl)) || (b[3] - a[3]));
-    document.getElementById('kiesLijst').innerHTML = lijst.map(i => `<option value="${esc(i[0])}">${esc([i[3] ? 'tier ' + i[3] : '', i[2], i[1] === '2h' ? 'tweehandig' : ''].filter(Boolean).join(', '))}</option>`).join('');
     const inp = document.getElementById('kiesIn');
     inp.value = gearVan(open) || '';
     document.getElementById('kiesLab').firstChild.textContent = `Item voor ${b.querySelector('b').textContent === '' ? open : VAKKEN.find(v => v[0] === open)[1].toLowerCase()} `;
-    inp.focus();
+    setTimeout(() => inp.focus(), 0);
   }
   teken();
 });
@@ -322,7 +358,14 @@ function zetItem(naam) {
   }
   teken();
 }
-document.getElementById('kiesIn').addEventListener('change', e => { if (S.item(e.target.value)) zetItem(e.target.value); });
+const itemSub = i => [i[3] ? 'tier ' + i[3] : '', i[2] !== 'none' ? i[2] : '', i[1] === '2h' ? 'tweehandig' : '', i[1] === 'schild' ? 'schild' : '', i[5] || i[6] || i[7] || i[8] ? '+' + Math.max(i[5], i[6], i[7], i[8]) : ''].filter(Boolean).join(', ');
+zoeker(document.getElementById('kiesIn'), document.getElementById('kiesDrop'), q => {
+  if (!open) return [];
+  const slots = SLOTS_VAN[open] || [open], kl = KL[P.stijl];
+  const lijst = I.filter(i => slots.includes(i[1])).sort((a, b) => ((b[2] === kl) - (a[2] === kl)) || (b[3] - a[3]) || (Math.max(b[5], b[6], b[7], b[8]) - Math.max(a[5], a[6], a[7], a[8])));
+  const rij = i => ({label: i[0], sub: itemSub(i), i});
+  return q ? zoekRang(lijst, q, i => i[0]).map(rij) : [{kop: `Beste eerst voor ${S.STIJLEN[P.stijl].naam}; typ om te zoeken in ${nl(lijst.length)} items`}, ...lijst.slice(0, 60).map(rij)];
+}, r => zetItem(r.i[0]));
 document.getElementById('kiesLeeg').addEventListener('click', () => { zetItem(null); document.getElementById('kiesIn').value = ''; });
 document.getElementById('kiesDicht').addEventListener('click', () => { open = null; document.getElementById('kies').hidden = true; teken(); });
 
@@ -372,6 +415,7 @@ function teken(heelPaneel = true) {
   chips(r);
   tekenGear(r);
   if (!heelPaneel) velden();
+  if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
   document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
