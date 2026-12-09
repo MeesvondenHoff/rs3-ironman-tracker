@@ -415,7 +415,7 @@ def k(x: float) -> str:
     return f"{x:.0f}"
 
 
-def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
+def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str, ev=()) -> str:
     s = cfg["schattingen"]
     r = [
         "# Geldmethodes ironman (berekend)",
@@ -495,6 +495,13 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
         if not o["eis"]["haalbaar"]:
             eis += " (level te laag)"
         r.append(f"| {o['item']} | {o['winkel']} | {o['plek']} | {k(o['prijs'])} | {k(anders)} | {eis} |")
+    if ev:
+        r += ["", "## Evenementen zonder gevecht", "",
+              "Waarde per actie uit de droptabel (ironman-kansen); het aantal acties per keer is een schatting.", "",
+              "| Bron | per actie | per keer | uitleg |", "|---|---|---|---|"]
+        for e in ev:
+            r.append(f"| [{e['naam']}](https://runescape.wiki/w/{e['pagina'].replace(' ', '_')}) | {e['per_actie']:,.0f} | "
+                     f"**{k(e['per_keer'])}** ({e['acties']} acties) | {e['uitleg']} |")
     r += ["", f"## Pickpocketen (Thieving {cfg['levels']['Thieving']}, {s['pickpocket_pogingen_per_uur']} pogingen per uur geschat)", "",
           "| # | NPC | Thieving | per poging | per uur | grootste opbrengst |", "|---|---|---|---|---|---|"]
     for i, p in enumerate(pp[:15], 1):
@@ -534,7 +541,36 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
     return "\n".join(r)
 
 
-def data_json(cfg, w, mon, rune_uitleg, pp, sk, stand) -> dict:
+def evenementen(kb, cfg, w: Waarden):
+    """Bronnen zonder gevecht (bijv. scarabs in Menaphos platstampen): waarde per actie uit de droptabel,
+    aantal acties per keer is een schatting uit de config."""
+    s = cfg["schattingen"]
+    lijst = {e["bron"]: e for e in cfg.get("evenementen", [])}
+    per, bronnen = defaultdict(float), defaultdict(lambda: defaultdict(float))
+    for r in bucket(kb, "dropsline"):
+        d = json.loads(r["drop_json"])
+        bron = (d.get("Dropped from") or r.get("page_name") or "").split("#")[0]
+        if bron not in lijst:
+            continue
+        noten = " ".join(n.get("content", "") for n in d.get("Rarity Notes") or [] if isinstance(n, dict))
+        if "Non-Ironman only" in noten:
+            continue
+        p, _ = kans(d.get("Rarity"), s["zeldzaamheid_zonder_getal"])
+        item = d.get("Dropped item") or ""
+        stuk, _ = w.per_stuk(item, d.get("Drop Value"))
+        per[bron] += p * gem_aantal(d) * stuk
+        bronnen[bron][item] += p * gem_aantal(d) * stuk
+    rijen = []
+    for bron, e in lijst.items():
+        if per[bron] <= 0:
+            continue
+        rijen.append({"naam": e.get("naam", bron), "pagina": bron, "per_actie": per[bron], "acties": e["acties_per_keer"],
+                      "per_keer": per[bron] * e["acties_per_keer"], "uitleg": e.get("uitleg", ""), "eis": e.get("eisen", {}),
+                      "int": e.get("tempo", "actief"), "top": sorted(bronnen[bron].items(), key=lambda x: -x[1])[:3]})
+    return sorted(rijen, key=lambda r: -r["per_keer"])
+
+
+def data_json(cfg, w, mon, rune_uitleg, pp, sk, stand, ev=()) -> dict:
     """Compacte data voor de interface (research/scripts/geld_ui.html)."""
     s = cfg["schattingen"]
     rond = lambda x: int(round(x))
@@ -550,6 +586,11 @@ def data_json(cfg, w, mon, rune_uitleg, pp, sk, stand) -> dict:
         rijen.append({"t": "pickpocket", "n": p["naam"], "w": f"https://runescape.wiki/w/{p['naam'].replace(' ', '_')}",
                       "eis": {"Thieving": p["eis"]}, "uur": rond(p["per_uur"]), "pp": round(p["per_poging"], 1),
                       "int": "half", "geschat": 0, "gids": True, "top": [[n, round(v, 1)] for n, v in p["top"]]})
+    for e in ev:
+        rijen.append({"t": "event", "n": e["naam"], "w": f"https://runescape.wiki/w/{e['pagina'].replace(' ', '_')}",
+                      "eis": e["eis"], "uur": rond(e["per_keer"]), "pa": rond(e["per_actie"]), "acties": e["acties"],
+                      "uitleg": e["uitleg"], "keer": True, "int": e["int"], "geschat": 0, "gids": False,
+                      "top": [[n, rond(v)] for n, v in e["top"]]})
     for x in sk:
         if x["netto"] <= 0:
             continue
@@ -589,13 +630,14 @@ def main():
     mon, rune_uitleg, uitgesloten = monsters(kb, cfg, w, gidsen)
     pp = pickpocket(kb, cfg, w)
     sk = skilling(cfg, w, gidsen)
+    ev = evenementen(kb, cfg, w)
     stand = "onbekend"
     changes = kb / "CHANGES.md"
     if changes.exists():
         stand = next((l.strip() for l in changes.read_text(encoding="utf-8").splitlines() if l.startswith("Stand")), stand)
-    pathlib.Path(a.uit).write_text(rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand), encoding="utf-8")
+    pathlib.Path(a.uit).write_text(rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand, ev), encoding="utf-8")
     sjabloon = pathlib.Path(__file__).with_name("geld_ui.html").read_text(encoding="utf-8")
-    data = json.dumps(data_json(cfg, w, mon, rune_uitleg, pp, sk, stand), ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps(data_json(cfg, w, mon, rune_uitleg, pp, sk, stand, ev), ensure_ascii=False, separators=(",", ":"))
     html = sjabloon.replace("/*DATA*/null", data.replace("</", "<\\/"))
     for pad in a.html:
         pathlib.Path(pad).write_text(html, encoding="utf-8")

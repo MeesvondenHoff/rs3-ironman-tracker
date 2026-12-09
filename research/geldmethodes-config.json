@@ -103,5 +103,15 @@
   "uitsluiten": [
     "Super Cow",
     "TzekHaar-Ket-Zek"
+  ],
+  "evenementen": [
+    {
+      "bron": "Corrupted Scarab (Menaphos)",
+      "naam": "Scarabs platstampen in Menaphos",
+      "acties_per_keer": 80,
+      "tempo": "actief",
+      "eisen": {},
+      "uitleg": "Event van 5 minuten per wereld, elke 60-120 min, bij de Shifting Tombs-ingangen, de sandstone-mijn in het Worker district en bij de Sophanem Slayer Dungeon. Elke stamp kost ~1/16 van je LP; de wiki noemt 70-90 stamps per event. Coins nemen niet af per dag, alleen XP en reputatie."
+    }
   ]
 }

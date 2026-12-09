@@ -128,7 +128,7 @@ footer{color:var(--mute);font-size:14px}
 const D = /*DATA*/null;
 const fmt = v => { const a = Math.abs(v); return a >= 1e6 ? (v/1e6).toFixed(2).replace(/\.?0+$/,'') + 'm' : a >= 1e3 ? Math.round(v/1e3) + 'k' : String(Math.round(v)); };
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const SOORT = [['alles','Alles'],['monster','Monsters'],['pickpocket','Pickpocket'],['skilling','Skilling']];
+const SOORT = [['alles','Alles'],['monster','Monsters'],['pickpocket','Pickpocket'],['skilling','Skilling'],['event','Evenement']];
 const TEMPO = [['alles','Elk tempo'],['afk','AFK'],['half','Half'],['actief','Actief']];
 const TEMPO_NM = {afk:'AFK', half:'half', actief:'actief'};
 const KEY = 'geldbord-v1';
@@ -164,7 +164,7 @@ function knoppen(el, opties, sleutel) {
 }
 
 function soortTekst(r) {
-  const t = {monster:'Monster', pickpocket:'Pickpocket', skilling:'Skilling'}[r.t];
+  const t = {monster:'Monster', pickpocket:'Pickpocket', skilling:'Skilling', event:'Evenement'}[r.t];
   return `${t} <span class="tag t-${r.int}">${TEMPO_NM[r.int]}</span>`;
 }
 function detail(r) {
@@ -173,6 +173,7 @@ function detail(r) {
     return `Combat ${r.cb}, ${fmt(r.lp)} LP, ${fmt(r.pk)} per kill, ${k}` + (r.boss ? ', boss' : '') + (r.geschat > D.s.max_geschat_aandeel ? `<br><span class="warn">${Math.round(r.geschat*100)}% van de opbrengst is geschat</span>` : '');
   }
   if (r.t === 'pickpocket') return `${r.pp} coins per poging`;
+  if (r.t === 'event') return `${fmt(r.pa)} coins per stamp, ${r.acties} stamps per keer (schatting)<br>${esc(r.uitleg)}<br>Bedrag is per keer, niet per uur`;
   let d = '';
   if (r.zelf?.length) d += `<br>Eigen grondstof: ${esc(r.zelf.join(', '))} (bedrag is wat verwerken extra oplevert)`;
   if (r.urenWeek != null && r.urenWeek < 1) d += `<br><span class="warn">Winkelvoorraad op na ${Math.round(r.urenWeek*60)} min: bedrag is per week</span>`;

@@ -170,6 +170,14 @@ Deze NPC's kopen een item voor meer dan 40% van de itemwaarde en meer dan High A
 | Woven top (blue) | Agmundi Quality Clothes | Keldagrim | 253 | 0 | - |
 | Shirt (lilac) | Agmundi Quality Clothes | Keldagrim | 243 | 0 | - |
 
+## Evenementen zonder gevecht
+
+Waarde per actie uit de droptabel (ironman-kansen); het aantal acties per keer is een schatting.
+
+| Bron | per actie | per keer | uitleg |
+|---|---|---|---|
+| [Scarabs platstampen in Menaphos](https://runescape.wiki/w/Corrupted_Scarab_(Menaphos)) | 1,214 | **97k** (80 acties) | Event van 5 minuten per wereld, elke 60-120 min, bij de Shifting Tombs-ingangen, de sandstone-mijn in het Worker district en bij de Sophanem Slayer Dungeon. Elke stamp kost ~1/16 van je LP; de wiki noemt 70-90 stamps per event. Coins nemen niet af per dag, alleen XP en reputatie. |
+
 ## Pickpocketen (Thieving 81, 1300 pogingen per uur geschat)
 
 | # | NPC | Thieving | per poging | per uur | grootste opbrengst |
