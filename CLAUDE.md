@@ -34,6 +34,7 @@ Leeswijzer:
 | `research/scripts/build_route.py` | Bron van `route.json` en van de faseblokken in `Route Ons Pap.md`. |
 | `research/Site-review thersguide.md`, `Site-review rs3ironman.md`, `Site-review ironman.guide.md` | Wat uit die sites is overgenomen (inhoud alleen van de RS3-sites; van ironman.guide alleen UX-ideeën, want dat is OSRS). |
 | `research/scripts/build_quest_links.py` | Bouwt `app/src/data/quest-links.json` (Quick guide-link per quest) uit een RuneMetrics-questsnapshot; zie `app/README.md`. |
+| `research/scripts/geldmethodes.py`, `research/geldmethodes-config.json`, `research/Geldmethodes ironman.md` | Rekentool die zelf geldmethodes ontdekt uit de kennisbank (droptabellen, alch-waarden, winkelprijzen, wiki-geldgidsen), alleen met ironman-waarden (alch of winkel, geen GE). Levels en schattingen (schade per seconde, kills per uur, runekosten) staan in de config; het rapport is gegenereerd, niet met de hand bewerken. `python -I research/scripts/geldmethodes.py --kennisbank kennisbank`. |
 | `research/scripts/validate_route.py` | Valideert `route.json` tegen het schema en de quest-snapshot: `python -I research/scripts/validate_route.py "<pad naar RS3 Ironman>"`. |
 
 ### Repo en werken vanaf een andere computer
