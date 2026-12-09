@@ -19,6 +19,7 @@ const TABS = [
   ["skills", "Skills"],
   ["quests", "Quests"],
   ["pvm", "PvM"],
+  ["schade", "Schade"],
   ["geld", "Geld"],
   ["logboek", "Logboek"],
 ] as const;
@@ -279,6 +280,10 @@ export default function App() {
         )}
         {tab === "pvm" && (
           <PvmView route={route} ctx={ctx} hasData={!!data} checks={pvmChecks} toggle={togglePvm} openStep={openStep} />
+        )}
+        {tab === "schade" && (
+          // Losse pagina met eigen stijl; data gegenereerd door research/scripts/schade_data.py.
+          <iframe src="/schade.html" title="Schadecalculator" style={{ width: "100%", height: "calc(100vh - 160px)", border: 0, borderRadius: 10 }} />
         )}
         {tab === "geld" && (
           // Losse pagina met eigen stijl, gegenereerd door research/scripts/geldmethodes.py.

@@ -81,12 +81,12 @@ footer{color:var(--mute);font-size:14px}
 <header class="band"><div class="wrap top">
   <div>
     <h1 id="kop">Wat levert jouw uur op zonder Grand Exchange?</h1>
-    <p class="lede" id="lede">Elke munt hier komt uit alchen of verkopen aan een winkel. Schuif je schade per seconde om de kills per uur van monsters bij te stellen.</p>
+    <p class="lede" id="lede">Elke munt hier komt uit alchen of verkopen aan een winkel. Schuif je schade per seconde om de kills per uur van monsters bij te stellen, of laat de <a href="schade.html">schadecalculator</a> het per monster uitrekenen.</p>
   </div>
   <div class="ctl">
     <div class="grp" role="group" aria-label="Soort" id="soort"></div>
     <div class="grp" role="group" aria-label="Tempo" id="tempo"></div>
-    <div class="slide"><label for="dps">Schade per seconde</label><input id="dps" type="range" min="150" max="1500" step="25"><output id="dpsOut" for="dps"></output></div>
+    <div class="slide"><label for="dps" id="dpsLab">Schade per seconde</label><input id="dps" type="range" min="150" max="1500" step="25"><output id="dpsOut" for="dps"></output></div>
   </div>
 </div></header>
 <section class="shelf band" aria-label="Top tien als muntstapels"><div class="wrap">
@@ -100,6 +100,7 @@ footer{color:var(--mute);font-size:14px}
     <label class="chk"><input type="checkbox" id="haalbaar">Alleen met mijn levels</label>
     <label class="chk"><input type="checkbox" id="nieuw">Alleen zelf ontdekt</label>
     <label class="chk"><input type="checkbox" id="schat">Toon onzekere schattingen</label>
+    <label class="chk" id="koppelLab" hidden><input type="checkbox" id="koppel">Schade per monster uit de calculator</label>
     <label class="chk"><input type="checkbox" id="eigen">Toon verwerken van eigen grondstoffen</label>
   </div>
   <details class="lv"><summary>Mijn levels aanpassen</summary><div class="lvgrid" id="lvgrid"></div></details>
@@ -117,12 +118,15 @@ footer{color:var(--mute);font-size:14px}
   <div>
     <h2>Wat hier geschat is</h2>
     <p id="uitleg"></p>
-    <p>Kills per uur komen uit een formule: levenspunten gedeeld door je schade per seconde, plus overhead per kill. Multi-combat en Bursts zitten er niet in. Waar de wiki een eigen kills-per-uur noemt, staat dat erbij; die is meestal voor een gemaxte speler.</p>
+    <p>Kills per uur komen uit een formule: levenspunten gedeeld door je schade per seconde, plus overhead per kill. Met "Schade per monster uit de calculator" aan komt die schade uit de schadecalculator: jouw stijl, levels en uitrusting tegen de armour en zwakte van elk monster. Multi-combat en Bursts zitten er niet in. Waar de wiki een eigen kills-per-uur noemt, staat dat erbij; die is meestal voor een gemaxte speler.</p>
     <p>Drops die de wiki alleen als Common of Rare noemt, krijgen een standaardkans. Monsters die daar voor meer dan de helft op leunen, zijn verborgen tot je onzekere schattingen aanzet.</p>
     <p>Niet meegeteld: XP, Slayer-punten en de waarde van herbs, seeds, botten en charms voor je eigen skills.</p>
     <footer id="voet"></footer>
   </div>
 </div></section>
+<script src="schade-data.js" onerror="this.remove()"></script>
+<script src="schade-items.js" onerror="this.remove()"></script>
+<script src="schade.js" onerror="this.remove()"></script>
 <script>
 {
 const D = /*DATA*/null;
@@ -132,13 +136,26 @@ const SOORT = [['alles','Alles'],['monster','Monsters'],['pickpocket','Pickpocke
 const TEMPO = [['alles','Elk tempo'],['afk','AFK'],['half','Half'],['actief','Actief']];
 const TEMPO_NM = {afk:'AFK', half:'half', actief:'actief'};
 const KEY = 'geldbord-v1';
-let st = {soort:'alles', tempo:'alles', dps:D.s.schade_per_seconde, haalbaar:true, nieuw:false, schat:false, eigen:false, zoek:'', lv:{...D.levels}, toon:40};
+let st = {koppel:true, soort:'alles', tempo:'alles', dps:D.s.schade_per_seconde, haalbaar:true, nieuw:false, schat:false, eigen:false, zoek:'', lv:{...D.levels}, toon:40};
 try { const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o) st = {...st, ...o, lv:{...D.levels, ...(o.lv||{})}, toon:40}; } catch (e) {}
 const bewaar = () => { try { localStorage.setItem(KEY, JSON.stringify({...st, toon:undefined})); } catch (e) {} };
 
+// Koppeling met de schadecalculator (schade.html): die bewaart je stijl, levels en uitrusting in localStorage.
+const SC = window.SCHADE && window.SCHADE_DATA ? window.SCHADE : null;
+let profiel = null;
+const laadProfiel = () => { profiel = SC ? SC.leesProfiel() : null; };
+laadProfiel();
+const dpsVan = r => {
+  r.calc = null;
+  if (!st.koppel || !profiel) return st.dps;
+  const c = SC.dpsVoorMonster(r.n, r.lp, profiel);
+  if (!c || !(c.dps > 0)) return st.dps;
+  r.calc = c;
+  return c.dps;
+};
 const perUur = r => {
   if (r.t !== 'monster') return r.urenWeek != null && r.urenWeek < 1 ? r.uur * r.urenWeek : r.uur;
-  const s = D.s, kph = r.kphEigen ?? Math.min(3600*s.efficientie/(r.lp/st.dps + s.overhead_per_kill_s), s.max_kills_per_uur);
+  const s = D.s, kph = r.kphEigen ?? Math.min(3600*s.efficientie/(r.lp/dpsVan(r) + s.overhead_per_kill_s), s.max_kills_per_uur);
   r.kph = kph;
   return r.pk*kph - D.runesUur - r.food;
 };
@@ -169,7 +186,8 @@ function soortTekst(r) {
 }
 function detail(r) {
   if (r.t === 'monster') {
-    const k = `${Math.round(r.kph)} kills/u` + (r.kphEigen ? ' (eigen)' : '') + (r.wikiKph ? `, wiki ${r.wikiKph}` : '');
+    const k = `${Math.round(r.kph)} kills/u` + (r.kphEigen ? ' (eigen)' : '') + (r.wikiKph ? `, wiki ${r.wikiKph}` : '')
+      + (r.calc && !r.kphEigen ? ` bij ${Math.round(r.calc.dps)} schade/s (${esc(SC.STIJLEN[r.calc.stijl].naam)}, ${Math.round(r.calc.hk.h*100)}% trefkans)` : '');
     return `Combat ${r.cb}, ${fmt(r.lp)} LP, ${fmt(r.pk)} per kill, ${k}` + (r.boss ? ', boss' : '') + (r.geschat > D.s.max_geschat_aandeel ? `<br><span class="warn">${Math.round(r.geschat*100)}% van de opbrengst is geschat</span>` : '');
   }
   if (r.t === 'pickpocket') return `${r.pp} coins per poging`;
@@ -191,6 +209,8 @@ function teken() {
   knoppen(document.getElementById('soort'), SOORT, 'soort');
   knoppen(document.getElementById('tempo'), TEMPO, 'tempo');
   document.getElementById('dpsOut').textContent = st.dps;
+  const gekoppeld = st.koppel && profiel;
+  document.getElementById('dpsLab').textContent = gekoppeld ? `Schade per seconde voor monsters die de calculator niet kent (calculator: ${SC.STIJLEN[profiel.stijl].naam})` : 'Schade per seconde';
   const L = lijst(), top = L.slice(0, 10), max = top[0]?.v || 1;
   document.getElementById('stacks').innerHTML = top.length ? top.map(r => {
     const n = Math.max(1, Math.round(r.v / max * 34));
@@ -218,7 +238,10 @@ document.getElementById('lvgrid').innerHTML = lvNamen.map(k => `<label>${k}<inpu
 document.getElementById('lvgrid').oninput = e => { const k = e.target.id.slice(3); st.lv[k] = +e.target.value || 1; teken(); };
 const dps = document.getElementById('dps'); dps.value = st.dps;
 dps.oninput = () => { st.dps = +dps.value; teken(); };
-for (const id of ['haalbaar','nieuw','schat','eigen']) { const c = document.getElementById(id); c.checked = st[id]; c.onchange = () => { st[id] = c.checked; st.toon = 40; teken(); }; }
+document.getElementById('koppelLab').hidden = !SC;
+window.addEventListener('storage', e => { if (SC && e.key === SC.PROFIEL_KEY) { laadProfiel(); teken(); } });
+window.addEventListener('focus', () => { if (SC) { laadProfiel(); teken(); } });
+for (const id of ['koppel','haalbaar','nieuw','schat','eigen']) { const c = document.getElementById(id); c.checked = st[id]; c.onchange = () => { st[id] = c.checked; st.toon = 40; teken(); }; }
 const z = document.getElementById('zoek'); z.value = st.zoek; z.oninput = () => { st.zoek = z.value; st.toon = 40; teken(); };
 document.getElementById('meer').onclick = () => { st.toon += 40; teken(); };
 teken();
