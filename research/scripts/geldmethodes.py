@@ -173,8 +173,12 @@ def rune_kosten_per_uur(kb: pathlib.Path, s: dict, w: Waarden) -> tuple[float, s
             casts = s["aanvallen_per_uur"] * s["rune_kans_per_aanval"]
             uitleg = (f"{s['spreuk']}: {', '.join(delen) or 'geen runes'} = {per_cast:.0f} per cast; "
                       f"{casts:.0f} casts per uur kosten runes ({s['aanvallen_per_uur']} aanvallen x {s['rune_kans_per_aanval']:.0%})")
+            rune_kosten_per_uur.cache = (per_cast * casts, uitleg)
             return per_cast * casts, uitleg
     return 0.0, f"spreuk {s['spreuk']} niet gevonden; runekosten 0"
+
+
+rune_kosten_per_uur.cache = (0.0, "")
 
 
 def wiki_gidsen(kb: pathlib.Path) -> list[dict]:
@@ -268,7 +272,7 @@ def monsters(kb, cfg, w: Waarden, gidsen):
             continue
         if m.get("location_restriction") in UITGESLOTEN_LOCATIES:
             continue
-        if (m.get("slayer_level") or 1) > lv["Slayer"] or lp > s["max_life_points"]:
+        if lp > s["max_life_points"]:
             continue
         max_hit = max([x for x in (m.get("melee_max_hit"), m.get("magic_max_hit"), m.get("ranged_max_hit"))
                        if isinstance(x, (int, float))] or [0])
@@ -319,7 +323,7 @@ def monsters(kb, cfg, w: Waarden, gidsen):
         top = sorted(bronnen.items(), key=lambda x: -x[1])[:3]
         rijen.append({
             "naam": naam, "cb": int(cb), "lp": int(lp), "slayer": m.get("slayer_level") or 1, "max_hit": int(max_hit),
-            "per_kill": per_kill, "kph": kph, "kph_bron": kph_bron, "wiki_kph": wiki_kph.get(naam.lower()),
+            "per_kill": per_kill, "kph": kph, "aanvallen": aanvallen, "kph_bron": kph_bron, "wiki_kph": wiki_kph.get(naam.lower()),
             "bruto": bruto, "food": food, "runes": runes_uur, "netto": netto,
             "geschat_aandeel": geschat / per_kill, "top": top, "voorraad": sorted(voorraad)[:4],
             "in_gids": naam.lower() in gids_tekst, "boss": boss,
@@ -395,7 +399,7 @@ def skilling(cfg, w: Waarden, gidsen):
                 - sum(i.get("value", 0) * (i.get("qty") or 0) for i in g.get("inputs") or [])) * kph
         rijen.append({
             "naam": re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", g.get("activity") or g["_pagina"]),
-            "pagina": g["_pagina"], "categorie": cat, "netto": netto, "ge": gems, "tekort": tekort,
+            "pagina": g["_pagina"], "categorie": cat, "intensiteit": g.get("intensity") or "", "netto": netto, "ge": gems, "tekort": tekort,
             "quests": quests, "zelf": sorted(set(zelf)), "terugkerend": bool(g["_recurring"]),
             "skills": skills,
             "uren_week": acties_week / kph if acties_week is not None else None, "per_actie": per_actie,
@@ -442,6 +446,7 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
         "|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
     grens = s["max_geschat_aandeel"]
+    mon = [m for m in mon if m["slayer"] <= cfg["levels"]["Slayer"]]
     zeker = [m for m in mon if m["geschat_aandeel"] <= grens]
     onzeker = [m for m in mon if m["geschat_aandeel"] > grens]
     for i, m in enumerate(zeker[:30], 1):
@@ -529,11 +534,53 @@ def rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand: str) -> str:
     return "\n".join(r)
 
 
+def data_json(cfg, w, mon, rune_uitleg, pp, sk, stand) -> dict:
+    """Compacte data voor de interface (research/scripts/geld_ui.html)."""
+    s = cfg["schattingen"]
+    rond = lambda x: int(round(x))
+    rijen = []
+    for m in mon[:220]:
+        rijen.append({"t": "monster", "n": m["naam"], "w": f"https://runescape.wiki/w/{m['naam'].replace(' ', '_')}",
+                      "eis": {"Slayer": m["slayer"]}, "cb": m["cb"], "lp": m["lp"], "hit": m["max_hit"],
+                      "pk": rond(m["per_kill"]), "kphEigen": m["kph"] if m["kph_bron"] == "eigen" else None,
+                      "wikiKph": m["wiki_kph"], "food": rond(m["food"]), "geschat": round(m["geschat_aandeel"], 2),
+                      "boss": m["boss"], "gids": m["in_gids"], "int": "actief",
+                      "top": [[n, rond(v)] for n, v in m["top"]], "ook": m["voorraad"]})
+    for p in pp:
+        rijen.append({"t": "pickpocket", "n": p["naam"], "w": f"https://runescape.wiki/w/{p['naam'].replace(' ', '_')}",
+                      "eis": {"Thieving": p["eis"]}, "uur": rond(p["per_uur"]), "pp": round(p["per_poging"], 1),
+                      "int": "half", "geschat": 0, "gids": True, "top": [[n, round(v, 1)] for n, v in p["top"]]})
+    for x in sk:
+        if x["netto"] <= 0:
+            continue
+        intensiteit = {"low": "afk", "moderate": "half", "high": "actief"}.get(x["intensiteit"].lower(), "half")
+        rijen.append({"t": "skilling", "n": x["naam"], "w": f"https://runescape.wiki/w/{x['pagina'].replace(' ', '_')}",
+                      "eis": x["skills"], "q": x["quests"], "uur": rond(x["netto"]), "ge": rond(x["ge"]),
+                      "zelf": x["zelf"], "keer": x["terugkerend"], "int": intensiteit, "geschat": 0, "gids": True,
+                      "urenWeek": round(x["uren_week"], 2) if x["uren_week"] is not None else None})
+    opk = []
+    gezien = set()
+    for o in sorted(w.opkopers, key=lambda o: -o["prijs"]):
+        it = w.item.get(o["item"], {})
+        value, ha = it.get("value") or 0, it.get("high_alchemy_value") or 0
+        anders = max(ha - w.nature if w.alch else 0, int(value * w.fractie), 0)
+        if o["prijs"] > 0.4 * value and o["prijs"] > anders * 1.2 and o["prijs"] >= 100 and o["item"] not in gezien:
+            gezien.add(o["item"])
+            opk.append({"i": o["item"], "k": o["winkel"], "p": o["plek"], "prijs": rond(o["prijs"]), "anders": rond(anders),
+                        "eis": o["eis"]["tekst"]})
+    return {"stand": stand, "gemaakt": datetime.date.today().isoformat(), "levels": cfg["levels"],
+            "s": {k: s[k] for k in ("schade_per_seconde", "overhead_per_kill_s", "max_kills_per_uur", "efficientie",
+                                     "max_geschat_aandeel")},
+            "runesUur": rond(rune_kosten_per_uur.cache[0]), "runeUitleg": rune_uitleg, "rijen": rijen, "opkopers": opk[:60]}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kennisbank", default="kennisbank")
     ap.add_argument("--config", default="research/geldmethodes-config.json")
     ap.add_argument("--uit", default="research/Geldmethodes ironman.md")
+    ap.add_argument("--html", nargs="*", default=["research/Geldmethodes.html", "app/public/geld.html"],
+                    help="waar de interface heen moet (leeg = geen)")
     a = ap.parse_args()
     kb = pathlib.Path(a.kennisbank)
     cfg = json.loads(pathlib.Path(a.config).read_text(encoding="utf-8"))
@@ -547,6 +594,11 @@ def main():
     if changes.exists():
         stand = next((l.strip() for l in changes.read_text(encoding="utf-8").splitlines() if l.startswith("Stand")), stand)
     pathlib.Path(a.uit).write_text(rapport(cfg, w, mon, rune_uitleg, uitgesloten, pp, sk, stand), encoding="utf-8")
+    sjabloon = pathlib.Path(__file__).with_name("geld_ui.html").read_text(encoding="utf-8")
+    data = json.dumps(data_json(cfg, w, mon, rune_uitleg, pp, sk, stand), ensure_ascii=False, separators=(",", ":"))
+    html = sjabloon.replace("/*DATA*/null", data.replace("</", "<\\/"))
+    for pad in a.html:
+        pathlib.Path(pad).write_text(html, encoding="utf-8")
     print(f"{len(mon)} monsters, {len(pp)} pickpocket-NPC's, {len(sk)} skillingmethodes -> {a.uit}")
 
 

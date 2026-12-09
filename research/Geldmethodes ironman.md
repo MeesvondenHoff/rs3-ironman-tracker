@@ -30,25 +30,25 @@ Gegenereerd door `research/scripts/geldmethodes.py` op 2026-12-09, kennisbank: S
 | 9 | [Elite Sakadagami](https://runescape.wiki/w/Elite_Sakadagami) | 105 | 20000 | 1 | 11k | 51 | 541k | **324k** | 0% | Huge spiky rune salvage 3k, Relic of aminishi (rare) 2k, Relic of aminishi (common) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
 | 10 | [Lava spider](https://runescape.wiki/w/Lava_spider) | 98 | 15000 | 1 | 8k | 66 | 533k | **311k** | 0% | Laboratory relic (rare) 2k, Laboratory relic (common) 2k, Laboratory relic (uncommon) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
 | 11 | [Kalphite Queen](https://runescape.wiki/w/Kalphite_Queen) (boss) | 333 | 40000 | 1 | 18k | 27 | 494k | **281k** | 0% | Large plated rune salvage 4k, Medium spiky rune salvage 4k, Dragon 2h sword 2k | Blue charm, Ciku seed, Crimson charm, Dragon bones | **nee** |
-| 12 | [Glacyte](https://runescape.wiki/w/Glacyte) | 105 | 5000 | 1 | 3k | 156 | 478k | **273k** | 0% | Medium blunt rune salvage 2k, Coins 540, Small bladed adamant salvage 508 | Blue charm, Crimson charm, Gold charm, Green charm | ja |
-| 13 | [Mithril dragon](https://runescape.wiki/w/Mithril_dragon) | 112 | 17800 | 1 | 8k | 57 | 466k | **252k** | 0% | Large bladed rune salvage 3k, Large plated mithril salvage 2k, Chewed bones 2k | Blue charm, Chewed bones, Ciku seed, Crimson charm | ja |
-| 14 | [Cadarn ranger](https://runescape.wiki/w/Cadarn_ranger) | 122 | 10000 | 1 | 5k | 93 | 455k | **249k** | 0% | Coins 3k, Small spiky rune salvage 1k, Magic logs 110 | Attuned crystal armour seed, Attuned crystal weapon seed, Blue charm, Ciku seed | **nee** |
-| 15 | [Throwing muspah](https://runescape.wiki/w/Throwing_muspah) | 150 | 20000 | 1 | 9k | 51 | 447k | **248k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 16 | [Bladed muspah](https://runescape.wiki/w/Bladed_muspah) | 150 | 20000 | 1 | 9k | 51 | 443k | **244k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 17 | [Force muspah](https://runescape.wiki/w/Force_muspah) | 150 | 20000 | 1 | 9k | 51 | 443k | **244k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 18 | [Cadarn magus](https://runescape.wiki/w/Cadarn_magus) | 122 | 10000 | 1 | 5k | 93 | 419k | **214k** | 0% | Coins 3k, Battlestaff 720, Blood rune 232 | Attuned crystal armour seed, Attuned crystal weapon seed, Blue charm, Ciku seed | **nee** |
-| 19 | [Laboratory slime](https://runescape.wiki/w/Laboratory_slime) | 90 | 20000 | 1 | 8k | 51 | 414k | **210k** | 0% | Laboratory relic (rare) 2k, Laboratory relic (common) 2k, Laboratory relic (uncommon) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
-| 20 | [Tormented demon](https://runescape.wiki/w/Tormented_demon) | 119 | 20000 | 1 | 8k | 51 | 401k | **197k** | 0% | Medium plated rune salvage 3k, Large plated rune salvage 1k, Tiny blunt rune salvage 626 | Avantoe seed, Blue charm, Cadantine seed, Ciku seed | ja |
-| 21 | [Shadow nihil](https://runescape.wiki/w/Shadow_nihil) | 160 | 15000 | 1 | 6k | 66 | 404k | **197k** | 0% | Coins 3k, Onyx bolt tips 2k, Death rune 367 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 22 | [Steel dragon](https://runescape.wiki/w/Steel_dragon) | 100 | 10000 | 1 | 4k | 93 | 375k | **176k** | 0% | Tiny spiky rune salvage 1k, Huge plated steel salvage 828, Fire battlestaff 558 | Blue charm, Ciku seed, Crimson charm, Dragon bones | ja |
-| 23 | [Living rock patriarch](https://runescape.wiki/w/Living_rock_patriarch) (boss) | 95 | 25000 | 1 | 9k | 42 | 387k | **174k** | 0% | Blood rune 8k, Uncut diamond 480, Mud rune 300 | - | **nee** |
-| 24 | [Renegade Menaphite soldier](https://runescape.wiki/w/Renegade_Menaphite_soldier) | 101 | 30000 | 1 | 10k | 36 | 357k | **148k** | 0% | Huge spiky rune salvage 3k, Relic of aminishi (rare) 2k, Relic of aminishi (common) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
-| 25 | [Sea crocodile](https://runescape.wiki/w/Sea_crocodile) | 77 | 15500 | 1 | 5k | 64 | 347k | **136k** | 0% | Huge spiky rune salvage 3k, Relic of aminishi (rare) 750, Relic of aminishi (common) 590 | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
-| 26 | [Airut](https://runescape.wiki/w/Airut) | 122 | 16875 | 1 | 6k | 60 | 340k | **132k** | 0% | Huge plated rune salvage 2k, Large plated rune salvage 1k, Medium spiky rune salvage 1k | Airut bones, Blue charm, Ciku seed, Crimson charm | ja |
-| 27 | [Ice nihil](https://runescape.wiki/w/Ice_nihil) | 160 | 20000 | 1 | 7k | 51 | 337k | **124k** | 0% | Coins 3k, Onyx bolt tips 2k, Law rune 446 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 28 | [Smoke nihil](https://runescape.wiki/w/Smoke_nihil) | 160 | 20000 | 1 | 7k | 51 | 337k | **124k** | 0% | Coins 3k, Onyx bolt tips 2k, Law rune 446 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
-| 29 | [Revenant dragon](https://runescape.wiki/w/Revenant_dragon) | 126 | 10350 | 1 | 4k | 90 | 343k | **124k** | 0% | Ancient statuette 917, Dragon scimitar 621, Coins 542 | Bloodweed seed | **nee** |
-| 30 | [Revenant demon](https://runescape.wiki/w/Revenant_demon) | 84 | 7500 | 1 | 3k | 116 | 330k | **120k** | 0% | Ancient statuette 750, Coins 445, Medium bladed rune salvage 246 | Bloodweed seed | **nee** |
+| 12 | [Mithril dragon](https://runescape.wiki/w/Mithril_dragon) | 112 | 17800 | 1 | 8k | 57 | 466k | **252k** | 0% | Large bladed rune salvage 3k, Large plated mithril salvage 2k, Chewed bones 2k | Blue charm, Chewed bones, Ciku seed, Crimson charm | ja |
+| 13 | [Cadarn ranger](https://runescape.wiki/w/Cadarn_ranger) | 122 | 10000 | 1 | 5k | 93 | 455k | **249k** | 0% | Coins 3k, Small spiky rune salvage 1k, Magic logs 110 | Attuned crystal armour seed, Attuned crystal weapon seed, Blue charm, Ciku seed | **nee** |
+| 14 | [Throwing muspah](https://runescape.wiki/w/Throwing_muspah) | 150 | 20000 | 1 | 9k | 51 | 447k | **248k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 15 | [Bladed muspah](https://runescape.wiki/w/Bladed_muspah) | 150 | 20000 | 1 | 9k | 51 | 443k | **244k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 16 | [Force muspah](https://runescape.wiki/w/Force_muspah) | 150 | 20000 | 1 | 9k | 51 | 443k | **244k** | 0% | Large plated rune salvage 2k, Coins 2k, Medium plated rune salvage 2k | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 17 | [Cadarn magus](https://runescape.wiki/w/Cadarn_magus) | 122 | 10000 | 1 | 5k | 93 | 419k | **214k** | 0% | Coins 3k, Battlestaff 720, Blood rune 232 | Attuned crystal armour seed, Attuned crystal weapon seed, Blue charm, Ciku seed | **nee** |
+| 18 | [Laboratory slime](https://runescape.wiki/w/Laboratory_slime) | 90 | 20000 | 1 | 8k | 51 | 414k | **210k** | 0% | Laboratory relic (rare) 2k, Laboratory relic (common) 2k, Laboratory relic (uncommon) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
+| 19 | [Tormented demon](https://runescape.wiki/w/Tormented_demon) | 119 | 20000 | 1 | 8k | 51 | 401k | **197k** | 0% | Medium plated rune salvage 3k, Large plated rune salvage 1k, Tiny blunt rune salvage 626 | Avantoe seed, Blue charm, Cadantine seed, Ciku seed | ja |
+| 20 | [Shadow nihil](https://runescape.wiki/w/Shadow_nihil) | 160 | 15000 | 1 | 6k | 66 | 404k | **197k** | 0% | Coins 3k, Onyx bolt tips 2k, Death rune 367 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 21 | [Steel dragon](https://runescape.wiki/w/Steel_dragon) | 100 | 10000 | 1 | 4k | 93 | 375k | **176k** | 0% | Tiny spiky rune salvage 1k, Huge plated steel salvage 828, Fire battlestaff 558 | Blue charm, Ciku seed, Crimson charm, Dragon bones | ja |
+| 22 | [Living rock patriarch](https://runescape.wiki/w/Living_rock_patriarch) (boss) | 95 | 25000 | 1 | 9k | 42 | 387k | **174k** | 0% | Blood rune 8k, Uncut diamond 480, Mud rune 300 | - | **nee** |
+| 23 | [Renegade Menaphite soldier](https://runescape.wiki/w/Renegade_Menaphite_soldier) | 101 | 30000 | 1 | 10k | 36 | 357k | **148k** | 0% | Huge spiky rune salvage 3k, Relic of aminishi (rare) 2k, Relic of aminishi (common) 2k | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
+| 24 | [Sea crocodile](https://runescape.wiki/w/Sea_crocodile) | 77 | 15500 | 1 | 5k | 64 | 347k | **136k** | 0% | Huge spiky rune salvage 3k, Relic of aminishi (rare) 750, Relic of aminishi (common) 590 | Blue charm, Ciku seed, Dragon bones, Gold charm | **nee** |
+| 25 | [Ice nihil](https://runescape.wiki/w/Ice_nihil) | 160 | 20000 | 1 | 7k | 51 | 337k | **124k** | 0% | Coins 3k, Onyx bolt tips 2k, Law rune 446 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 26 | [Smoke nihil](https://runescape.wiki/w/Smoke_nihil) | 160 | 20000 | 1 | 7k | 51 | 337k | **124k** | 0% | Coins 3k, Onyx bolt tips 2k, Law rune 446 | Ciku seed, Dragon bones, Elder charm, Golden dragonfruit seed | **nee** |
+| 27 | [Revenant dragon](https://runescape.wiki/w/Revenant_dragon) | 126 | 10350 | 1 | 4k | 90 | 343k | **124k** | 0% | Ancient statuette 917, Dragon scimitar 621, Coins 542 | Bloodweed seed | **nee** |
+| 28 | [Revenant demon](https://runescape.wiki/w/Revenant_demon) | 84 | 7500 | 1 | 3k | 116 | 330k | **120k** | 0% | Ancient statuette 750, Coins 445, Medium bladed rune salvage 246 | Bloodweed seed | **nee** |
+| 29 | [Adamant dragon](https://runescape.wiki/w/Adamant_dragon) | 116 | 32812 | 1 | 10k | 33 | 327k | **111k** | 0% | Medium plated adamant salvage 6k, Medium bladed rune salvage 1k, Huge plated adamant salvage 752 | Blue charm, Ciku seed, Crimson charm, Dragon bones | ja |
+| 30 | [Revenant icefiend](https://runescape.wiki/w/Revenant_icefiend) | 37 | 4050 | 1 | 2k | 179 | 302k | **102k** | 0% | Ancient statuette 500, Coins 268, Seren statuette 100 | Bloodweed seed | **nee** |
 
 ## Onzeker: meer dan 40% van de opbrengst leunt op drop rates zonder getal (top 10)
 
@@ -81,7 +81,7 @@ Deze monsters kunnen goud waard zijn, maar de wiki geeft alleen 'Common' of 'Rar
 
 Weggefilterd omdat de wikipagina ze in een minigame, boss-gevecht of tijdelijke plek zet (lijst `uitsluiten_als_intro_noemt` in de config):
 
-- *Boss minions*: Anima eruption, Baby Dinosaur Skeleton, Balfrug Kreeyath, Black hand, Bladed spider, Blightbound lasher, Bolstered Glacyte, Bree, Chainwarden mage akh, Chaos Demon, Charger, Conduit of Ful …
+- *Boss minions*: Anima eruption, Baby Dinosaur Skeleton, Balfrug Kreeyath, Black hand, Bladed spider, Blightbound lasher, Bolstered Glacyte, Bree, Capsarius, Chainwarden mage akh, Chaos Demon, Charger …
 - *Castle Wars*: Jubbly bird, Skogre, Zogre
 - *Christmas*: Jeff, Kraka, Snowverload, Stag
 - *Daemonheim*: Adept deathslinger, Adept skinweaver, Adept stormbringer, Brave deathslinger, Cave slime, Cub stormbringer, Cub worldbearer, Keen deathslinger, Keen skinweaver, Keen stormbringer, Little worldbearer, Naabe skinweaver …
@@ -94,7 +94,7 @@ Weggefilterd omdat de wikipagina ze in een minigame, boss-gevecht of tijdelijke 
 - *Pest Control*: Spinner
 - *Shattered Worlds*: Treasure goebie
 - *Soul Wars*: Crawling hand
-- *TokHaar*: TzHaar-Mej, TzekHaar-Tok-Xil, Unbreakable TzekHaar-Ket
+- *TokHaar*: Ice strykewyrm, TzHaar-Mej, TzekHaar-Tok-Xil, Unbreakable TzekHaar-Ket
 - *TzekHaar Front*: Fatal TzekHaar-Yt-HurKot, Igneous TzekHaar-Hur, Igneous TzekHaar-Mej, Igneous TzekHaar-Xil, TzekHaar-Xil
 - *Uncharted Isles*: Armoured zombie, Crassian scout, Crassian warrior, Death Lotus rogue, Eastern soldier, Gu ronin, Pekin, Seasinger priestess, Tormented soul
 - *Zamorak, Lord of Chaos*: Dark wizard master

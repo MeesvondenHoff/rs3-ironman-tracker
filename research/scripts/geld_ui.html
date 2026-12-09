@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ironman muntenbord</title>
+<meta name="claude:search" content="Interactieve ranglijst van geldmethodes voor een RuneScape 3-ironman, berekend uit droptabellen, alch-waarden en winkelprijzen zonder Grand Exchange. Je filtert op soort, tempo, levels en schattingen en schuift je schade per seconde om kills per uur bij te stellen. De beste methodes staan als stapels munten op een ijzeren plank, met daaronder een tabel en een lijst speciale opkopers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool with a game's insider detail: a money table for an ironman, no Grand Exchange
+   IDEA the RS coin pile that grows with the amount, standing on a riveted iron shelf (ironman = iron)
+   PICTURE the top ten methods under the current filters as coin stacks, height = coins per hour
+   COLOUR brushed steel ground, iron ink, coin gold, red for active play, blue for AFK
+   TYPE Big Shoulders Display (stamped iron lettering) + Barlow
+   LAYOUT finding + controls across the top, shelf full width, ranked table, special buyers; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#dfe3e6,#15191d);--plate:light-dark(#eef1f3,#1e2328);--ink:light-dark(#14181b,#e6e9eb);--mute:light-dark(#4f5a63,#9aa5ae);--iron:light-dark(#56616b,#3a434b);--rule:light-dark(#bcc4ca,#2e363d);--gold:#e2a516;--gold-hi:#f8d76c;--gold-lo:#9b6806;--act:light-dark(#b52f27,#f0675c);--afk:light-dark(#2b67a6,#7fb2e6);--half:light-dark(#6d5b9e,#b3a2e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num,.big{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h2{font-size:32px;line-height:1.05;margin:0 0 6px;font-weight:800}
+p{margin:0 0 10px;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);font-size:17px}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 40px;align-items:end}
+.ctl{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.grp{display:flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--plate);border:1px solid var(--rule);border-radius:8px}
+.grp button{font:600 15px Barlow,sans-serif;color:var(--ink);background:none;border:0;border-radius:5px;min-height:40px;padding:0 12px;cursor:pointer}
+.grp button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grp button:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.grp button[aria-pressed=true]:hover{background:var(--ink)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+label.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:500;cursor:pointer}
+label.chk input{width:20px;height:20px;accent-color:var(--gold)}
+.slide{display:grid;grid-template-columns:auto minmax(120px,1fr) auto;gap:12px;align-items:center;width:100%}
+.slide input{accent-color:var(--gold);height:44px}
+.slide output{font:800 24px "Big Shoulders Display",sans-serif;white-space:nowrap}
+input[type=search],input[type=number]{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--rule);border-radius:6px;min-height:44px;padding:0 12px}
+input[type=search]{width:min(100%,280px)}
+.shelf{background:linear-gradient(var(--plate),color-mix(in srgb,var(--plate) 70%,var(--bg)));border-block:1px solid var(--rule)}
+.stacks{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:10px;align-items:end;min-height:300px;padding-top:8px}
+.col{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit}
+.col .big{font-size:22px;font-weight:800;white-space:nowrap}
+.pile{display:flex;flex-direction:column-reverse;align-items:center;width:100%;padding-bottom:2px}
+.coin{width:min(64px,90%);height:12px;margin-top:-6px;border-radius:50%;background:radial-gradient(ellipse at 40% 30%,var(--gold-hi),var(--gold) 55%,var(--gold-lo));box-shadow:0 3px 0 var(--gold-lo),inset 0 -1px 0 rgb(0 0 0 / .2)}
+.pile .coin:nth-child(odd){translate:2px 0}.pile .coin:nth-child(3n){translate:-2px 0}
+.iron{height:16px;border-radius:2px;background:linear-gradient(#77828c,var(--iron) 40%,#2a3036);box-shadow:0 6px 0 rgb(0 0 0 / .18);background-image:radial-gradient(circle,#a6b0b8 2px,transparent 2.5px),linear-gradient(#77828c,var(--iron) 40%,#2a3036);background-size:60px 16px,auto;background-position:30px 50%,0 0;background-repeat:repeat-x,no-repeat}
+.col .nm{font-size:14px;line-height:1.25;text-align:center;font-weight:600;min-height:3.75em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 7px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.t-actief{color:var(--act)}.t-afk{color:var(--afk)}.t-half{color:var(--half)}
+.empty{grid-column:1/-1;align-self:center;text-align:center;color:var(--mute)}
+.sum{display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--mute);margin-top:14px}
+.sum b{color:var(--ink)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{white-space:nowrap;font-weight:600;text-align:left;color:var(--mute);font-size:14px;padding:8px;border-bottom:2px solid var(--ink)}
+td{padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.r,th.r{text-align:right}
+td.num{font-size:22px;font-weight:800;white-space:nowrap}
+.sub{color:var(--mute);font-size:14px}
+.warn{color:var(--act);font-size:14px}
+details.lv{margin-top:8px}
+details.lv summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.lvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.lvgrid label{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px}
+.lvgrid input{width:76px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.stacks{grid-template-columns:repeat(5,minmax(0,1fr))}.stacks .col:nth-child(n+6){display:none}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left;font:400 14px Barlow,sans-serif}.stack td.first{display:block;text-align:left}.stack td.first::before{content:none}.stacks{min-height:260px}.col .big{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){.intro .pile .coin{animation:drop .35s ease-out backwards}@keyframes drop{from{transform:translateY(-14px);opacity:0}}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap top">
+  <div>
+    <h1 id="kop">Wat levert jouw uur op zonder Grand Exchange?</h1>
+    <p class="lede" id="lede">Elke munt hier komt uit alchen of verkopen aan een winkel. Schuif je schade per seconde om de kills per uur van monsters bij te stellen.</p>
+  </div>
+  <div class="ctl">
+    <div class="grp" role="group" aria-label="Soort" id="soort"></div>
+    <div class="grp" role="group" aria-label="Tempo" id="tempo"></div>
+    <div class="slide"><label for="dps">Schade per seconde</label><input id="dps" type="range" min="150" max="1500" step="25"><output id="dpsOut" for="dps"></output></div>
+  </div>
+</div></header>
+<section class="shelf band" aria-label="Top tien als muntstapels"><div class="wrap">
+  <div class="stacks intro" id="stacks"></div>
+  <div class="iron" aria-hidden="true"></div>
+  <div class="sum" id="sum"></div>
+</div></section>
+<main class="band"><div class="wrap">
+  <div class="ctl" style="margin-bottom:12px">
+    <input type="search" id="zoek" placeholder="Zoek monster, item of methode" aria-label="Zoeken">
+    <label class="chk"><input type="checkbox" id="haalbaar">Alleen met mijn levels</label>
+    <label class="chk"><input type="checkbox" id="nieuw">Alleen zelf ontdekt</label>
+    <label class="chk"><input type="checkbox" id="schat">Toon onzekere schattingen</label>
+    <label class="chk"><input type="checkbox" id="eigen">Toon verwerken van eigen grondstoffen</label>
+  </div>
+  <details class="lv"><summary>Mijn levels aanpassen</summary><div class="lvgrid" id="lvgrid"></div></details>
+  <h2 style="margin-top:20px">Ranglijst</h2>
+  <p class="sub" id="telling"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Methode</th><th>Soort</th><th class="r">Per uur</th><th>Eis</th><th>Grootste opbrengst</th></tr></thead><tbody id="tb"></tbody></table></div>
+  <p><button type="button" id="meer" class="grp" style="padding:0 16px;min-height:44px;font:600 15px Barlow,sans-serif;color:var(--ink);cursor:pointer">Toon meer</button></p>
+</div></main>
+<section class="band" style="border-top:1px solid var(--rule)"><div class="wrap two">
+  <div>
+    <h2>Opkopers die meer betalen dan alchen</h2>
+    <p class="sub">NPC's die een item duurder inkopen dan High Alchemy min een nature rune of een general store. Een eis zoals een achievement is niet gecontroleerd.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Opkoper</th><th class="r">Prijs</th><th class="r">Anders</th><th>Eis</th></tr></thead><tbody id="opk"></tbody></table></div>
+  </div>
+  <div>
+    <h2>Wat hier geschat is</h2>
+    <p id="uitleg"></p>
+    <p>Kills per uur komen uit een formule: levenspunten gedeeld door je schade per seconde, plus overhead per kill. Multi-combat en Bursts zitten er niet in. Waar de wiki een eigen kills-per-uur noemt, staat dat erbij; die is meestal voor een gemaxte speler.</p>
+    <p>Drops die de wiki alleen als Common of Rare noemt, krijgen een standaardkans. Monsters die daar voor meer dan de helft op leunen, zijn verborgen tot je onzekere schattingen aanzet.</p>
+    <p>Niet meegeteld: XP, Slayer-punten en de waarde van herbs, seeds, botten en charms voor je eigen skills.</p>
+    <footer id="voet"></footer>
+  </div>
+</div></section>
+<script>
+{
+const D = /*DATA*/null;
+const fmt = v => { const a = Math.abs(v); return a >= 1e6 ? (v/1e6).toFixed(2).replace(/\.?0+$/,'') + 'm' : a >= 1e3 ? Math.round(v/1e3) + 'k' : String(Math.round(v)); };
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SOORT = [['alles','Alles'],['monster','Monsters'],['pickpocket','Pickpocket'],['skilling','Skilling']];
+const TEMPO = [['alles','Elk tempo'],['afk','AFK'],['half','Half'],['actief','Actief']];
+const TEMPO_NM = {afk:'AFK', half:'half', actief:'actief'};
+const KEY = 'geldbord-v1';
+let st = {soort:'alles', tempo:'alles', dps:D.s.schade_per_seconde, haalbaar:true, nieuw:false, schat:false, eigen:false, zoek:'', lv:{...D.levels}, toon:40};
+try { const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o) st = {...st, ...o, lv:{...D.levels, ...(o.lv||{})}, toon:40}; } catch (e) {}
+const bewaar = () => { try { localStorage.setItem(KEY, JSON.stringify({...st, toon:undefined})); } catch (e) {} };
+
+const perUur = r => {
+  if (r.t !== 'monster') return r.urenWeek != null && r.urenWeek < 1 ? r.uur * r.urenWeek : r.uur;
+  const s = D.s, kph = r.kphEigen ?? Math.min(3600*s.efficientie/(r.lp/st.dps + s.overhead_per_kill_s), s.max_kills_per_uur);
+  r.kph = kph;
+  return r.pk*kph - D.runesUur - r.food;
+};
+const mist = r => Object.entries(r.eis || {}).filter(([k,v]) => (st.lv[k] ?? 99) < v).map(([k,v]) => k + ' ' + v);
+
+function lijst() {
+  const q = st.zoek.trim().toLowerCase();
+  return D.rijen.map(r0 => { const r = {...r0}; r.v = perUur(r); r.mist = mist(r); return r; })
+    .filter(r => st.soort === 'alles' || r.t === st.soort)
+    .filter(r => st.tempo === 'alles' || r.int === st.tempo)
+    .filter(r => !st.haalbaar || !r.mist.length)
+    .filter(r => !st.nieuw || !r.gids)
+    .filter(r => st.schat || r.geschat <= D.s.max_geschat_aandeel)
+    .filter(r => st.eigen || !(r.zelf && r.zelf.length))
+    .filter(r => !q || (r.n + ' ' + (r.top||[]).map(t => t[0]).join(' ')).toLowerCase().includes(q))
+    .filter(r => r.v > 0)
+    .sort((a,b) => b.v - a.v);
+}
+
+function knoppen(el, opties, sleutel) {
+  el.innerHTML = opties.map(([id,nm]) => `<button type="button" data-id="${id}" aria-pressed="${st[sleutel]===id}">${nm}</button>`).join('');
+  el.onclick = e => { const b = e.target.closest('button'); if (!b) return; st[sleutel] = b.dataset.id; st.toon = 40; teken(); };
+}
+
+function soortTekst(r) {
+  const t = {monster:'Monster', pickpocket:'Pickpocket', skilling:'Skilling'}[r.t];
+  return `${t} <span class="tag t-${r.int}">${TEMPO_NM[r.int]}</span>`;
+}
+function detail(r) {
+  if (r.t === 'monster') {
+    const k = `${Math.round(r.kph)} kills/u` + (r.kphEigen ? ' (eigen)' : '') + (r.wikiKph ? `, wiki ${r.wikiKph}` : '');
+    return `Combat ${r.cb}, ${fmt(r.lp)} LP, ${fmt(r.pk)} per kill, ${k}` + (r.boss ? ', boss' : '') + (r.geschat > D.s.max_geschat_aandeel ? `<br><span class="warn">${Math.round(r.geschat*100)}% van de opbrengst is geschat</span>` : '');
+  }
+  if (r.t === 'pickpocket') return `${r.pp} coins per poging`;
+  let d = `Wiki-gids op GE-prijs: ${fmt(r.ge)}/u`;
+  if (r.zelf?.length) d += `<br>Eigen grondstof: ${esc(r.zelf.join(', '))} (bedrag is wat verwerken extra oplevert)`;
+  if (r.urenWeek != null && r.urenWeek < 1) d += `<br><span class="warn">Winkelvoorraad op na ${Math.round(r.urenWeek*60)} min: bedrag is per week</span>`;
+  else if (r.urenWeek != null && r.urenWeek < 40) d += `<br><span class="warn">Winkelvoorraad op na ${r.urenWeek.toFixed(1)} u per week</span>`;
+  if (r.keer) d += '<br>Bedrag is per keer, niet per uur';
+  return d;
+}
+function eisTekst(r) {
+  const e = Object.entries(r.eis || {}).filter(([k,v]) => v > 1).map(([k,v]) => `${k} ${v}`);
+  const q = (r.q || []).map(esc);
+  const t = [...e, ...q].join(', ') || 'geen';
+  return r.mist.length ? `${t}<br><span class="warn">mist ${esc(r.mist.join(', '))}</span>` : t;
+}
+
+function teken() {
+  knoppen(document.getElementById('soort'), SOORT, 'soort');
+  knoppen(document.getElementById('tempo'), TEMPO, 'tempo');
+  document.getElementById('dpsOut').textContent = st.dps;
+  const L = lijst(), top = L.slice(0, 10), max = top[0]?.v || 1;
+  document.getElementById('stacks').innerHTML = top.length ? top.map(r => {
+    const n = Math.max(1, Math.round(r.v / max * 34));
+    return `<a class="col" href="${esc(r.w)}" title="${esc(r.n)}"><span class="big">${fmt(r.v)}</span><span class="pile">${'<span class="coin"></span>'.repeat(n)}</span><span class="nm">${esc(r.n)}</span></a>`;
+  }).join('') : '<p class="empty">Niets past bij deze filters. Zet "Alleen met mijn levels" uit of kies een ander tempo.</p>';
+  const best = L[0];
+  document.getElementById('kop').textContent = best ? `${best.n} levert het meest op: ${fmt(best.v)} per uur` : 'Geen methode past bij deze filters';
+  document.getElementById('sum').innerHTML = `<span><b>${L.length}</b> methodes</span><span>Runes bij monsters: <b>${fmt(D.runesUur)}</b> per uur</span><span>Stapel = munten per uur, hoogste = ${fmt(max)}</span>`;
+  document.getElementById('telling').textContent = `${Math.min(st.toon, L.length)} van ${L.length}, gesorteerd op munten per uur.`;
+  document.getElementById('tb').innerHTML = L.slice(0, st.toon).map(r => `<tr>
+    <td class="first"><a href="${esc(r.w)}"><b>${esc(r.n)}</b></a>${r.gids ? '' : ' <span class="tag" style="color:var(--gold-lo)">zelf ontdekt</span>'}<div class="sub">${detail(r)}</div></td>
+    <td data-l="Soort">${soortTekst(r)}</td>
+    <td data-l="Per uur" class="r num">${fmt(r.v)}</td>
+    <td data-l="Eis">${eisTekst(r)}</td>
+    <td data-l="Opbrengst" class="sub">${(r.top||[]).map(t => esc(t[0]) + ' ' + fmt(t[1])).join(', ') || '-'}</td></tr>`).join('');
+  document.getElementById('meer').hidden = st.toon >= L.length;
+  bewaar();
+}
+
+document.getElementById('opk').innerHTML = D.opkopers.slice(0, 20).map(o => `<tr><td class="first"><b>${esc(o.i)}</b></td><td data-l="Opkoper">${esc(o.k)}<div class="sub">${esc(o.p)}</div></td><td data-l="Prijs" class="r num">${fmt(o.prijs)}</td><td data-l="Anders" class="r">${fmt(o.anders)}</td><td data-l="Eis" class="sub">${esc(o.eis) || '-'}</td></tr>`).join('');
+document.getElementById('uitleg').textContent = `Runekosten bij monsters: ${D.runeUitleg}. Overhead ${D.s.overhead_per_kill_s} s per kill, ${Math.round(D.s.efficientie*100)}% van het uur vechten, hooguit ${D.s.max_kills_per_uur} kills per uur.`;
+document.getElementById('voet').textContent = `Berekend op ${D.gemaakt} uit de kennisbank (${D.stand}). Levels: hiscores van 9 december 2026.`;
+const lvNamen = [...new Set(D.rijen.flatMap(r => Object.keys(r.eis || {})))].filter(k => k in D.levels).sort();
+document.getElementById('lvgrid').innerHTML = lvNamen.map(k => `<label>${k}<input type="number" min="1" max="120" id="lv-${k}" value="${st.lv[k]}"></label>`).join('');
+document.getElementById('lvgrid').oninput = e => { const k = e.target.id.slice(3); st.lv[k] = +e.target.value || 1; teken(); };
+const dps = document.getElementById('dps'); dps.value = st.dps;
+dps.oninput = () => { st.dps = +dps.value; teken(); };
+for (const id of ['haalbaar','nieuw','schat','eigen']) { const c = document.getElementById(id); c.checked = st[id]; c.onchange = () => { st[id] = c.checked; st.toon = 40; teken(); }; }
+const z = document.getElementById('zoek'); z.value = st.zoek; z.oninput = () => { st.zoek = z.value; st.toon = 40; teken(); };
+document.getElementById('meer').onclick = () => { st.toon += 40; teken(); };
+teken();
+setTimeout(() => document.getElementById('stacks').classList.remove('intro'), 900);
+}
+</script>
+</body>
+</html>
