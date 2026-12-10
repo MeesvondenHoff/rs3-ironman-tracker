@@ -51,6 +51,7 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 24px;align-items:stretch}
 .target,.panel{position:relative;overflow:hidden;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5)}
 .target{padding:18px 18px 14px}
+.target.lair{background:linear-gradient(90deg,rgb(17 13 9 / .92) 0,rgb(17 13 9 / .72) 55%,rgb(17 13 9 / .35) 100%),linear-gradient(0deg,rgb(17 13 9 / .85),transparent 55%),var(--lair) center/cover no-repeat,var(--plate)}
 .target>*:not(.bossbg){position:relative}
 .bossbg{position:absolute;right:-30px;top:-10px;height:340px;width:auto;max-width:65%;object-fit:contain;opacity:.32;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);filter:saturate(.9)}
 .tname{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
@@ -385,7 +386,8 @@ const wapenGear = () => { const g = P.stijlen[P.stijl].gear || {}; return !!(g.m
 const gearVan = vak => { const g = P.stijlen[P.stijl].gear || {}; return vak === 'mh' ? (g['2h'] || g.mh) : g[vak]; };
 // Itemplaatje van de wiki (laadt alleen waar de wiki bereikbaar is); anders blijft het vaksilhouet staan.
 // Itemiconen en bossplaatjes van de wiki, als spritesheets in iconen/ (research/scripts/haal_iconen.py).
-let IKON = null;
+let IKON = null, LAIRS = {};
+fetch('iconen/lairs.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { LAIRS = j; teken(); } }).catch(() => {});
 fetch('iconen/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { IKON = j; teken(); } }).catch(() => {});
 const icoon = naam => {
   const v = IKON && IKON.items[naam]; if (!v) return '';
@@ -585,6 +587,8 @@ function teken(heelPaneel = true) {
   if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
   if (bf) { if (bb.getAttribute('src') !== 'iconen/' + bf) bb.src = 'iconen/' + bf; bb.hidden = false; } else bb.hidden = true;
+  const tk = document.querySelector('.target'), lr = LAIRS[m.naam];
+  tk.classList.toggle('lair', !!lr); tk.style.setProperty('--lair', lr ? `url("iconen/${lr}")` : 'none');
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
   document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
