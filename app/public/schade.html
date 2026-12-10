@@ -65,6 +65,11 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .figs small{color:var(--mute);font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
 .lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
+.vlijst{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
+.vlijst li{display:flex;gap:8px;align-items:center}
+.vlijst li span{display:flex;flex-direction:column}
+.vlijst small{color:var(--mute);font-size:13px}
+.vrow{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:8px}
 .lo h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
 .losave{display:flex;gap:8px}.losave input{flex:1}
 .lotab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
@@ -193,6 +198,9 @@ footer{color:var(--mute);font-size:14px}
     <div class="lo">
       <h3>Loadouts</h3>
       <div class="losave"><input id="loNaam" placeholder="Naam, bijv. KBD magic" aria-label="Naam van de loadout" maxlength="40"><button type="button" class="btn" id="loZet">Opslaan</button></div>
+      <div class="vrow"><button type="button" class="btn l" id="loVoorstel">Stel de beste loadout voor (binnen je levels)</button>
+      <label class="pf"><input type="checkbox" id="loHaal" checked> alleen te kopen of zelf te maken</label></div>
+      <p class="sub" id="loVtxt" style="margin:8px 0 0" hidden></p>
       <div id="loLijst"></div>
     </div>
     <details class="hand" id="hand"><summary>Levels en handmatige waarden</summary>
@@ -456,13 +464,71 @@ function tekenLoadouts(m) {
   el.innerHTML = `<div class="scroll"><table class="lotab"><thead><tr><th>Loadout</th><th class="r">Schade/s</th><th class="r">Trefkans</th><th class="r">Op jou/kill</th><th></th></tr></thead><tbody>${rijen.map(r => `<tr class="${r.q.dps === best && best > 0 ? 'best' : ''}">
     <td><span class="lnaam"><span class="dot" style="background:var(--${r.l.stijl})"></span>${esc(r.l.naam)}</span></td>
     <td class="r d">${nl(r.q.dps)}</td><td class="r">${nl(r.q.hk.h * 100)}%</td><td class="r">${r.perKill != null ? nl(r.perKill) : '-'}</td>
-    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
+    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-over="${r.i}" title="Overschrijf met je huidige gear">Overschrijf</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
 }
+// ---- Voorstel: beste gear binnen je levels (tier <= level is de draageis in RS3), slot voor slot op schade ----
+const NIET_MEE = /\((Dominion Tower|Dungeoneering|Deathmatch|Crucible|historical|broken|class \d|Stealing Creation|Castle Wars|uncharged)\)|^(Corrupt|C\. )|\b(PvP|Bandos godsword \(e\))\b/i;
+const STIJL_LEVEL = {magic: 'Magic', melee: 'Attack', ranged: 'Ranged', necro: 'Necromancy'};
+function magDragen(it, st) {
+  const Lv = D.levels, def = Lv.Defence || 1, kl = it[2], t = it[3];
+  if (NIET_MEE.test(it[0])) return false;
+  const bron = it[10] || '';
+  if (bron === 'x' || (document.getElementById('loHaal').checked ? !['k', 'm'].includes(bron) : false)) return false;
+  if (['mh', 'oh', '2h'].includes(it[1])) return kl === KL[st] && t <= (Lv[STIJL_LEVEL[st]] || 1);
+  if (it[1] === 'ammo') return st === 'ranged' && kl === 'ranged' && t <= (Lv.Ranged || 1);
+  if (['head', 'torso', 'legs', 'hands', 'feet', 'schild'].includes(it[1])) {
+    if (kl === 'hybrid' || kl === 'none') return t <= def;
+    return kl === KL[st] && t <= Math.min(def, Lv[STIJL_LEVEL[st]] || 1);
+  }
+  return t <= def || t === 0; // cape, amulet, ring
+}
+function voorstel(st, m) {
+  const basis = structuredClone(P.stijlen[st]); basis.gear = {};
+  const kand = vak => I.filter(i => (SLOTS_VAN[vak] || [vak]).includes(i[1]) && magDragen(i, st));
+  const score = g => { const q = S.bereken(st, {...basis, gear: g}, m); return q.dps; };
+  const bonus = i => (i[[0, 0, 0, 0, 0, 5, 6, 7, 8][{melee: 5, ranged: 6, magic: 7, necro: 8}[st]]] || 0);
+  const kort = (lijst, n) => lijst.sort((a, b) => (b[3] - a[3]) || (bonus(b) - bonus(a)) || (b[9] - a[9])).slice(0, n);
+  let g = {};
+  // Wapens: beste tweehander tegen beste main-hand met (of zonder) off-hand.
+  const h2 = kort(kand('mh').filter(i => i[1] === '2h'), 15), mh = kort(kand('mh').filter(i => i[1] === 'mh'), 15);
+  let best = {dps: 0, g: {}};
+  for (const w of h2) { const t = {'2h': w[0]}; const d = score(t); if (d > best.dps) best = {dps: d, g: t}; }
+  for (const w of mh) {
+    let t = {mh: w[0]}, d = score(t); if (d > best.dps) best = {dps: d, g: t};
+    for (const o of kort(kand('oh'), 12)) { const t2 = {mh: w[0], oh: o[0]}; const d2 = score(t2); if (d2 > best.dps) best = {dps: d2, g: t2}; }
+  }
+  g = best.g;
+  for (const vak of (st === 'ranged' ? ['ammo'] : []).concat(['head', 'torso', 'legs', 'hands', 'feet', 'back', 'neck', 'ring'])) {
+    let top = best.dps, keuze = null;
+    for (const i of kort(kand(vak), 25)) { const d = score({...g, [vak]: i[0]}); if (d > top + 0.01 || (keuze === null && d >= top && i[9] > 0)) { top = Math.max(top, d); keuze = i[0]; } }
+    if (keuze) { g[vak] = keuze; best.dps = top; }
+  }
+  return {g, dps: best.dps};
+}
+document.getElementById('loVoorstel').addEventListener('click', () => {
+  const m = huidigMonster(), st = P.stijl, b = document.getElementById('loVoorstel');
+  b.disabled = true; b.textContent = 'Bezig met rekenen…';
+  setTimeout(() => {
+    const v = voorstel(st, m);
+    const inst = {...structuredClone(P.stijlen[st]), gear: v.g}, naam = `Voorstel ${S.STIJLEN[st].naam}`;
+    P.loadouts = P.loadouts || [];
+    const i = P.loadouts.findIndex(l => l.naam === naam), nieuw = {naam, stijl: st, inst};
+    if (i >= 0) P.loadouts[i] = nieuw; else P.loadouts.push(nieuw);
+    const t = document.getElementById('loVtxt'); t.hidden = false;
+    const haal = document.getElementById('loHaal').checked;
+    t.innerHTML = `<b>${esc(naam)}</b> tegen ${esc(m.naam)}, ${nl(v.dps)} schade/s${haal ? ', alleen wat je kunt kopen of zelf maken' : ', inclusief drops'}:` +
+      `<ul class="vlijst">${Object.values(v.g).map(n => { const it = S.item(n); return `<li>${icoon(n)}<span><b>${esc(n)}</b><small>${esc((it && it[11]) || 'bron onbekend: zie de wiki')}</small></span></li>`; }).join('')}</ul>` +
+      `Level-eisen: tier tot je level (Defence ${D.levels.Defence}, ${STIJL_LEVEL[st]} ${D.levels[STIJL_LEVEL[st]]}). Quest-eisen en wat je al hebt check je zelf. Klik Laden om hem te dragen.`;
+    b.disabled = false; b.textContent = 'Stel de beste loadout voor (binnen je levels)';
+    teken();
+  }, 30);
+});
 document.getElementById('loZet').addEventListener('click', () => {
   const inp = document.getElementById('loNaam');
   const naam = inp.value.trim() || `${S.STIJLEN[P.stijl].naam} ${(P.loadouts || []).length + 1}`;
-  P.loadouts = (P.loadouts || []).filter(l => l.naam !== naam);
-  P.loadouts.push({naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])});
+  P.loadouts = P.loadouts || [];
+  const nieuw = {naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])}, i = P.loadouts.findIndex(l => l.naam === naam);
+  if (i >= 0) P.loadouts[i] = nieuw; else P.loadouts.push(nieuw);
   inp.value = ''; teken();
 });
 document.getElementById('loNaam').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('loZet').click(); } });
@@ -470,6 +536,7 @@ document.getElementById('loLijst').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.laad != null) { const l = P.loadouts[+b.dataset.laad]; P.stijl = l.stijl; P.stijlen[l.stijl] = structuredClone(l.inst); open = null; document.getElementById('kies').hidden = true; }
   if (b.dataset.weg != null) P.loadouts.splice(+b.dataset.weg, 1);
+  if (b.dataset.over != null) { const l = P.loadouts[+b.dataset.over]; P.loadouts[+b.dataset.over] = {naam: l.naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])}; b.closest('tr').dataset.flits = '1'; }
   teken();
 });
 

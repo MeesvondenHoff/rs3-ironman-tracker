@@ -166,6 +166,83 @@ SLOTS = {"head": "head", "torso": "torso", "legs": "legs", "hands": "hands", "fe
          "2h weapon": "2h", "ammo": "ammo"}
 
 
+GEEN_IRON_VALUTA = {"RuneCoins", "Oddments", "Loyalty points", "Bonds", "Coins (Solomon's)"}
+
+
+def bronnen(kb: pathlib.Path, levels: dict) -> dict:
+    """Waar een ironman een item vandaan haalt: [code, tekst]. Code k = winkel, m = zelf te maken binnen je levels,
+    x = te maken maar boven je levels, d = alleen als drop. Eerste passende bron wint in die volgorde."""
+    winkel, maak, drop = {}, {}, {}
+    for r in bucket(kb, "storeline"):
+        if r.get("is_historical"):
+            continue
+        val = [v for v in (r.get("store_currency") or []) if isinstance(v, str)]
+        if not val or any(v in GEEN_IRON_VALUTA for v in val):
+            continue
+        winkel.setdefault(r.get("sold_item") or "", f"winkel: {r.get('page_name')} ({', '.join(val)})")
+    for r in bucket(kb, "recipe"):
+        try:
+            j = json.loads(r.get("production_json") or "{}")
+        except ValueError:
+            continue
+        eisen = [(s.get("name"), int(getal(s.get("level")) or 1)) for s in j.get("skills") or [] if isinstance(s, dict)]
+        te_hoog = [f"{n} {lv}" for n, lv in eisen if n in levels and lv > levels[n]]
+        quest = re.sub(r"\[\[(?:[^]|]*\|)?([^]]*)\]\]", r"\1", j.get("quest") or "")
+        tekst = "maken: " + (", ".join(f"{n} {lv}" for n, lv in eisen) or "zonder skill") + (f" (quest {quest})" if quest else "")
+        mats = [m.get("name") or m.get("page") for m in j.get("materials") or [] if isinstance(m, dict)]
+        for o in j.get("outputs") or []:
+            naam = o.get("name") or o.get("page")
+            maak.setdefault(naam, []).append(("x" if te_hoog else "m", tekst, mats))
+    cb = {r.get("page_name"): int(getal(r.get("combat_level")) or 0) for r in bucket(kb, "infobox_monster")}
+    for r in bucket(kb, "dropsline"):
+        try:
+            j = json.loads(r.get("drop_json") or "{}")
+        except ValueError:
+            continue
+        naam, bron = j.get("Dropped item") or r.get("item_name"), j.get("Dropped from") or r.get("page_name")
+        if bron not in cb:
+            continue
+        c = cb[bron] or 9999
+        oud = drop.get(naam)
+        if not oud or c < oud[0]:
+            lv = f"combat {c}, " if c < 9999 else ""
+            drop[naam] = (c, f"drop: {bron} ({lv}{j.get('Rarity', '?')})")
+    uit: dict = {}
+    bezig: set = set()
+
+    def los(naam, diepte=0):
+        """Bron van een item; een recept telt alleen als 'maken' als al zijn materialen ook te kopen of te maken zijn."""
+        if naam in uit:
+            return uit[naam]
+        if naam in winkel:
+            uit[naam] = ["k", winkel[naam]]
+            return uit[naam]
+        if naam in bezig or diepte > 6:
+            return ["k", ""]  # kringloop: niet blokkeren
+        bezig.add(naam)
+        beste = None
+        for code, tekst, mats in maak.get(naam, []):
+            if code == "x":
+                beste = beste or ["x", tekst]
+                continue
+            sub = [(mat, los(mat, diepte + 1)) for mat in mats if mat in winkel or mat in maak or mat in drop]
+            vast = [f"{mat} ({b[1]})" for mat, b in sub if b[0] in ("d", "x")]
+            if not vast:
+                beste = ["m", tekst]
+                break
+            if not beste or beste[0] == "x":
+                beste = ["d", f"{tekst}, met {vast[0]}"]
+        bezig.discard(naam)
+        if not beste or (beste[0] != "m" and naam in drop):
+            beste = ["d", drop[naam][1]] if naam in drop else beste
+        uit[naam] = beste or ["", ""]
+        return uit[naam]
+
+    for naam in set(winkel) | set(maak) | set(drop):
+        los(naam)
+    return uit
+
+
 def items(kb: pathlib.Path) -> list:
     """Draagbare items met tier, klasse, bonus en armour (infobox_bonuses), voor het gearscherm."""
     per_naam: dict[str, list] = {}
@@ -239,9 +316,13 @@ def main():
         "// Gegenereerd door research/scripts/schade_data.py uit de kennisbank. Niet met de hand bewerken.\n"
         f"window.SCHADE_DATA = {tekst};\n", encoding="utf-8")
     lijst = items(kb)
+    br = bronnen(kb, cfg["levels"])
+    for rij in lijst:
+        basis = re.sub(r" \(\d+\)$", "", rij[0])
+        rij.extend(br.get(rij[0]) or br.get(basis) or ["", ""])
     pathlib.Path(a.uit).with_name("schade-items.js").write_text(
         "// Gegenereerd door research/scripts/schade_data.py uit de kennisbank (infobox_bonuses). Niet met de hand bewerken.\n"
-        "// [naam, slot, klasse, tier, aanvalsstijl, strength, ranged, magic, necromancy, armour]\n"
+        "// [naam, slot, klasse, tier, aanvalsstijl, strength, ranged, magic, necromancy, armour, bron (k winkel, m maken, x maken boven je levels, d drop), brontekst]\n"
         f"window.SCHADE_ITEMS = {json.dumps(lijst, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf-8")
     print(f"schade-items.js: {len(lijst)} items")
     il = iconen_lijst(kb, lijst)
