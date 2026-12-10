@@ -7,23 +7,24 @@
 <meta name="claude:search" content="Schadecalculator voor RuneScape 3: kies een monster en een vechtstijl en zie je schade per seconde, trefkans en kills per uur, berekend met de wiki-formules voor accuracy, armour, affinity en ability damage en een nagebootste Revolution-balk. Grote schade-output (per seconde, per minuut, per ability); daaronder een vergelijking van Magic, Melee, Ranged en Necromancy en de volledige rekensom. Ook wel DPS-calculator of kill-tijdcalculator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Cinzel:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE work tool with a game's insider detail: how hard an ironman hits a chosen monster
-   IDEA damage output first: one big number per second in the style's colour
-   PICTURE the output figure under the target name, detail figures below
-   COLOUR brushed steel ground (same family as the coin board), iron ink, life-bar green and red, one style colour
-   TYPE Big Shoulders Display (stamped iron lettering) + Barlow
-   LAYOUT finding + monster + style across the top; life bar left with inputs right; style comparison; the worked sum; phone stacks */
-:root{color-scheme:light dark;--bg:light-dark(#dfe3e6,#15191d);--plate:light-dark(#eef1f3,#1e2328);--ink:light-dark(#14181b,#e6e9eb);--mute:light-dark(#4f5a63,#9aa5ae);--rule:light-dark(#bcc4ca,#2e363d);--iron:light-dark(#56616b,#3a434b);--lp:#3fae2a;--lp-hi:#7fe05c;--lp-lo:#a5170f;--gold:#e2a516;--magic:light-dark(#2563c9,#6fa6ff);--melee:light-dark(#c2410c,#ff8a4c);--ranged:light-dark(#15803d,#5fd38a);--necro:light-dark(#7e3fbf,#c08cff);--st:var(--magic)}
+/* VOICE an in-game interface for a returning ironman: how hard he hits, how hard he gets hit
+   IDEA the RS3 worn-equipment and combat windows: stone-and-bronze frames, gold titles, item icons in slots
+   PICTURE the big damage number over the chosen boss, his art fading in from the right edge of the window
+   COLOUR night stone ground, bronze frames, parchment text, RS gold titles, one style colour per combat style
+   TYPE Cinzel (carved titles) + Big Shoulders Display (numbers) + Barlow
+   LAYOUT finding + monster + style across the top; combat window left with equipment window right; comparison; the worked sum */
+:root{color-scheme:dark;--bg:#110e0a;--plate:#231c14;--plate2:#2e251a;--ink:#ecdfbf;--mute:#ab9b78;--rule:#4b3c28;--iron:#6e5838;--edge:#8a7046;--lp:#3fae2a;--lp-hi:#7fe05c;--lp-lo:#a5170f;--gold:#f3c24f;--magic:#77acff;--melee:#ff8b50;--ranged:#63d98f;--necro:#c793ff;--st:var(--magic)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,.num,.big{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
-h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.01em;margin:0 0 8px;text-wrap:balance;font-weight:800}
-h2{font-size:32px;line-height:1.05;margin:0 0 6px;font-weight:800}
+body{background:radial-gradient(1200px 600px at 80% -10%,#2b2216 0,transparent 60%),repeating-linear-gradient(135deg,rgb(255 255 255 / .012) 0 2px,transparent 2px 7px),var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;color:var(--gold);text-shadow:0 2px 0 #000}
+.num,.big{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h2{font-size:26px;line-height:1.05;margin:0 0 6px;font-weight:800}
 p{margin:0 0 10px;max-width:68ch}
 a{color:inherit;text-decoration-color:var(--st);text-underline-offset:3px}
 .band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
@@ -31,16 +32,16 @@ a{color:inherit;text-decoration-color:var(--st);text-underline-offset:3px}
 .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
 .lede{color:var(--mute)}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.grp{display:inline-flex;border:2px solid var(--ink);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.grp{display:inline-flex;border:2px solid var(--edge);box-shadow:0 2px 0 #000;border-radius:8px;overflow:hidden;flex-wrap:wrap}
 .grp button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
-.grp button+button{border-left:2px solid var(--ink)}
-.grp button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.grp button{background:linear-gradient(#3a2f21,#251d14)!important}.grp button+button{border-left:2px solid var(--rule)}
+.grp button[aria-pressed=true]{background:linear-gradient(#f6d27a,#c8912c)!important;color:#1a1208}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--st);outline-offset:2px}
 input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;min-height:44px;padding:0 10px}
 #zoek{width:100%}
 .zk{position:relative;width:min(100%,360px)}
-.drop{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(60vh,420px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:var(--plate);border:2px solid var(--ink);border-radius:8px;box-shadow:0 10px 24px rgb(0 0 0 / .25)}
-.drop li{display:flex;justify-content:space-between;gap:10px;align-items:baseline;padding:8px 10px;min-height:40px;border-radius:5px;cursor:pointer}
+.drop{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(60vh,420px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:#1b150f;border:2px solid var(--edge);border-radius:8px;box-shadow:0 10px 24px rgb(0 0 0 / .25)}
+.drop li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;min-height:40px;border-radius:5px;cursor:pointer}
 .drop li[aria-selected=true],.drop li:hover{background:color-mix(in srgb,var(--st) 18%,transparent)}
 .drop li span{color:var(--mute);font-size:13px;white-space:nowrap}
 .drop li.kop{cursor:default;font-weight:600;color:var(--mute);font-size:13px;min-height:28px;padding-top:6px}
@@ -48,37 +49,54 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .snel{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-areas:"t g" "v g";gap:20px 28px;align-items:start}
 .links{display:contents}.target{grid-area:t}.panel{grid-area:g}.vgl{grid-area:v}
-.target{background:var(--plate);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 14px}
+.target,.panel{position:relative;overflow:hidden;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5)}
+.target{padding:18px 18px 14px}
+.target>*:not(.bossbg){position:relative}
+.bossbg{position:absolute;right:-30px;top:-10px;height:340px;width:auto;max-width:65%;object-fit:contain;opacity:.32;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);filter:saturate(.9)}
 .tname{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
-.tname b{font:800 26px "Big Shoulders Display",Impact,sans-serif}
+.tname b{font:800 26px Cinzel,Georgia,serif;color:var(--gold);text-shadow:0 2px 0 #000}
 .tname span{color:var(--mute);font-size:15px}
 .hoofd{display:flex;flex-direction:column;margin-top:14px}
-.hoofd .num{font-size:clamp(56px,8vw,96px);font-weight:800;line-height:.95;color:var(--st);white-space:nowrap}
+.hoofd .num{font-size:clamp(56px,8vw,96px);font-weight:800;line-height:.95;color:var(--st);white-space:nowrap;text-shadow:0 3px 0 #000,0 0 24px color-mix(in srgb,var(--st) 35%,transparent)}
 .hoofd small{color:var(--mute);font-size:15px}
-.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;border-top:2px solid var(--ink);padding-top:12px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;border-top:2px solid var(--edge);padding-top:12px}
 .figs div{display:flex;flex-direction:column}
 .figs .num{font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;white-space:nowrap}
 .figs small{color:var(--mute);font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
+.lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
+.lo h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
+.losave{display:flex;gap:8px}.losave input{flex:1}
+.lotab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.lotab th{color:var(--mute);font-weight:500;text-align:left;padding:4px 6px;border-bottom:1px solid var(--rule)}
+.lotab td{padding:6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.lotab td.r,.lotab th.r{text-align:right;white-space:nowrap}
+.lotab tr.best td.d{color:var(--gold);font-weight:700}
+.lotab .lnaam{display:flex;gap:6px;align-items:center}
+.lotab button{font:600 13px Barlow,sans-serif;min-height:34px;min-width:34px;padding:0 8px;border-radius:4px;border:1px solid var(--edge);background:linear-gradient(#3a2f21,#251d14);color:var(--ink);cursor:pointer}
+.lotab .dot{width:10px;height:10px;border-radius:50%;flex:none}
 .inkom{margin-top:18px;padding-top:12px;border-top:2px dashed var(--rule)}
 .ikop{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:baseline}
-.ikop b{font:800 22px "Big Shoulders Display",Impact,sans-serif}
+.ikop b{font:800 20px Cinzel,Georgia,serif;color:var(--gold)}
 .pf{display:flex;gap:6px;align-items:center;font-size:15px;color:var(--mute);min-height:40px}
 .inkom .figs{border-top:0;margin-top:6px;padding-top:0}
 .inkom .num{color:var(--melee);font-size:clamp(26px,3vw,36px)!important}
-.panel{background:var(--plate);border:1px solid var(--rule);border-radius:10px;padding:16px}
+.panel{padding:16px}
 .panel h2{font-size:26px}
 .form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 14px}
 .form label{display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--mute)}
 .form label.vol{grid-column:1/-1}
 .form input,.form select{width:100%}
 .gear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:480px;margin:6px 0 12px}
-.slot{min-height:96px;align-items:center;text-align:center;border-radius:8px;border:2px solid var(--iron);background:linear-gradient(color-mix(in srgb,var(--iron) 30%,var(--plate)),var(--plate));color:var(--ink);font:500 14px/1.2 Barlow,sans-serif;padding:8px 6px;gap:5px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;box-shadow:inset 0 2px 0 rgb(255 255 255 / .12),inset 0 -3px 0 rgb(0 0 0 / .18)}
+.slot{min-height:96px;align-items:center;text-align:center;border-radius:4px;border:2px solid #4a3b27;background:linear-gradient(#2c241a,#1b150f);color:var(--ink);font:500 14px/1.2 Barlow,sans-serif;padding:8px 6px;gap:5px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;box-shadow:inset 0 0 0 1px #0d0a06,inset 0 2px 0 1px rgb(255 220 150 / .07)}
+.slot:hover{border-color:var(--edge)}
 .slot small{color:var(--mute);font-size:12px}
-.ico{position:relative;width:40px;height:40px;display:grid;place-items:center;border-radius:6px;background:rgb(0 0 0 / .22);box-shadow:inset 0 2px 4px rgb(0 0 0 / .35)}
-.ico svg{width:28px;height:28px;fill:none;stroke:color-mix(in srgb,var(--ink) 45%,transparent);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
-.ico img{position:absolute;inset:2px;width:36px;height:36px;object-fit:contain;image-rendering:auto;background:inherit}
-.ico img+svg{opacity:0}
+.ico{position:relative;width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:3px;background:#120e09;border:1px solid #3d3020;box-shadow:inset 0 2px 5px #000}
+.spr{display:inline-block;flex:none;width:32px;height:32px;background-repeat:no-repeat;image-rendering:auto}
+.ico.vol .spr{transform:scale(1.2)}
+.drop li .spr{margin-right:2px}
+.drop li em{font-style:normal;flex:1}
+.ico svg{width:28px;height:28px;fill:none;stroke:#6d5a3d;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
 .slot:not(.leeg) .ico svg{stroke:var(--st)}
 .slot b{font-size:13px;line-height:1.15}
 .slot b{font-weight:600;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
@@ -111,8 +129,8 @@ td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .ijk{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:8px}
 .ijk label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:3px}
 .ijk input{width:9em}
-.btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
-.btn.l{background:transparent;color:var(--ink)}
+.btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:4px;border:2px solid var(--edge);background:linear-gradient(#f6d27a,#c8912c);color:#1a1208;cursor:pointer;box-shadow:0 2px 0 #000}
+.btn.l{background:linear-gradient(#3a2f21,#251d14);color:var(--ink)}
 .scroll{overflow-x:auto}
 footer{color:var(--mute);font-size:14px}
 @media(max-width:900px){.top,.main,.two{grid-template-columns:minmax(0,1fr)}.main{grid-template-areas:"t" "g" "v"}}
@@ -134,7 +152,7 @@ footer{color:var(--mute);font-size:14px}
 
 <section class="band" style="padding-top:0"><div class="wrap main">
   <div class="links">
-  <div class="target" aria-live="polite">
+  <div class="target" aria-live="polite"><img class="bossbg" id="bossbg" alt="" hidden>
     <div class="tname"><b id="mnaam"></b><span id="minfo"></span></div>
     <div class="hoofd"><span class="num" id="fDps"></span><small>schade per seconde</small></div>
     <div class="figs">
@@ -172,6 +190,11 @@ footer{color:var(--mute);font-size:14px}
       <button type="button" class="btn" id="kiesDicht">Klaar</button>
     </div>
     <p class="gsom" id="gsom"></p>
+    <div class="lo">
+      <h3>Loadouts</h3>
+      <div class="losave"><input id="loNaam" placeholder="Naam, bijv. KBD magic" aria-label="Naam van de loadout" maxlength="40"><button type="button" class="btn" id="loZet">Opslaan</button></div>
+      <div id="loLijst"></div>
+    </div>
     <details class="hand" id="hand"><summary>Levels en handmatige waarden</summary>
     <div class="form" id="velden"></div></details>
     <p class="sub" style="margin:12px 0 0">Revolution-balk (klik om een ability uit te zetten):</p>
@@ -239,7 +262,7 @@ function zoeker(inp, drop, bron, kies) {
   const toon = () => {
     rijen = bron(getypt ? inp.value.trim().toLowerCase() : '');
     sel = rijen.findIndex(r => !r.kop);
-    drop.innerHTML = rijen.length ? rijen.map((r, i) => r.kop ? `<li class="kop" role="presentation">${esc(r.kop)}</li>` : `<li role="option" data-i="${i}" aria-selected="${i === sel}">${esc(r.label)}<span>${esc(r.sub || '')}</span></li>`).join('') : '<li class="kop" role="presentation">Niets gevonden</li>';
+    drop.innerHTML = rijen.length ? rijen.map((r, i) => r.kop ? `<li class="kop" role="presentation">${esc(r.kop)}</li>` : `<li role="option" data-i="${i}" aria-selected="${i === sel}">${r.ikoon ? icoon(r.ikoon) : ''}<em>${esc(r.label)}</em><span>${esc(r.sub || '')}</span></li>`).join('') : '<li class="kop" role="presentation">Niets gevonden</li>';
     drop.hidden = false; inp.setAttribute('aria-expanded', 'true');
   };
   const sluit = () => { drop.hidden = true; inp.setAttribute('aria-expanded', 'false'); };
@@ -330,7 +353,14 @@ let open = null;
 const wapenGear = () => { const g = P.stijlen[P.stijl].gear || {}; return !!(g.mh || g['2h']); };
 const gearVan = vak => { const g = P.stijlen[P.stijl].gear || {}; return vak === 'mh' ? (g['2h'] || g.mh) : g[vak]; };
 // Itemplaatje van de wiki (laadt alleen waar de wiki bereikbaar is); anders blijft het vaksilhouet staan.
-const wikiPlaatje = n => 'https://runescape.wiki/images/' + encodeURIComponent((n[0].toUpperCase() + n.slice(1)).replace(/ /g, '_')) + '.png';
+// Itemiconen en bossplaatjes van de wiki, als spritesheets in iconen/ (research/scripts/haal_iconen.py).
+let IKON = null;
+fetch('iconen/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { IKON = j; teken(); } }).catch(() => {});
+const icoon = naam => {
+  const v = IKON && IKON.items[naam]; if (!v) return '';
+  const c = IKON.cel, k = IKON.kolommen, x = (v[1] % k) * c, y = Math.floor(v[1] / k) * c;
+  return `<span class="spr" aria-hidden="true" style="background-image:url(iconen/sheet-${v[0]}.png);background-position:-${x}px -${y}px"></span>`;
+};
 const svg = d => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${d}"/></svg>`;
 const SILH = {
   head: svg('M6 20c0-7 4.5-12 10-12s10 5 10 12v3h-4v-3h-12v3H6z'),
@@ -352,7 +382,8 @@ function tekenGear(r) {
     const naam = gearVan(vak), it = naam && S.item(naam);
     const mis = it && (vak === 'mh' || vak === 'oh') && it[2] !== 'none' && it[2] !== KL[s] && it[1] !== 'schild';
     const sub = it ? [it[3] ? 'T' + it[3] : '', it[2] !== 'none' ? it[2] : ''].filter(Boolean).join(' ') : lab;
-    const ico = `<span class="ico">${it ? `<img src="${wikiPlaatje(naam)}" alt="" loading="lazy" onerror="this.remove()">` : ''}${SILH[vak] || ''}</span>`;
+    const spr = it ? icoon(naam) : '';
+    const ico = `<span class="ico${spr ? ' vol' : ''}">${spr || SILH[vak] || ''}</span>`;
     return `<button type="button" class="slot${it ? '' : ' leeg'}${mis ? ' mis' : ''}" data-vak="${vak}" aria-expanded="${open === vak}" title="${esc(it ? naam + ' (' + sub + ')' : lab + ': leeg')}">${ico}<b>${esc(it ? naam : lab)}</b><small>${esc(it ? sub : '')}</small></button>`;
   }).join('');
   const gi = r.p.gearInfo || {straf: [], let: []};
@@ -393,7 +424,7 @@ zoeker(document.getElementById('kiesIn'), document.getElementById('kiesDrop'), q
   if (!open) return [];
   const slots = SLOTS_VAN[open] || [open], kl = KL[P.stijl];
   const lijst = I.filter(i => slots.includes(i[1])).sort((a, b) => ((b[2] === kl) - (a[2] === kl)) || (b[3] - a[3]) || (Math.max(b[5], b[6], b[7], b[8]) - Math.max(a[5], a[6], a[7], a[8])));
-  const rij = i => ({label: i[0], sub: itemSub(i), i});
+  const rij = i => ({label: i[0], sub: itemSub(i), i, ikoon: i[0]});
   return q ? zoekRang(lijst, q, i => i[0]).map(rij) : [{kop: `Beste eerst voor ${S.STIJLEN[P.stijl].naam}; typ om te zoeken in ${nl(lijst.length)} items`}, ...lijst.slice(0, 60).map(rij)];
 }, r => zetItem(r.i[0]));
 document.getElementById('kiesLeeg').addEventListener('click', () => { zetItem(null); document.getElementById('kiesIn').value = ''; });
@@ -408,6 +439,37 @@ document.getElementById('chips').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return;
   const p = P.stijlen[P.stijl], n = b.dataset.a;
   p.uit = p.uit.includes(n) ? p.uit.filter(x => x !== n) : [...p.uit, n];
+  teken();
+});
+
+// ---- Loadouts: opgeslagen in het profiel (localStorage), vergeleken tegen het gekozen monster ----
+function tekenLoadouts(m) {
+  const L = P.loadouts || [];
+  const el = document.getElementById('loLijst');
+  if (!L.length) { el.innerHTML = '<p class="sub" style="margin:8px 0 0">Nog geen loadouts. Zet je gear in de vakken, geef een naam en sla op; daarna zie je ze hier naast elkaar tegen dit monster.</p>'; return; }
+  const rijen = L.map((l, i) => {
+    const q = S.bereken(l.stijl, l.inst, m), ik = S.inkomend(l.inst, m, {bescherming: P.bescherm !== false});
+    const perKill = q.dps && ik ? ik.dps * m.lp / q.dps : null;
+    return {l, i, q, ik, perKill};
+  });
+  const best = Math.max(...rijen.map(r => r.q.dps));
+  el.innerHTML = `<div class="scroll"><table class="lotab"><thead><tr><th>Loadout</th><th class="r">Schade/s</th><th class="r">Trefkans</th><th class="r">Op jou/kill</th><th></th></tr></thead><tbody>${rijen.map(r => `<tr class="${r.q.dps === best && best > 0 ? 'best' : ''}">
+    <td><span class="lnaam"><span class="dot" style="background:var(--${r.l.stijl})"></span>${esc(r.l.naam)}</span></td>
+    <td class="r d">${nl(r.q.dps)}</td><td class="r">${nl(r.q.hk.h * 100)}%</td><td class="r">${r.perKill != null ? nl(r.perKill) : '-'}</td>
+    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
+}
+document.getElementById('loZet').addEventListener('click', () => {
+  const inp = document.getElementById('loNaam');
+  const naam = inp.value.trim() || `${S.STIJLEN[P.stijl].naam} ${(P.loadouts || []).length + 1}`;
+  P.loadouts = (P.loadouts || []).filter(l => l.naam !== naam);
+  P.loadouts.push({naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])});
+  inp.value = ''; teken();
+});
+document.getElementById('loNaam').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('loZet').click(); } });
+document.getElementById('loLijst').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.laad != null) { const l = P.loadouts[+b.dataset.laad]; P.stijl = l.stijl; P.stijlen[l.stijl] = structuredClone(l.inst); open = null; document.getElementById('kies').hidden = true; }
+  if (b.dataset.weg != null) P.loadouts.splice(+b.dataset.weg, 1);
   teken();
 });
 
@@ -431,6 +493,8 @@ function teken(heelPaneel = true) {
   tekenGear(r);
   if (!heelPaneel) velden();
   if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
+  const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
+  if (bf) { if (bb.getAttribute('src') !== 'iconen/' + bf) bb.src = 'iconen/' + bf; bb.hidden = false; } else bb.hidden = true;
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
   document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
@@ -496,6 +560,7 @@ function teken(heelPaneel = true) {
   document.getElementById('ijkTxt').textContent = p.ijk !== 1
     ? `${S.STIJLEN[s].naam} is geijkt: het model maal ${nl(p.ijk, 2)}.`
     : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${r.dps ? nl(m.lp / r.dps, 1) + ' s' : 'eeuwig'}.`;
+  tekenLoadouts(m);
   S.bewaarProfiel(P);
 }
 
