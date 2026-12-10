@@ -14,7 +14,11 @@
 //  - Critical strike (rev. 2026-09-13): 10% basiskans; extra schade 10% tot 50% oplopend met het level.
 //  - Revolution: de balk uit Revolution/Bars/Single-target (gewone versies, geen buffs), per beurt van 3 ticks
 //    de eerste ability die klaar is en waarvoor genoeg adrenaline is; anders de basisaanval.
-// Niet in het model: buffs (Berserk, Death's Swiftness, Living Death, prayers, potions behalve levelboost),
+//  - Buffs (rev. 2026-12-10, kennisbank): prayers uit infobox_prayer (normale prayers: +x levels voor accuracy en
+//    +x% schade; Chivalry/Piety/Rigour/Augury/Sanctity doen beide en gaan niet samen met de losse), potions
+//    boost = floor(basis + pct x level) (Combat Potion Boost Table), Curse +5% en Vulnerability +10% schade op het
+//    doelwit, Smoke Cloud +15% critschade met Magic (6% met andere stijlen).
+// Niet in het model: ultimates als buff (Berserk, Death's Swiftness, Living Death), curses (Ancient Curses),
 // conjures, multi-combat, bleeds die langer duren dan de kill. De ijking corrigeert dat met je eigen killtijd.
 (function (g) {
   "use strict";
@@ -81,7 +85,7 @@
   }
 
   function accuracy(st, p) {
-    const lvl = (st === "melee" ? p.attack : p.level) + (p.boost || 0);
+    const lvl = (st === "melee" ? p.attack : p.level) + (p.boostAcc != null ? p.boostAcc : (p.boost || 0));
     const basis = Math.floor(f(lvl)) + Math.floor(2.5 * f(p.tier)) - (p.accStraf || 0);
     return Math.max(0, Math.floor(basis * (1 + (p.accBonus || 0) / 100) * (1 + (p.salve || 0))));
   }
@@ -156,9 +160,9 @@
     return { h: Math.min(1, h), ruw: h, acc, arm, aff };
   }
 
-  function kritFactor(st, p) {
+  function kritFactor(st, p, extra = 0) {
     const lvl = p.level + (p.boost || 0);
-    const kd = lvl >= 90 ? 0.5 : Math.max(0.1, 0.05 + 0.05 * Math.floor(lvl / 10));
+    const kd = (lvl >= 90 ? 0.5 : Math.max(0.1, 0.05 + 0.05 * Math.floor(lvl / 10))) + extra;
     return { factor: 1 + 0.1 * kd, kans: 0.1, schade: kd };
   }
 
@@ -203,18 +207,76 @@
     return { perTick: som / t, balk: b, reeks };
   }
 
+
+  // ---- Buffs: prayers, potions en debuffs op het doelwit (wiki via de kennisbank, 2026-12-10) ----
+  // Prayers: [prayerlevel, waarde, naam]. Losse schade- en accuracyprayers mogen samen; een combiprayer vervangt ze.
+  const GEBEDEN = {
+    melee: { dmg: [[4, 2, "Burst of Strength"], [13, 4, "Superhuman Strength"], [31, 6, "Ultimate Strength"]],
+             acc: [[7, 2, "Clarity of Thought"], [16, 4, "Improved Reflexes"], [34, 6, "Incredible Reflexes"]],
+             combo: [[60, 7, "Chivalry"], [70, 8, "Piety"]] },
+    ranged: { dmg: [[8, 2, "Unstoppable Force"], [26, 4, "Unrelenting Force"], [44, 6, "Overpowering Force"]],
+              acc: [[8, 2, "Sharp Eye"], [26, 4, "Hawk Eye"], [44, 6, "Eagle Eye"]], combo: [[70, 8, "Rigour"]] },
+    magic: { dmg: [[9, 2, "Charge"], [27, 4, "Super Charge"], [45, 6, "Overcharge"]],
+             acc: [[9, 2, "Mystic Will"], [27, 4, "Mystic Lore"], [45, 6, "Mystic Might"]], combo: [[70, 8, "Augury"]] },
+    necro: { dmg: [[10, 2, "Decay"], [28, 4, "Hastened Decay"], [46, 6, "Accelerated Decay"]],
+             acc: [[10, 2, "Hand of Judgement"], [28, 4, "Hand of Fate"], [46, 6, "Hand of Doom"]], combo: [[70, 8, "Sanctity"]] },
+  };
+  // Potions: [Herblore om te maken, pct, basis, naam]; melee heeft aparte attack- (accuracy) en strength-potions.
+  const DRANKEN = {
+    magic: [[5, 8, 1, "Magic potion"], [76, 12, 2, "Super magic potion"], [91, 15, 3, "Extreme magic"], [96, 15, 3, "Overload"]],
+    ranged: [[3, 8, 1, "Ranging potion"], [72, 12, 2, "Super ranging potion"], [92, 15, 3, "Extreme ranging"], [96, 15, 3, "Overload"]],
+    necro: [[11, 8, 1, "Necromancy potion"], [79, 12, 2, "Super necromancy"], [93, 15, 3, "Extreme necromancy"], [96, 15, 3, "Overload"]],
+    melee: [[7, 8, 1, "Strength potion"], [55, 12, 2, "Super strength"], [89, 15, 3, "Extreme strength"], [96, 15, 3, "Overload"]],
+    meleeAcc: [[1, 8, 1, "Attack potion"], [45, 12, 2, "Super attack"], [88, 15, 3, "Extreme attack"], [96, 15, 3, "Overload"]],
+  };
+  const ZWAKTE = { curse: [19, 5, "Curse"], vuln: [66, 10, "Vulnerability"] };
+  let BUF = null;
+  const beste = (lijst, lvl) => lijst.filter(x => x[0] <= lvl).pop() || null;
+  // keuze: {gebed: bool, drank: bool, zwak: 'uit'|'curse'|'vuln', rook: bool, Prayer, Herblore}
+  function buffsVoor(st, p, keuze, lv) {
+    const k = keuze || {}, b = { boost: 0, boostAcc: 0, accLv: 0, dmgPct: 0, vuln: 0, kritExtra: 0, namen: [] };
+    if (!keuze) return b;
+    const prayer = +k.Prayer || (lv && lv.Prayer) || 1, herb = +k.Herblore || (lv && lv.Herblore) || 1, magic = (lv && lv.Magic) || 1;
+    if (k.gebed) {
+      const G = GEBEDEN[st], c = beste(G.combo, prayer), d = beste(G.dmg, prayer), a = beste(G.acc, prayer);
+      if (c && (!d || c[1] >= d[1])) { b.accLv = c[1]; b.dmgPct = c[1]; b.namen.push(c[2]); }
+      else { if (d) { b.dmgPct = d[1]; b.namen.push(d[2]); } if (a) { b.accLv = a[1]; b.namen.push(a[2]); } }
+    }
+    if (k.drank) {
+      const dr = beste(DRANKEN[st], herb);
+      if (dr) { b.boost = Math.floor(dr[2] + dr[1] / 100 * p.level); b.namen.push(dr[3]); }
+      if (st === "melee") {
+        const da = beste(DRANKEN.meleeAcc, herb);
+        if (da) { b.boostAcc = Math.floor(da[2] + da[1] / 100 * (p.attack || p.level)); if (da[3] !== (dr && dr[3])) b.namen.push(da[3]); }
+      } else b.boostAcc = b.boost;
+    }
+    const z = ZWAKTE[k.zwak];
+    if (z) { b.vuln = z[1]; b.namen.push(z[2] + (magic < z[0] ? ` (vraagt Magic ${z[0]})` : "")); }
+    if (k.rook) { b.kritExtra = st === "magic" ? 0.15 : 0.06; b.namen.push("Smoke Cloud" + (magic < 74 ? " (vraagt Magic 74)" : "")); }
+    return b;
+  }
+  function zetBuffs(keuze, lv) { BUF = keuze ? { keuze, lv } : null; }
+  function metBuffs(st, p) {
+    if (!BUF) return { p, b: buffsVoor(st, p, null) };
+    const b = buffsVoor(st, p, BUF.keuze, BUF.lv);
+    const q = { ...p };
+    if (b.boost > (p.boost || 0)) q.boost = b.boost;
+    q.boostAcc = (st === "melee" ? Math.max(b.boostAcc, p.boost || 0) : (q.boost || 0)) + b.accLv;
+    return { p: q, b };
+  }
+
   // Volledige berekening voor één stijl tegen één monster.
   function bereken(st, p0, m) {
-    const p = metGear(st, p0, m);
+    const mb = metBuffs(st, metGear(st, p0, m)), p = mb.p, buf = mb.b;
     const ad = abilityDamage(st, p);
     const hk = hitkans(st, p, m);
-    const kr = kritFactor(st, p);
+    const kr = kritFactor(st, p, buf.kritExtra);
     const rev = revolution(st, p);
     const ijk = p.ijk || 1;
-    const extra = 1 + (p.extraSchade || 0) / 100;
+    const extra = (1 + (p.extraSchade || 0) / 100) * (1 + buf.dmgPct / 100) * (1 + buf.vuln / 100);
     const ruw = (ad * rev.perTick) / 100 / TICK;
     const dps = ruw * hk.h * kr.factor * extra * ijk;
-    return { stijl: st, p, ad, hk, kr, rev, ijk, extra, ruw, dps };
+    return { stijl: st, p, ad, hk, kr, rev, ijk, extra, ruw, dps, buf };
   }
 
   function killsPerUur(dps, lp, s) {
@@ -268,9 +330,10 @@
     const m = zoekMonster(naam, lp);
     if (!m) return null;
     const st = profiel.stijl;
+    zetBuffs(profiel.buffs || null, D().levels);
     return { ...bereken(st, profiel.stijlen[st], m), monster: m };
   }
 
   g.SCHADE = { f, gL, STIJLEN, zoekMonster, monsterObj, spreuk, abilityDamage, accuracy, affiniteit, hitkans,
-    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, inkomend, PROFIEL_KEY };
+    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, inkomend, PROFIEL_KEY, buffsVoor, zetBuffs, GEBEDEN, DRANKEN };
 })(typeof window !== "undefined" ? window : globalThis);

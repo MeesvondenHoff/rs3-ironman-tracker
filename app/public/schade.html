@@ -79,6 +79,7 @@ h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
 .tabs button[aria-selected=true]{background:linear-gradient(var(--plate2),var(--plate));color:var(--gold);border-color:var(--edge);border-bottom:2px solid var(--plate2)}
 .tabp{background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-top:0;border-radius:0 0 6px 6px;padding:18px}
 .tabp .lo{margin:0;padding:0;border:0}
+.buffs{margin-top:12px;padding-top:10px;border-top:2px dashed var(--rule)}.buffs .chips{margin-top:0}.buffs select{min-height:36px;border-radius:999px;font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
 .lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
 .vlijst{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
@@ -198,12 +199,15 @@ footer{color:var(--mute);font-size:14px}
       <button type="button" class="btn" id="kiesDicht">Klaar</button>
     </div>
     <p class="gsom" id="gsom"></p>
+    <div class="buffs"><h3>Buffs</h3><div class="chips" id="buffs"></div><p class="sub" id="bufTxt" style="margin:6px 0 0"></p></div>
   </form>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
   <div class="tabs" role="tablist" aria-label="Meer" id="tabs">
     <button type="button" role="tab" id="t-lo" aria-controls="p-lo" data-t="lo">Loadouts</button>
+    <button type="button" role="tab" id="t-up" aria-controls="p-up" data-t="up">Upgrades</button>
+    <button type="button" role="tab" id="t-lv" aria-controls="p-lv" data-t="lv">Levelgrafiek</button>
     <button type="button" role="tab" id="t-vgl" aria-controls="p-vgl" data-t="vgl">Stijlen vergelijken</button>
     <button type="button" role="tab" id="t-set" aria-controls="p-set" data-t="set">Levels en balk</button>
     <button type="button" role="tab" id="t-som" aria-controls="p-som" data-t="som">Rekensom en ijken</button>
@@ -217,6 +221,16 @@ footer{color:var(--mute);font-size:14px}
       <div id="loLijst"></div>
     </div>
   </div>
+  <div class="tabp" role="tabpanel" id="p-up" aria-labelledby="t-up" hidden>
+    <h2>Wat moet je nu halen?</h2>
+    <button type="button" class="btn l" id="upGo">Zoek de beste upgrades voor deze stijl en dit monster</button>
+    <div id="upLijst" style="margin-top:12px"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-lv" aria-labelledby="t-lv" hidden>
+    <h2>Wat leveren levels op?</h2>
+    <div id="lvSvg"></div>
+    <div id="lvTab" class="scroll" style="margin-top:10px"></div>
+  </div>
   <div class="tabp" role="tabpanel" id="p-vgl" aria-labelledby="t-vgl" hidden>
     <h2 id="vkop">Welke stijl past bij dit monster?</h2>
     <p class="sub">Elke stijl met zijn eigen gear. Klik een rij om die stijl te kiezen; het muntenbord rekent met de stijl die je hier kiest.</p>
@@ -228,6 +242,11 @@ footer{color:var(--mute);font-size:14px}
       <div>
         <h3>Revolution-balk</h3><p class="sub" style="margin:0">Klik een ability om hem uit te zetten.</p>
         <div class="chips" id="chips"></div>
+        <h3 style="margin-top:20px">Levels voor buffs</h3>
+        <div class="form">
+          <label>Prayer<input id="bPray" type="number" min="1" max="99" step="1"></label>
+          <label>Herblore<input id="bHerb" type="number" min="1" max="120" step="1"></label>
+        </div>
         <h3 style="margin-top:20px">Kills per uur</h3>
         <div class="form">
           <label>Overhead per kill (s)<input id="sOver" type="number" min="0" step="1"></label>
@@ -254,7 +273,7 @@ footer{color:var(--mute);font-size:14px}
         <h3>Wat erin zit en wat niet</h3>
         <p>Trefkans: affinity van het monster maal jouw accuracy gedeeld door zijn armour. Sinds maart 2024 is dat in PvM geen raak-of-mis meer: elke hit doet trefkans maal de volle schade.</p>
         <p>Ability damage volgt de formule van na de Combat Style Modernisation (2 maart 2026). Magic rekent met de laagste van wapentier en spreuktier, dus een T60-staf met Smoke Burst (62) telt als 60.</p>
-        <p>De balk is de wiki-balk voor één doelwit, met de gewone versies van abilities en alleen wat je level toelaat. Buffs (Sunshine telt alleen als schade), prayers, potions behalve de levelboost, conjures, multi-combat en bleeds zitten er niet in.</p>
+        <p>De balk is de wiki-balk voor één doelwit, met de gewone versies van abilities en alleen wat je level toelaat. Prayers (normale prayers binnen je Prayer-level), potions (binnen je Herblore-level, zelf te maken) en Curse, Vulnerability en Smoke Cloud kun je bij Buffs aan- en uitzetten. Ultimates als buff (Berserk, Sunshine telt alleen als schade), Ancient Curses, conjures, multi-combat en bleeds zitten er niet in.</p>
         <p>Kills per uur: levenspunten gedeeld door je schade, plus overhead per kill, maal het deel van het uur dat je echt vecht. Dezelfde regel als op het muntenbord.</p>
         <footer id="voet"></footer>
       </div>
@@ -285,6 +304,9 @@ let P = S.leesProfiel();
 if (!P || !P.stijlen) P = structuredClone(START);
 for (const s of ST) P.stijlen[s] = {...START.stijlen[s], ...(P.stijlen[s] || {})};
 // Hoff vecht met Mystic wand + anti-dragon shield (12-09): oude standaard (Zamorak staff) eenmalig omzetten.
+P.buffs = Object.assign({gebed: true, drank: true, zwak: 'uit', rook: false, Prayer: D.levels.Prayer || 1, Herblore: D.levels.Herblore || 1}, P.buffs || {});
+const zetBuf = () => S.zetBuffs(P.buffs, {...D.levels, Prayer: P.buffs.Prayer, Herblore: P.buffs.Herblore});
+zetBuf();
 if ((P.gv || 0) < 2) { const g = P.stijlen.magic.gear || {}; if (g['2h'] === 'Zamorak staff' && !g.oh) { delete g['2h']; g.mh = 'Mystic wand'; g.oh = 'Anti-dragon shield'; P.stijlen.magic.gear = g; } P.gv = 2; }
 const sInst = () => ({overhead_per_kill_s: +P.over, efficientie: P.eff / 100, max_kills_per_uur: 400});
 
@@ -494,11 +516,12 @@ function tekenLoadouts(m) {
 // ---- Voorstel: beste gear binnen je levels (tier <= level is de draageis in RS3), slot voor slot op schade ----
 const NIET_MEE = /\((Dominion Tower|Dungeoneering|Deathmatch|Crucible|historical|broken|class \d|Stealing Creation|Castle Wars|uncharged)\)|^(Corrupt|C\. )|\b(PvP|Bandos godsword \(e\))\b/i;
 const STIJL_LEVEL = {magic: 'Magic', melee: 'Attack', ranged: 'Ranged', necro: 'Necromancy'};
-function magDragen(it, st) {
-  const Lv = D.levels, def = Lv.Defence || 1, kl = it[2], t = it[3];
+function magDragen(it, st, o = {}) {
+  const marge = o.marge || 0, Lv = Object.fromEntries(Object.entries(D.levels).map(([k, v]) => [k, v + marge])), def = Lv.Defence || 1, kl = it[2], t = it[3];
   if (NIET_MEE.test(it[0])) return false;
   const bron = it[10] || '';
-  if (bron === 'x' || (document.getElementById('loHaal').checked ? !['k', 'm'].includes(bron) : false)) return false;
+  const haal = o.haal != null ? o.haal : document.getElementById('loHaal').checked;
+  if ((bron === 'x' && !o.marge) || (haal ? !['k', 'm'].includes(bron) : false)) return false;
   if (['mh', 'oh', '2h'].includes(it[1])) return kl === KL[st] && t <= (Lv[STIJL_LEVEL[st]] || 1);
   if (it[1] === 'ammo') return st === 'ranged' && kl === 'ranged' && t <= (Lv.Ranged || 1);
   if (['head', 'torso', 'legs', 'hands', 'feet', 'schild'].includes(it[1])) {
@@ -574,6 +597,105 @@ document.getElementById('bescherm').addEventListener('change', e => { P.bescherm
 document.getElementById('stijl').addEventListener('click', e => { const b = e.target.closest('button'); if (b) kies(b.dataset.s); });
 document.getElementById('cmp').addEventListener('click', e => { const b = e.target.closest('.row'); if (b) kies(b.dataset.s); });
 
+
+// ---- Upgradepad: welk ene item levert nu het meest op, en wat vraagt het ----
+const BRON_KORT = {k: 'te koop', m: 'zelf te maken', x: 'te maken met hogere levels', d: 'drop'};
+function eisVan(it, st) {
+  const Lv = D.levels, t = it[3], kl = it[2], tekort = [];
+  if (['mh', 'oh', '2h', 'ammo'].includes(it[1])) { const sk = it[1] === 'ammo' ? 'Ranged' : STIJL_LEVEL[st]; if (t > Lv[sk]) tekort.push(`${sk} ${t}`); }
+  else if (t > 0) { if (t > Lv.Defence) tekort.push(`Defence ${t}`); if (kl === KL[st] && ['head', 'torso', 'legs', 'hands', 'feet', 'schild'].includes(it[1]) && t > Lv[STIJL_LEVEL[st]]) tekort.push(`${STIJL_LEVEL[st]} ${t}`); }
+  for (const [, sk, n] of (it[11] || '').matchAll(/\b([A-Z][a-z]+) (\d+)\b/g)) if (Lv[sk] != null && +n > Lv[sk]) tekort.push(`${sk} ${n}`);
+  return [...new Set(tekort)];
+}
+function upgrades(st, m) {
+  const p = P.stijlen[st], g0 = {...(p.gear || {})}, basis = S.bereken(st, p, m).dps;
+  if (!basis) return {basis, rijen: []};
+  const bonus = i => (i[{melee: 5, ranged: 6, magic: 7, necro: 8}[st]] || 0);
+  const rijen = [];
+  for (const vak of ['mh', 'oh', 'head', 'torso', 'legs', 'hands', 'feet', 'back', 'neck', 'ring'].concat(st === 'ranged' ? ['ammo'] : [])) {
+    const kand = I.filter(i => (SLOTS_VAN[vak] || [vak]).includes(i[1]) && magDragen(i, st, {marge: 15, haal: false}) && i[10])
+      .sort((a, b) => (b[3] - a[3]) || (bonus(b) - bonus(a)) || (b[9] - a[9])).slice(0, 30);
+    const perVak = [];
+    for (const i of kand) {
+      const g = {...g0};
+      if (i[1] === '2h') { delete g.mh; delete g.oh; g['2h'] = i[0]; }
+      else { if (vak === 'mh' || vak === 'oh') delete g['2h']; g[vak] = i[0]; }
+      if (Object.values(g0).includes(i[0])) continue;
+      const d = S.bereken(st, {...p, gear: g}, m).dps;
+      if (d > basis * 1.01) perVak.push({i, d, vak});
+    }
+    perVak.sort((a, b) => b.d - a.d);
+    const nu = perVak.find(x => !eisVan(x.i, st).length), later = perVak.find(x => eisVan(x.i, st).length);
+    for (const x of [nu, later]) if (x) rijen.push({...x, eis: eisVan(x.i, st)});
+  }
+  rijen.sort((a, b) => b.d - a.d);
+  return {basis, rijen: rijen.slice(0, 12)};
+}
+function tekenUpgrades() {
+  const el = document.getElementById('upLijst'), m = huidigMonster(), st = P.stijl;
+  const u = upgrades(st, m);
+  if (!u.rijen.length) { el.innerHTML = '<p class="sub">Geen enkel item levert hier meer dan 1% extra schade op.</p>'; return; }
+  el.innerHTML = `<p class="sub">Eén item tegelijk wisselen, met de rest van je gear zoals hij nu is (${nl(u.basis)} schade/s tegen ${esc(m.naam)}). Per vak het beste wat je nu kunt dragen en het beste met hogere levels (tot 15 erbij).</p>
+  <div class="scroll"><table class="lotab"><thead><tr><th>Item</th><th class="r">Erbij</th><th>Wat je nog mist</th><th>Hoe kom je eraan</th></tr></thead><tbody>${u.rijen.map(r => `<tr>
+    <td><span class="lnaam">${icoon(r.i[0])}<span><b>${esc(r.i[0])}</b><br><small class="sub">${esc(r.i[1] === '2h' ? 'tweehandig' : (VAKKEN.find(v => v[0] === r.vak) || ['', r.vak])[1].toLowerCase())}, tier ${r.i[3]}</small></span></span></td>
+    <td class="r d">+${nl(r.d - u.basis)}<br><small class="sub">+${nl((r.d / u.basis - 1) * 100)}%</small></td>
+    <td>${r.eis.length ? esc(r.eis.join(', ')) : '<span style="color:var(--lp-hi)">levels ok</span>'}</td>
+    <td class="sub">${esc(r.i[11] || BRON_KORT[r.i[10]] || 'onbekend')}</td></tr>`).join('')}</tbody></table></div>`;
+}
+document.getElementById('upGo').addEventListener('click', () => { const b = document.getElementById('upGo'); b.disabled = true; setTimeout(() => { tekenUpgrades(); b.disabled = false; }, 20); });
+
+// ---- Levelgrafiek: schade per stijl als je levels omhoog gaan (gear en buffs blijven gelijk) ----
+function tekenLevels() {
+  const m = huidigMonster(), N = 20, W = 660, H = 270, L = 46, R = 140, T = 14, B = 44;
+  const reeks = ST.map(st => {
+    const p = P.stijlen[st];
+    return {st, pts: Array.from({length: N + 1}, (_, k) => {
+      const q = {...p, level: Math.min(120, p.level + k)}; if (st === 'melee') q.attack = Math.min(120, (p.attack || p.level) + k);
+      return S.bereken(st, q, m).dps;
+    }).map((v, k, a) => Math.max(v, ...a.slice(0, k)))}; // een nieuwe ability mag je ook laten liggen: nooit lager dan ervoor
+  });
+  const max = Math.max(1, ...reeks.flatMap(r => r.pts));
+  const x = k => L + k / N * (W - L - R), y = v => T + (1 - v / max) * (H - T - B);
+  const stap = Math.pow(10, Math.floor(Math.log10(max))) * (max / Math.pow(10, Math.floor(Math.log10(max))) > 5 ? 2 : 1) / (max / Math.pow(10, Math.floor(Math.log10(max))) > 5 ? 1 : 2);
+  const lijnen = [];
+  for (let v = 0; v <= max; v += stap) lijnen.push(`<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" stroke-width="1"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" fill="var(--mute)" font-size="11">${nl(v)}</text>`);
+  for (let k = 0; k <= N; k += 5) lijnen.push(`<text x="${x(k)}" y="${H - 24}" text-anchor="middle" fill="var(--mute)" font-size="11">+${k}</text>`);
+  const pad = reeks.map(r => `<polyline fill="none" stroke="var(--${r.st})" stroke-width="${r.st === P.stijl ? 3 : 1.6}" stroke-linejoin="round" points="${r.pts.map((v, k) => `${x(k).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}"/>`);
+  const eind = reeks.map(r => ({r, v: r.pts[N]})).sort((a, b) => b.v - a.v);
+  let vorig = -99; const labels = eind.map(({r, v}) => { let yy = Math.max(y(v) + 4, vorig + 13); vorig = yy; return `<text x="${W - R + 6}" y="${yy}" fill="var(--${r.st})" font-size="12" font-weight="600">${esc(S.STIJLEN[r.st].naam)} ${nl(v)}</text>`; });
+  document.getElementById('lvSvg').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Schade per seconde per stijl bij 0 tot 20 levels erbij">${lijnen.join('')}${pad.join('')}${labels.join('')}<text x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle" fill="var(--mute)" font-size="11">levels erbij (Melee: Attack en Strength samen)</text></svg>`;
+  const cur = reeks.find(r => r.st === P.stijl), lp = m.lp;
+  document.getElementById('lvTab').innerHTML = `<table class="lotab"><thead><tr><th>${esc(S.STIJLEN[P.stijl].naam)}</th>${[0, 5, 10, 20].map(k => `<th class="r">+${k}</th>`).join('')}</tr></thead><tbody>
+    <tr><td>Schade/s</td>${[0, 5, 10, 20].map(k => `<td class="r">${nl(cur.pts[k])}</td>`).join('')}</tr>
+    <tr><td>Kills/u</td>${[0, 5, 10, 20].map(k => { const v = S.killsPerUur(cur.pts[k], lp, sInst()); return `<td class="r">${nl(v, v < 10 ? 1 : 0)}</td>`; }).join('')}</tr></tbody></table>
+    <p class="sub" style="margin-top:8px">Met dezelfde gear en buffs; nieuwe abilities en de hogere potionboost tellen mee. Een hoger level laat je ook betere gear dragen: zie Upgrades.</p>`;
+}
+
+function tekenBuffs(r) {
+  const B = P.buffs, st = P.stijl, b = r.buf || {namen: []}, lv = {...D.levels, Prayer: B.Prayer, Herblore: B.Herblore};
+  const gebed = S.buffsVoor(st, r.p, {...B, gebed: true, drank: false, zwak: 'uit', rook: false}, lv).namen.join(' + ') || 'geen binnen Prayer ' + B.Prayer;
+  const dr = S.buffsVoor(st, r.p, {...B, gebed: false, drank: true, zwak: 'uit', rook: false}, lv);
+  const drank = dr.namen.length ? `${dr.namen.join(' + ')} (+${dr.boost})` : 'geen binnen Herblore ' + B.Herblore;
+  document.getElementById('buffs').innerHTML =
+    `<button type="button" class="chip" data-b="gebed" aria-pressed="${!!B.gebed}">Prayer: ${esc(gebed)}</button>` +
+    `<button type="button" class="chip" data-b="drank" aria-pressed="${!!B.drank}">Potion: ${esc(drank)}</button>` +
+    `<select id="bZwak" aria-label="Debuff op het doelwit"><option value="uit"${B.zwak === 'uit' ? ' selected' : ''}>Geen debuff</option><option value="curse"${B.zwak === 'curse' ? ' selected' : ''}>Curse (+5%)</option><option value="vuln"${B.zwak === 'vuln' ? ' selected' : ''}>Vulnerability (+10%)</option></select>` +
+    `<button type="button" class="chip" data-b="rook" aria-pressed="${!!B.rook}">Smoke Cloud${D.levels.Magic < 74 ? ' (Magic 74)' : ''}</button>`;
+  const t = [];
+  if (b.dmgPct || b.vuln) t.push(`schade x ${nl((1 + b.dmgPct / 100) * (1 + b.vuln / 100), 2)}`);
+  if (r.p.boostAcc) t.push(`+${r.p.boostAcc} levels voor accuracy`);
+  if (r.p.boost) t.push(`+${r.p.boost} levels voor schade`);
+  if (b.kritExtra) t.push(`+${nl(b.kritExtra * 100)}% critschade`);
+  document.getElementById('bufTxt').textContent = (t.length ? 'Zit in je schade: ' + t.join(', ') + '. ' : 'Geen buffs aan. ') +
+    (B.zwak !== 'uit' ? 'Curse en Vulnerability cast je vanuit het standaard spellbook; sommige bosses zijn er immuun voor. ' : '') +
+    (B.rook ? 'Smoke Cloud vraagt Magic 74 en City of Senntisten. ' : '');
+}
+document.getElementById('buffs').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (!b) return; P.buffs[b.dataset.b] = !P.buffs[b.dataset.b]; zetBuf(); teken(); });
+document.getElementById('buffs').addEventListener('change', e => { if (e.target.id === 'bZwak') { P.buffs.zwak = e.target.value; zetBuf(); teken(); } });
+for (const [id, k] of [['bPray', 'Prayer'], ['bHerb', 'Herblore']]) {
+  const el = document.getElementById(id); el.value = P.buffs[k];
+  el.addEventListener('change', () => { P.buffs[k] = Math.max(1, Math.min(120, +el.value || 1)); zetBuf(); teken(); });
+}
 function teken(heelPaneel = true) {
   knoppen();
   if (heelPaneel) velden();
@@ -583,6 +705,7 @@ function teken(heelPaneel = true) {
   const kph = S.killsPerUur(r.dps, m.lp, sInst());
   chips(r);
   tekenGear(r);
+  tekenBuffs(r);
   if (!heelPaneel) velden();
   if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
@@ -641,7 +764,8 @@ function teken(heelPaneel = true) {
     ['Trefkans', `affinity x accuracy / armour${p.hitBonus ? ' + ' + p.hitBonus + '%' : ''}, max 100%`, nl(r.hk.h * 100, 1) + '%'],
     ['Balk per tick', `Revolution: ${r.rev.balk.length} abilities, gemiddeld`, nl(r.rev.perTick, 1) + '%'],
     ['Critical strike', `10% kans op +${nl(r.kr.schade * 100)}%`, 'x ' + nl(r.kr.factor, 3)],
-    ['Extra en ijking', `extra ${p.extraSchade || 0}%, ijking`, 'x ' + nl(r.extra * r.ijk, 2)],
+    ['Buffs', (r.buf && r.buf.namen.length ? r.buf.namen.join(', ') : 'geen') + `, potion +${q.boost || 0}, accuracy +${q.boostAcc || 0}`, 'x ' + nl((1 + (r.buf ? r.buf.dmgPct : 0) / 100) * (1 + (r.buf ? r.buf.vuln : 0) / 100), 2)],
+    ['Extra en ijking', `extra ${p.extraSchade || 0}%, ijking`, 'x ' + nl((1 + (p.extraSchade || 0) / 100) * r.ijk, 2)],
     ['Schade per seconde', 'AD x balk / 0,6 s x trefkans x crit x extra', nl(r.dps)],
     ['Kills per uur', `3600 x ${P.eff}% / (${nl(m.lp)} / ${nl(r.dps)} + ${P.over} s)`, nl(kph, 1)],
   ];
@@ -650,6 +774,8 @@ function teken(heelPaneel = true) {
     ? `${S.STIJLEN[s].naam} is geijkt: het model maal ${nl(p.ijk, 2)}.`
     : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${r.dps ? nl(m.lp / r.dps, 1) + ' s' : 'eeuwig'}.`;
   tekenLoadouts(m);
+  if (!document.getElementById('p-lv').hidden) tekenLevels();
+  if (!document.getElementById('p-up').hidden && document.getElementById('upLijst').innerHTML) tekenUpgrades();
   S.bewaarProfiel(P);
 }
 
@@ -668,6 +794,8 @@ over.addEventListener('change', () => { P.over = Math.max(0, +over.value || 0); 
 eff.addEventListener('change', () => { P.eff = Math.min(100, Math.max(10, +eff.value || 80)); teken(false); });
 document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stand ${D.stand}), gemaakt ${D.gemaakt}. ${D.monsters.length} monsters. Startlevels: hiscores van 9 december 2026.`;
 function tab(t) {
+  if (t === 'lv') setTimeout(tekenLevels, 0);
+  if (t === 'up') setTimeout(tekenUpgrades, 0);
   document.querySelectorAll('#tabs [role=tab]').forEach(b => { const aan = b.dataset.t === t; b.setAttribute('aria-selected', aan); b.tabIndex = aan ? 0 : -1; document.getElementById('p-' + b.dataset.t).hidden = !aan; });
 }
 document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) { P.tab = b.dataset.t; tab(P.tab); S.bewaarProfiel(P); } });

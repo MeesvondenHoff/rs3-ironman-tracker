@@ -50,4 +50,24 @@ describe("schadecalculator", () => {
     expect(met.dps).toBeCloseTo(zonder.dps / 2, 5);
     expect(S.inkomend({ gear: {} }, m, { defence: 60 }).aff).toBe(55);
   });
+
+  it("buffs: beste prayer en potion binnen je levels, Vulnerability +10%", () => {
+    const p = { level: 69, tier: 50, wapen: "mh", spreuk: "Smoke Burst", gear: {} };
+    const b = S.buffsVoor("magic", p, { gebed: true, drank: true, zwak: "vuln", Prayer: 48, Herblore: 42 }, { Magic: 69 });
+    expect(b.dmgPct).toBe(6); // Overcharge (45)
+    expect(b.accLv).toBe(6); // Mystic Might (45)
+    expect(b.boost).toBe(6); // Magic potion: floor(1 + 8% x 69)
+    expect(b.vuln).toBe(10);
+    const piety = S.buffsVoor("melee", { level: 57, attack: 63 }, { gebed: true, drank: true, Prayer: 70, Herblore: 45 }, {});
+    expect(piety.dmgPct).toBe(8);
+    expect(piety.boostAcc).toBe(Math.floor(2 + 0.12 * 63)); // Super attack (45)
+    expect(piety.boost).toBe(Math.floor(1 + 0.08 * 57)); // Strength potion (Super strength vraagt 55)
+    const m = S.zoekMonster("King Black Dragon");
+    S.zetBuffs(null);
+    const zonder = S.bereken("magic", p, m).dps;
+    S.zetBuffs({ zwak: "vuln" }, { Magic: 69 });
+    const met = S.bereken("magic", p, m).dps;
+    S.zetBuffs(null);
+    expect(met / zonder).toBeCloseTo(1.1, 5);
+  });
 });

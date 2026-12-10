@@ -303,7 +303,7 @@ def main():
     data = {
         "stand": stand,
         "gemaakt": datetime.date.today().isoformat(),
-        "levels": {k: cfg["levels"][k] for k in ("Attack", "Strength", "Defence", "Constitution", "Ranged", "Magic", "Necromancy", "Slayer") if k in cfg["levels"]},
+        "levels": dict(cfg["levels"]),
         "monsterVelden": ["naam", "versie", "combat", "lp", "defence", "armour", "melee", "ranged", "magic",
                           "zwakteAff", "zwakte", "slayer", "undead", "zwakteKlasse",
                           "aanvalStijl", "aanvalAcc", "aanvalMax", "aanvalTicks"],
