@@ -124,6 +124,19 @@ def spreuken(kb: pathlib.Path) -> list:
 ZWAKTE = {"arrow": "arrows", "bolt": "bolts", "crushing": "crush", "slashing": "slash", "stabbing": "stab"}
 
 
+def aanval(r: dict) -> list:
+    """Hoe het monster terugslaat: hoofdstijl, accuracy en max hit van die stijl, aanvalssnelheid in ticks."""
+    st = (r.get("primary_attack_style") or "").lower()
+    if st not in ("melee", "ranged", "magic", "necromancy"):
+        tekst = [t.lower() for t in (r.get("attack_style_text") or [])]
+        st = next((t for t in tekst if t in ("melee", "ranged", "magic")), "")
+    if not st:
+        return ["", None, None, None]
+    acc, mx = getal(r.get(f"{st}_accuracy")), getal(r.get(f"{st}_max_hit"))
+    snel = getal(r.get("attack_rate"))
+    return [st, int(acc) if acc else None, int(mx) if mx else None, int(snel) if snel else None]
+
+
 def monsters(kb: pathlib.Path) -> list:
     gezien, uit = set(), []
     for r in bucket(kb, "infobox_monster"):
@@ -138,8 +151,8 @@ def monsters(kb: pathlib.Path) -> list:
         rij = [naam, versie, int(getal(r.get("combat_level")) or 0), int(lp), int(df), int(arm),
                *[int(a) if a is not None else None for a in aff], ",".join(zw),
                int(getal(r.get("slayer_level")) or 1), 1 if "undead" in cat or "undead" in zw else 0,
-               r.get("weakness_by_class") or ""]
-        sleutel = (naam, *rij[2:])
+               r.get("weakness_by_class") or "", *aanval(r)]
+        sleutel = (naam, *rij[2:14])
         if sleutel in gezien:
             continue
         gezien.add(sleutel)
@@ -188,9 +201,10 @@ def main():
     data = {
         "stand": stand,
         "gemaakt": datetime.date.today().isoformat(),
-        "levels": {k: cfg["levels"][k] for k in ("Attack", "Strength", "Ranged", "Magic", "Necromancy", "Slayer")},
+        "levels": {k: cfg["levels"][k] for k in ("Attack", "Strength", "Defence", "Constitution", "Ranged", "Magic", "Necromancy", "Slayer") if k in cfg["levels"]},
         "monsterVelden": ["naam", "versie", "combat", "lp", "defence", "armour", "melee", "ranged", "magic",
-                          "zwakteAff", "zwakte", "slayer", "undead", "zwakteKlasse"],
+                          "zwakteAff", "zwakte", "slayer", "undead", "zwakteKlasse",
+                          "aanvalStijl", "aanvalAcc", "aanvalMax", "aanvalTicks"],
         "monsters": monsters(kb),
         "abilities": abilities(kb),
         "spreuken": spreuken(kb),

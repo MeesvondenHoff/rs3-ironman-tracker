@@ -40,4 +40,14 @@ describe("schadecalculator", () => {
     expect(met.p.gearBonus).toBeGreaterThan(0);
     expect(met.dps).toBeGreaterThan(zonder.dps);
   });
+  it("schat inkomende schade: magic-armour geeft affinity 60, protect halveert", () => {
+    const m = S.zoekMonster("Flesh-hatcher Mhekarnahz", 125000);
+    expect(m.aanvalStijl).toBe("magic");
+    const p = { gear: { head: "Mystic hat", torso: "Mystic robe top", legs: "Mystic robe bottom" } };
+    const zonder = S.inkomend(p, m, { defence: 60, constitution: 65 });
+    const met = S.inkomend(p, m, { defence: 60, constitution: 65, bescherming: true });
+    expect(zonder.aff).toBe(60);
+    expect(met.dps).toBeCloseTo(zonder.dps / 2, 5);
+    expect(S.inkomend({ gear: {} }, m, { defence: 60 }).aff).toBe(55);
+  });
 });

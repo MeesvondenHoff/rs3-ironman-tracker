@@ -222,6 +222,38 @@
     return Math.min(s.max_kills_per_uur || 400, (3600 * (s.efficientie ?? 0.8)) / (lp / dps + (s.overhead_per_kill_s ?? 6)));
   }
 
+  // ---- Inkomende schade (wat het monster op jou doet) ----
+  // Wiki Affinity (player affinity): per armourklasse 50/60/70 tegen elke aanvalsstijl, gewogen naar armour;
+  // Hit chance: H = aff x accuracy / (armour van gear + f(Defence)). Gemiddelde hit = helft van de max hit
+  // (aanname, de wiki geeft geen verdeling). Specials met een telegraph worden ontweken verondersteld.
+  const AFF_TEGEN = {
+    melee:  { melee: 60, ranged: 70, magic: 50, necromancy: 60, hybrid: 60 },
+    ranged: { melee: 50, ranged: 60, magic: 70, necromancy: 60, hybrid: 60 },
+    magic:  { melee: 70, ranged: 50, magic: 60, necromancy: 60, hybrid: 60 },
+    necromancy: { melee: 60, ranged: 60, magic: 60, necromancy: 60, hybrid: 60 },
+  };
+  function inkomend(p, m, o = {}) {
+    if (!m.aanvalStijl || !m.aanvalAcc || !m.aanvalMax || !m.aanvalTicks) return null;
+    const def = (o.defence ?? D().levels.Defence ?? 1);
+    const tabel = AFF_TEGEN[m.aanvalStijl] || AFF_TEGEN.necromancy;
+    let worn = 0, som = 0;
+    const g = p.gear || {};
+    for (const vak of Object.keys(g)) {
+      const it = item(g[vak]);
+      if (!it || !it[9]) continue;
+      const k = it[2] === "none" ? "hybrid" : it[2];
+      worn += it[9]; som += it[9] * (tabel[k] ?? 60);
+    }
+    const aff = worn ? som / worn : 55;
+    const armour = Math.floor(worn + f(def));
+    const h = Math.min(1, aff * m.aanvalAcc / armour / 100);
+    const bid = o.bescherming ? 0.5 : 1;
+    const perHit = m.aanvalMax * 0.5 * bid;
+    const dps = h * perHit / (m.aanvalTicks * 0.6);
+    const lp = (o.constitution ?? D().levels.Constitution ?? 10) * 100;
+    return { stijl: m.aanvalStijl, aff: Math.round(aff), armour, worn: Math.round(worn), h, perHit, dps, lp, bid };
+  }
+
   const PROFIEL_KEY = "schade-profiel-v1";
   function leesProfiel() {
     try { return JSON.parse(localStorage.getItem(PROFIEL_KEY) || "null"); } catch (e) { return null; }
@@ -240,5 +272,5 @@
   }
 
   g.SCHADE = { f, gL, STIJLEN, zoekMonster, monsterObj, spreuk, abilityDamage, accuracy, affiniteit, hitkans,
-    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, PROFIEL_KEY };
+    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, inkomend, PROFIEL_KEY };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -60,6 +60,12 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .figs .num{font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;white-space:nowrap}
 .figs small{color:var(--mute);font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
+.inkom{margin-top:18px;padding-top:12px;border-top:2px dashed var(--rule)}
+.ikop{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:baseline}
+.ikop b{font:800 22px "Big Shoulders Display",Impact,sans-serif}
+.pf{display:flex;gap:6px;align-items:center;font-size:15px;color:var(--mute);min-height:40px}
+.inkom .figs{border-top:0;margin-top:6px;padding-top:0}
+.inkom .num{color:var(--melee);font-size:clamp(26px,3vw,36px)!important}
 .panel{background:var(--plate);border:1px solid var(--rule);border-radius:10px;padding:16px}
 .panel h2{font-size:26px}
 .form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 14px}
@@ -136,6 +142,16 @@ footer{color:var(--mute);font-size:14px}
       <div><span class="num" id="fGem"></span><small>gemiddeld per ability</small></div>
       <div><span class="num" id="fAd"></span><small>ability damage</small></div>
       <div><span class="num" id="fHit"></span><small>trefkans</small></div>
+    </div>
+    <div class="inkom" id="inkom">
+      <div class="ikop"><b>Wat hij op jou doet</b><label class="pf"><input type="checkbox" id="bescherm"> Protect-prayer aan</label></div>
+      <div class="figs">
+        <div><span class="num" id="iDps"></span><small>schade op jou per seconde</small></div>
+        <div><span class="num" id="iKill"></span><small>schade op jou per kill</small></div>
+        <div><span class="num" id="iEten"></span><small id="iEtenTxt">eten per kill</small></div>
+        <div><span class="num" id="iHit"></span><small>zijn trefkans op jou</small></div>
+      </div>
+      <p class="sub" id="iTxt" style="margin:8px 0 0"></p>
     </div>
     <p class="warn" id="waarsch" hidden></p>
   </div>
@@ -400,6 +416,7 @@ function knoppen() {
   el.innerHTML = ST.map(s => `<button type="button" data-s="${s}" aria-pressed="${P.stijl === s}">${S.STIJLEN[s].naam}</button>`).join('');
 }
 const kies = s => { P.stijl = s; open = null; document.getElementById('kies').hidden = true; teken(); };
+document.getElementById('bescherm').addEventListener('change', e => { P.bescherm = e.target.checked; teken(); });
 document.getElementById('stijl').addEventListener('click', e => { const b = e.target.closest('button'); if (b) kies(b.dataset.s); });
 document.getElementById('cmp').addEventListener('click', e => { const b = e.target.closest('.row'); if (b) kies(b.dataset.s); });
 
@@ -426,6 +443,22 @@ function teken(heelPaneel = true) {
   document.getElementById('fGem').textContent = nl(r.dps * 1.8);
   document.getElementById('fAd').textContent = nl(r.ad);
   document.getElementById('fHit').textContent = nl(r.hk.h * 100) + '%';
+  // Inkomende schade
+  const bes = P.bescherm !== false;
+  document.getElementById('bescherm').checked = bes;
+  const ik = S.inkomend(p, m, {bescherming: bes});
+  document.getElementById('inkom').hidden = !ik;
+  if (ik) {
+    const perKill = r.dps ? ik.dps * m.lp / r.dps : Infinity;
+    const eten = isFinite(perKill) ? Math.max(0, perKill - ik.lp * 0.5) : Infinity;
+    document.getElementById('iDps').textContent = nl(ik.dps);
+    document.getElementById('iKill').textContent = isFinite(perKill) ? nl(perKill) : '-';
+    document.getElementById('iEten').textContent = isFinite(eten) ? nl(Math.ceil(eten / 750)) + ' / ' + nl(Math.ceil(eten / 1400)) : '-';
+    document.getElementById('iEtenTxt').textContent = 'eten per kill (tuna 750 / swordfish 1.400)';
+    document.getElementById('iHit').textContent = nl(ik.h * 100) + '%';
+    const stl = {melee: 'melee', ranged: 'ranged', magic: 'magic', necromancy: 'necromancy'}[ik.stijl] || ik.stijl;
+    document.getElementById('iTxt').textContent = `Hij valt aan met ${stl}: max ${nl(m.aanvalMax)} per ${nl(m.aanvalTicks * 0.6, 1)} s, accuracy ${nl(m.aanvalAcc)}. Jouw armour ${nl(ik.armour)} (gear ${nl(ik.worn)} + Defence ${D.levels.Defence}), affinity ${ik.aff}${bes ? ', protect-prayer halveert zijn schade' : ''}. Gemiddelde hit = helft van de max (aanname); specials die je ontwijkt tellen niet mee. Eten: wat je LP (${nl(ik.lp)}) niet opvangt, met een halve balk als buffer.`;
+  }
   const w = [];
   if (r.hk.ruw < 0.01) w.push('Trefkans onder 1%: al je aanvallen missen. Kies een andere stijl of een hoger wapentier.');
   else if (r.hk.h < 0.5) w.push(`Lage trefkans: van elke hit komt maar ${nl(r.hk.h * 100)}% aan. Een hoger wapentier of de zwakte van het monster helpt het meest.`);
@@ -462,7 +495,7 @@ function teken(heelPaneel = true) {
   document.getElementById('som').innerHTML = som.map(([a, b, c]) => `<tr><td>${esc(a)}</td><td class="sub">${esc(b)}</td><td class="r">${esc(c)}</td></tr>`).join('');
   document.getElementById('ijkTxt').textContent = p.ijk !== 1
     ? `${S.STIJLEN[s].naam} is geijkt: het model maal ${nl(p.ijk, 2)}.`
-    : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${isFinite(sec) ? nl(sec, 1) + ' s' : 'eeuwig'}.`;
+    : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${r.dps ? nl(m.lp / r.dps, 1) + ' s' : 'eeuwig'}.`;
   S.bewaarProfiel(P);
 }
 
