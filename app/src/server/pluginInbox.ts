@@ -43,6 +43,13 @@ export interface PluginEvent {
   text: string;
 }
 
+/** Eén gedragen item uit de worn-equipment-inventory (slot is 1-geteld, zoals Inv:GetSlot). */
+export interface PluginGearItem {
+  slot: number;
+  id: number | null;
+  name: string;
+}
+
 /** Wat de plugin stuurt, na validatie. */
 export interface PluginSync {
   v: 1;
@@ -51,6 +58,8 @@ export interface PluginSync {
   skills: PluginSkill[];
   quests: PluginQuest[] | null;
   events: PluginEvent[];
+  /** Gedragen gear; null als deze bundel geen gear bevat (dan blijft de vorige staan). */
+  gear: PluginGearItem[] | null;
 }
 
 /** Inhoud van .plugin/latest.json (ook het antwoord van GET /api/plugin/latest). */
@@ -65,6 +74,9 @@ export interface StoredPluginSnapshot {
   quests: PluginQuest[] | null;
   /** ISO-tijd van de verzending waarin `quests` zat. */
   questsAt: string | null;
+  /** Laatst bekende gedragen gear (voor de schadecalculator). */
+  gear?: PluginGearItem[] | null;
+  gearAt?: string | null;
 }
 
 const STATUSES = new Set<string>(["COMPLETED", "STARTED", "NOT_STARTED"]);
@@ -95,6 +107,11 @@ function parseQuest(x: unknown): PluginQuest | null {
   };
 }
 
+function parseGear(x: unknown): PluginGearItem | null {
+  if (!isObj(x) || !isInt(x.slot) || x.slot < 1 || x.slot > 40 || typeof x.name !== "string" || cleanName(x.name) === "") return null;
+  return { slot: x.slot, id: isInt(x.id) ? x.id : null, name: cleanName(x.name).slice(0, 120) };
+}
+
 function parseEvent(x: unknown, nowSec: number): PluginEvent | null {
   if (!isObj(x) || typeof x.kind !== "string" || !KINDS.has(x.kind) || typeof x.text !== "string") return null;
   return { at: isNum(x.at) && x.at > 0 ? Math.floor(x.at) : nowSec, kind: x.kind as PluginEventKind, text: x.text.slice(0, 500) };
@@ -112,6 +129,7 @@ export function validateSync(body: unknown, now: Date = new Date()): { ok: true;
   const nowSec = Math.floor(now.getTime() / 1000);
   const skills = body.skills.map(parseSkill).filter((s): s is PluginSkill => s !== null);
   const quests = Array.isArray(body.quests) ? body.quests.map(parseQuest).filter((q): q is PluginQuest => q !== null) : null;
+  const gear = Array.isArray(body.gear) ? body.gear.map(parseGear).filter((g): g is PluginGearItem => g !== null).slice(0, 40) : null;
   const events = Array.isArray(body.events) ? body.events.map((e) => parseEvent(e, nowSec)).filter((e): e is PluginEvent => e !== null) : [];
   return {
     ok: true,
@@ -122,6 +140,7 @@ export function validateSync(body: unknown, now: Date = new Date()): { ok: true;
       skills,
       quests,
       events,
+      gear,
     },
   };
 }
@@ -140,6 +159,8 @@ export function nextSnapshot(sync: PluginSync, prev: StoredPluginSnapshot | null
     skills: sync.skills.length > 0 || !same ? sync.skills : prev!.skills,
     quests: sync.quests ?? (keepQuests ? prev!.quests : null),
     questsAt: sync.quests ? receivedAt : keepQuests ? prev!.questsAt : null,
+    gear: sync.gear ?? (same ? prev!.gear ?? null : null),
+    gearAt: sync.gear ? receivedAt : same ? prev!.gearAt ?? null : null,
   };
 }
 

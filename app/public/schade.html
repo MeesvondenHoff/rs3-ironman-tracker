@@ -79,6 +79,7 @@ h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
 .tabs button[aria-selected=true]{background:linear-gradient(var(--plate2),var(--plate));color:var(--gold);border-color:var(--edge);border-bottom:2px solid var(--plate2)}
 .tabp{background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-top:0;border-radius:0 0 6px 6px;padding:18px}
 .tabp .lo{margin:0;padding:0;border:0}
+#plakVak{margin-top:8px;display:grid;gap:8px}#plakVak textarea{font:15px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;padding:8px;width:100%}.imp .btn{min-height:38px;font-size:14px}
 .buffs{margin-top:12px;padding-top:10px;border-top:2px dashed var(--rule)}.buffs .chips{margin-top:0}.buffs select{min-height:36px;border-radius:999px;font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
 .lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
@@ -199,6 +200,9 @@ footer{color:var(--mute);font-size:14px}
       <button type="button" class="btn" id="kiesDicht">Klaar</button>
     </div>
     <p class="gsom" id="gsom"></p>
+    <div class="vrow imp"><button type="button" class="btn l" id="gameGear">Gear uit de game</button><button type="button" class="btn l" id="plakOpen">Lijst plakken</button></div>
+    <div id="plakVak" hidden><textarea id="plakTxt" rows="5" placeholder="Eén itemnaam per regel, bijv.&#10;Mystic wand&#10;Anti-dragon shield&#10;Mystic hat" aria-label="Itemnamen"></textarea><button type="button" class="btn" id="plakZet">Zet in mijn gear</button></div>
+    <p class="sub" id="impTxt" hidden></p>
     <div class="buffs"><h3>Buffs</h3><div class="chips" id="buffs"></div><p class="sub" id="bufTxt" style="margin:6px 0 0"></p></div>
   </form>
 </div></section>
@@ -670,6 +674,49 @@ function tekenLevels() {
     <tr><td>Kills/u</td>${[0, 5, 10, 20].map(k => { const v = S.killsPerUur(cur.pts[k], lp, sInst()); return `<td class="r">${nl(v, v < 10 ? 1 : 0)}</td>`; }).join('')}</tr></tbody></table>
     <p class="sub" style="margin-top:8px">Met dezelfde gear en buffs; nieuwe abilities en de hogere potionboost tellen mee. Een hoger level laat je ook betere gear dragen: zie Upgrades.</p>`;
 }
+
+// ---- Gear importeren: uit de game (plugin "Ons Pap sync" via de tracker-app) of een geplakte lijst ----
+let ITEM_LC = null;
+function vindItem(naam) {
+  if (!ITEM_LC) ITEM_LC = new Map(I.map(i => [i[0].toLowerCase(), i]));
+  const n = String(naam).replace(/ /g, ' ').trim().toLowerCase();
+  if (!n) return null;
+  for (const v of [n, n.replace(/ \((charged|uncharged|o|or|i|e|t\d+|\d+)\)$/, ''), n.replace(/ \+\d+$/, '')]) if (ITEM_LC.has(v)) return ITEM_LC.get(v);
+  return null;
+}
+const STIJL_VAN_KL = {magic: 'magic', melee: 'melee', ranged: 'ranged', necromancy: 'necro'};
+function zetGearVanNamen(namen, bron) {
+  const g = {}, mis = [];
+  let st = P.stijl;
+  for (const naam of namen) {
+    const it = vindItem(naam);
+    if (!it) { mis.push(naam); continue; }
+    const vak = it[1] === 'schild' ? 'oh' : it[1];
+    if (vak === '2h') { delete g.mh; delete g.oh; }
+    if ((vak === 'mh' || vak === 'oh') && g['2h']) delete g['2h'];
+    g[vak] = it[0];
+    if (['mh', '2h'].includes(it[1]) && STIJL_VAN_KL[it[2]]) st = STIJL_VAN_KL[it[2]];
+  }
+  const t = document.getElementById('impTxt'); t.hidden = false;
+  if (!Object.keys(g).length) { t.textContent = `Geen enkel item herkend${mis.length ? ': ' + mis.join(', ') : ''}.`; return; }
+  P.stijl = st; P.stijlen[st].gear = g; open = null; document.getElementById('kies').hidden = true;
+  t.textContent = `${bron}: ${Object.keys(g).length} items in je ${S.STIJLEN[st].naam}-gear gezet.` + (mis.length ? ` Niet herkend (geen combatbonus of andere naam): ${mis.join(', ')}.` : '');
+  teken();
+}
+document.getElementById('plakOpen').addEventListener('click', () => { const v = document.getElementById('plakVak'); v.hidden = !v.hidden; if (!v.hidden) document.getElementById('plakTxt').focus(); });
+document.getElementById('plakZet').addEventListener('click', () => zetGearVanNamen(document.getElementById('plakTxt').value.split(/\n|,|;/), 'Geplakt'));
+document.getElementById('gameGear').addEventListener('click', async () => {
+  const t = document.getElementById('impTxt'); t.hidden = false; t.textContent = 'Gear ophalen…';
+  try {
+    const r = await fetch('/api/plugin/latest', {cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status === 404 ? 'nog niets van de plugin ontvangen' : 'status ' + r.status);
+    const j = await r.json();
+    if (!Array.isArray(j.gear) || !j.gear.length) { t.textContent = 'De plugin heeft nog geen gear gestuurd. Log in met de plugin aan en wacht een paar seconden.'; return; }
+    zetGearVanNamen(j.gear.map(x => x.name), `Uit de game (${new Date(j.gearAt || j.receivedAt).toLocaleTimeString('nl-NL', {hour: '2-digit', minute: '2-digit'})})`);
+  } catch (e) {
+    t.textContent = `Gear uit de game werkt alleen in de tracker-app op je eigen computer (npm run dev) met de plugin "Ons Pap sync" aan (${e.message || e}). Hier kun je de lijst plakken.`;
+  }
+});
 
 function tekenBuffs(r) {
   const B = P.buffs, st = P.stijl, b = r.buf || {namen: []}, lv = {...D.levels, Prayer: B.Prayer, Herblore: B.Herblore};

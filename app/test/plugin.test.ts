@@ -335,8 +335,20 @@ describe("validateSync en nextSnapshot", () => {
       v: 1, account: "Iemand", sentAt: null, receivedAt: "2026-11-12T19:00:00.000Z", skills: [],
       quests: [{ id: 1, name: "A", status: "COMPLETED", questPoints: 1, members: true, difficulty: null, eligible: null }], questsAt: "2026-11-12T19:00:00.000Z",
     };
-    const next = nextSnapshot({ v: 1, account: "Ons Pap", sentAt: null, skills: [], quests: null, events: [] }, prev);
+    const next = nextSnapshot({ v: 1, account: "Ons Pap", sentAt: null, skills: [], quests: null, events: [], gear: null }, prev);
     expect(next.quests).toBeNull();
     expect(next.questsAt).toBeNull();
+  });
+
+  it("bewaart gedragen gear en houdt die vast als een bundel er geen heeft", () => {
+    const r = validateSync({ v: 1, account: "redjohndeere", skills: [], gear: [{ slot: 4, id: 1405, name: "Mystic\u00a0wand" }, { slot: 0, name: "x" }, { slot: 5 }] });
+    expect(r.ok).toBe(true);
+    if (!r.ok) return;
+    expect(r.value.gear).toEqual([{ slot: 4, id: 1405, name: "Mystic wand" }]);
+    const eerste = nextSnapshot(r.value, null, new Date("2026-12-10T14:00:00Z"));
+    expect(eerste.gearAt).toBe("2026-12-10T14:00:00.000Z");
+    const daarna = nextSnapshot({ ...r.value, gear: null }, eerste, new Date("2026-12-10T14:01:00Z"));
+    expect(daarna.gear).toEqual(eerste.gear);
+    expect(daarna.gearAt).toBe("2026-12-10T14:00:00.000Z");
   });
 });
