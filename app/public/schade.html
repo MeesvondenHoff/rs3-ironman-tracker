@@ -29,7 +29,8 @@ p{margin:0 0 10px;max-width:68ch}
 a{color:inherit;text-decoration-color:var(--st);text-underline-offset:3px}
 .band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end}
+.top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}.top h1{margin:0;font-size:clamp(24px,2.6vw,32px)}.top .ctl{flex:1;justify-content:flex-end}.top .snel{flex-basis:100%;margin-top:0}
+.kopband{padding-bottom:18px}
 .lede{color:var(--mute)}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .grp{display:inline-flex;border:2px solid var(--edge);box-shadow:0 2px 0 #000;border-radius:8px;overflow:hidden;flex-wrap:wrap}
@@ -47,8 +48,7 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .drop li.kop{cursor:default;font-weight:600;color:var(--mute);font-size:13px;min-height:28px;padding-top:6px}
 .drop li.kop:hover{background:none}
 .snel{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-areas:"t g" "v g";gap:20px 28px;align-items:start}
-.links{display:contents}.target{grid-area:t}.panel{grid-area:g}.vgl{grid-area:v}
+.main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 24px;align-items:stretch}
 .target,.panel{position:relative;overflow:hidden;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5)}
 .target{padding:18px 18px 14px}
 .target>*:not(.bossbg){position:relative}
@@ -63,6 +63,21 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .figs div{display:flex;flex-direction:column}
 .figs .num{font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;white-space:nowrap}
 .figs small{color:var(--mute);font-size:14px}
+.kern{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin-top:12px;align-items:end}
+.kern div{display:flex;flex-direction:column}
+.kern .num{font-size:clamp(34px,4vw,52px);font-weight:800;line-height:1;white-space:nowrap}
+.kern .k1 .num{font-size:clamp(56px,7.5vw,92px);color:var(--st);text-shadow:0 3px 0 #000,0 0 24px color-mix(in srgb,var(--st) 35%,transparent)}
+.kern small{color:var(--mute);font-size:14px}
+.kern.in{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:6px}
+.kern.in .num{color:var(--melee);font-size:clamp(30px,3.4vw,42px)}
+.det{color:var(--mute);font-size:15px;margin:10px 0 0}.det b{color:var(--ink);font-weight:600}
+details.uitleg{margin-top:6px}details.uitleg summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px;display:flex;align-items:center;list-style:none}details.uitleg summary::-webkit-details-marker{display:none}details.uitleg summary::before{content:"▸";margin-right:6px;color:var(--gold)}details.uitleg[open] summary::before{content:"▾"}
+h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--edge)}
+.tabs button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--rule);border-bottom:0;border-radius:6px 6px 0 0;background:linear-gradient(#2c241a,#1b150f);color:var(--mute);cursor:pointer;margin-bottom:-2px}
+.tabs button[aria-selected=true]{background:linear-gradient(var(--plate2),var(--plate));color:var(--gold);border-color:var(--edge);border-bottom:2px solid var(--plate2)}
+.tabp{background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-top:0;border-radius:0 0 6px 6px;padding:18px}
+.tabp .lo{margin:0;padding:0;border:0}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
 .lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
 .vlijst{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
@@ -138,51 +153,38 @@ td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .btn.l{background:linear-gradient(#3a2f21,#251d14);color:var(--ink)}
 .scroll{overflow-x:auto}
 footer{color:var(--mute);font-size:14px}
-@media(max-width:900px){.top,.main,.two{grid-template-columns:minmax(0,1fr)}.main{grid-template-areas:"t" "g" "v"}}
-@media(max-width:600px){.row{grid-template-columns:6.5em minmax(0,1fr) 5.2em}.row .kph{display:none}.form{grid-template-columns:minmax(0,1fr)}.hoofd .num{font-size:52px}table{font-size:14px}}
+@media(max-width:900px){.main,.two{grid-template-columns:minmax(0,1fr)}.top .ctl{justify-content:flex-start;flex-basis:100%}.top .zk{width:100%}}
+@media(max-width:600px){.row{grid-template-columns:6.5em minmax(0,1fr) 5.2em}.row .kph{display:none}.form{grid-template-columns:minmax(0,1fr)}.kern .k1 .num{font-size:52px}.tabs{flex-wrap:nowrap;overflow-x:auto}.tabs button{padding:0 10px;font-size:14px;white-space:nowrap}.grp{width:100%}.grp button{flex:1}table{font-size:14px}}
 </style>
 </head>
 <body>
-<header class="band"><div class="wrap top">
-  <div>
-    <h1 id="kop">Hoe hard sla jij?</h1>
-    <p class="lede" id="lede">Kies een monster en een stijl. De calculator rekent met de wiki-formules voor trefkans en ability damage en speelt je Revolution-balk na.</p>
-  </div>
+<header class="band kopband"><div class="wrap top">
+  <h1 id="kop">Schadecalculator</h1>
   <div class="ctl">
     <div class="zk"><input id="zoek" role="combobox" aria-expanded="false" aria-controls="zoekDrop" placeholder="Zoek een monster of boss" aria-label="Monster" autocomplete="off"><ul class="drop" id="zoekDrop" role="listbox" hidden></ul></div>
     <div class="grp" role="group" aria-label="Stijl" id="stijl"></div>
-    <div class="snel" id="snel" aria-label="Snel kiezen"></div>
   </div>
+  <div class="snel" id="snel" aria-label="Snel kiezen"></div>
 </div></header>
 
 <section class="band" style="padding-top:0"><div class="wrap main">
-  <div class="links">
   <div class="target" aria-live="polite"><img class="bossbg" id="bossbg" alt="" hidden>
     <div class="tname"><b id="mnaam"></b><span id="minfo"></span></div>
-    <div class="hoofd"><span class="num" id="fDps"></span><small>schade per seconde</small></div>
-    <div class="figs">
-      <div><span class="num" id="fMin"></span><small>schade per minuut</small></div>
-      <div><span class="num" id="fGem"></span><small>gemiddeld per ability</small></div>
-      <div><span class="num" id="fAd"></span><small>ability damage</small></div>
-      <div><span class="num" id="fHit"></span><small>trefkans</small></div>
+    <div class="kern">
+      <div class="k1"><span class="num" id="fDps"></span><small>schade per seconde</small></div>
+      <div><span class="num" id="fKph"></span><small>kills per uur</small></div>
     </div>
+    <p class="det">Trefkans <b id="fHit"></b> · ability damage <b id="fAd"></b></p>
     <div class="inkom" id="inkom">
-      <div class="ikop"><b>Wat hij op jou doet</b><label class="pf"><input type="checkbox" id="bescherm"> Protect-prayer aan</label></div>
-      <div class="figs">
-        <div><span class="num" id="iDps"></span><small>schade op jou per seconde</small></div>
+      <div class="ikop"><b>Wat hij op jou doet</b><label class="pf"><input type="checkbox" id="bescherm"> Protect-prayer</label></div>
+      <div class="kern in">
         <div><span class="num" id="iKill"></span><small>schade op jou per kill</small></div>
         <div><span class="num" id="iEten"></span><small id="iEtenTxt">eten per kill</small></div>
-        <div><span class="num" id="iHit"></span><small>zijn trefkans op jou</small></div>
       </div>
-      <p class="sub" id="iTxt" style="margin:8px 0 0"></p>
+      <p class="det">Zijn trefkans <b id="iHit"></b> · <b id="iDps"></b> per seconde</p>
+      <details class="uitleg"><summary>Hoe is dit berekend?</summary><p class="sub" id="iTxt"></p></details>
     </div>
     <p class="warn" id="waarsch" hidden></p>
-  </div>
-  <div class="vgl">
-    <h2 id="vkop">Welke stijl past bij dit monster?</h2>
-    <p class="sub">Elke stijl met zijn eigen instellingen. Klik een rij om die stijl te kiezen; het muntenbord rekent met de stijl die je hier kiest.</p>
-    <div class="cmp" id="cmp"></div>
-  </div>
   </div>
 
   <form class="panel" id="paneel" onsubmit="return false">
@@ -195,46 +197,67 @@ footer{color:var(--mute);font-size:14px}
       <button type="button" class="btn" id="kiesDicht">Klaar</button>
     </div>
     <p class="gsom" id="gsom"></p>
+  </form>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Meer" id="tabs">
+    <button type="button" role="tab" id="t-lo" aria-controls="p-lo" data-t="lo">Loadouts</button>
+    <button type="button" role="tab" id="t-vgl" aria-controls="p-vgl" data-t="vgl">Stijlen vergelijken</button>
+    <button type="button" role="tab" id="t-set" aria-controls="p-set" data-t="set">Levels en balk</button>
+    <button type="button" role="tab" id="t-som" aria-controls="p-som" data-t="som">Rekensom en ijken</button>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-lo" aria-labelledby="t-lo">
     <div class="lo">
-      <h3>Loadouts</h3>
-      <div class="losave"><input id="loNaam" placeholder="Naam, bijv. KBD magic" aria-label="Naam van de loadout" maxlength="40"><button type="button" class="btn" id="loZet">Opslaan</button></div>
+      <div class="losave"><input id="loNaam" placeholder="Naam, bijv. KBD magic" aria-label="Naam van de loadout" maxlength="40"><button type="button" class="btn" id="loZet">Huidige gear opslaan</button></div>
       <div class="vrow"><button type="button" class="btn l" id="loVoorstel">Stel de beste loadout voor (binnen je levels)</button>
       <label class="pf"><input type="checkbox" id="loHaal" checked> alleen te kopen of zelf te maken</label></div>
       <p class="sub" id="loVtxt" style="margin:8px 0 0" hidden></p>
       <div id="loLijst"></div>
     </div>
-    <details class="hand" id="hand"><summary>Levels en handmatige waarden</summary>
-    <div class="form" id="velden"></div></details>
-    <p class="sub" style="margin:12px 0 0">Revolution-balk (klik om een ability uit te zetten):</p>
-    <div class="chips" id="chips"></div>
-  </form>
-</div></section>
-
-<section class="band" style="background:var(--plate);border-top:1px solid var(--rule)"><div class="wrap two">
-  <div>
-    <h2>De rekensom</h2>
-    <div class="scroll"><table><thead><tr><th>Stap</th><th>Formule</th><th class="r" style="text-align:right">Waarde</th></tr></thead><tbody id="som"></tbody></table></div>
-    <h2 style="margin-top:28px">Ijk aan je echte kill</h2>
-    <p>Het model kent geen buffs, prayers of conjures en gaat uit van een perfecte balk. Klok één kill in-game en vul de tijd in: daarna rekent alles voor deze stijl met jouw tempo.</p>
-    <div class="ijk">
-      <label for="ijkS">Seconden voor één kill<input id="ijkS" type="number" min="1" step="1" inputmode="numeric"></label>
-      <button type="button" class="btn" id="ijkZet">Ijk deze stijl</button>
-      <button type="button" class="btn l" id="ijkWeg">Ijking wissen</button>
-    </div>
-    <p class="sub" id="ijkTxt" style="margin-top:10px"></p>
-    <h2 style="margin-top:22px">Kills per uur</h2>
-    <div class="form">
-      <label>Overhead per kill (s)<input id="sOver" type="number" min="0" step="1"></label>
-      <label>Deel van het uur vechten (%)<input id="sEff" type="number" min="10" max="100" step="5"></label>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-vgl" aria-labelledby="t-vgl" hidden>
+    <h2 id="vkop">Welke stijl past bij dit monster?</h2>
+    <p class="sub">Elke stijl met zijn eigen gear. Klik een rij om die stijl te kiezen; het muntenbord rekent met de stijl die je hier kiest.</p>
+    <div class="cmp" id="cmp"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-set" aria-labelledby="t-set" hidden>
+    <div class="two">
+      <div><h3>Levels en handmatige waarden</h3><div class="form" id="velden"></div></div>
+      <div>
+        <h3>Revolution-balk</h3><p class="sub" style="margin:0">Klik een ability om hem uit te zetten.</p>
+        <div class="chips" id="chips"></div>
+        <h3 style="margin-top:20px">Kills per uur</h3>
+        <div class="form">
+          <label>Overhead per kill (s)<input id="sOver" type="number" min="0" step="1"></label>
+          <label>Deel van het uur vechten (%)<input id="sEff" type="number" min="10" max="100" step="5"></label>
+        </div>
+      </div>
     </div>
   </div>
-  <div>
-    <h2>Wat erin zit en wat niet</h2>
-    <p>Trefkans: affinity van het monster maal jouw accuracy gedeeld door zijn armour. Sinds maart 2024 is dat in PvM geen raak-of-mis meer: elke hit doet trefkans maal de volle schade.</p>
-    <p>Ability damage volgt de formule van na de Combat Style Modernisation (2 maart 2026). Magic rekent met de laagste van wapentier en spreuktier, dus een T60-staf met Smoke Burst (62) telt als 60.</p>
-    <p>De balk is de wiki-balk voor één doelwit, met de gewone versies van abilities en alleen wat je level toelaat. Buffs (Sunshine telt alleen als schade), prayers, potions behalve de levelboost, conjures, multi-combat en bleeds zitten er niet in.</p>
-    <p>Kills per uur: levenspunten gedeeld door je schade, plus overhead per kill, maal het deel van het uur dat je echt vecht. Dezelfde regel als op het muntenbord.</p>
-    <footer id="voet"></footer>
+  <div class="tabp" role="tabpanel" id="p-som" aria-labelledby="t-som" hidden>
+    <div class="two">
+      <div>
+        <h3>De rekensom</h3>
+        <div class="scroll"><table><thead><tr><th>Stap</th><th>Formule</th><th class="r" style="text-align:right">Waarde</th></tr></thead><tbody id="som"></tbody></table></div>
+        <h3 style="margin-top:22px">Ijk aan je echte kill</h3>
+        <p class="sub">Het model kent geen buffs, prayers of conjures en gaat uit van een perfecte balk. Klok één kill in-game en vul de tijd in: daarna rekent alles voor deze stijl met jouw tempo.</p>
+        <div class="ijk">
+          <label for="ijkS">Seconden voor één kill<input id="ijkS" type="number" min="1" step="1" inputmode="numeric"></label>
+          <button type="button" class="btn" id="ijkZet">Ijk deze stijl</button>
+          <button type="button" class="btn l" id="ijkWeg">Ijking wissen</button>
+        </div>
+        <p class="sub" id="ijkTxt" style="margin-top:10px"></p>
+      </div>
+      <div class="sub">
+        <h3>Wat erin zit en wat niet</h3>
+        <p>Trefkans: affinity van het monster maal jouw accuracy gedeeld door zijn armour. Sinds maart 2024 is dat in PvM geen raak-of-mis meer: elke hit doet trefkans maal de volle schade.</p>
+        <p>Ability damage volgt de formule van na de Combat Style Modernisation (2 maart 2026). Magic rekent met de laagste van wapentier en spreuktier, dus een T60-staf met Smoke Burst (62) telt als 60.</p>
+        <p>De balk is de wiki-balk voor één doelwit, met de gewone versies van abilities en alleen wat je level toelaat. Buffs (Sunshine telt alleen als schade), prayers, potions behalve de levelboost, conjures, multi-combat en bleeds zitten er niet in.</p>
+        <p>Kills per uur: levenspunten gedeeld door je schade, plus overhead per kill, maal het deel van het uur dat je echt vecht. Dezelfde regel als op het muntenbord.</p>
+        <footer id="voet"></footer>
+      </div>
+    </div>
   </div>
 </div></section>
 
@@ -565,13 +588,8 @@ function teken(heelPaneel = true) {
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
   document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
-  document.getElementById('kop').textContent = r.dps ? `${nl(r.dps)} schade per seconde tegen ${m.naam}` : `Met deze ${S.STIJLEN[s].naam} raak je ${m.naam} niet`;
-  document.getElementById('lede').textContent = r.dps
-    ? `Met ${S.STIJLEN[s].naam} komt ${nl(r.hk.h * 100)}% van je schade aan, gemiddeld ${nl(r.dps * 60)} per minuut. Plaats items in je uitrusting of kies een andere stijl; alles rekent meteen mee.`
-    : 'Je trefkans is onder 1%. Kies een andere stijl of een beter wapen.';
   document.getElementById('fDps').textContent = nl(r.dps);
-  document.getElementById('fMin').textContent = nl(r.dps * 60);
-  document.getElementById('fGem').textContent = nl(r.dps * 1.8);
+  document.getElementById('fKph').textContent = r.dps ? nl(kph, kph < 10 ? 1 : 0) : '-';
   document.getElementById('fAd').textContent = nl(r.ad);
   document.getElementById('fHit').textContent = nl(r.hk.h * 100) + '%';
   // Inkomende schade
@@ -645,6 +663,16 @@ over.value = P.over; eff.value = P.eff;
 over.addEventListener('change', () => { P.over = Math.max(0, +over.value || 0); teken(false); });
 eff.addEventListener('change', () => { P.eff = Math.min(100, Math.max(10, +eff.value || 80)); teken(false); });
 document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stand ${D.stand}), gemaakt ${D.gemaakt}. ${D.monsters.length} monsters. Startlevels: hiscores van 9 december 2026.`;
+function tab(t) {
+  document.querySelectorAll('#tabs [role=tab]').forEach(b => { const aan = b.dataset.t === t; b.setAttribute('aria-selected', aan); b.tabIndex = aan ? 0 : -1; document.getElementById('p-' + b.dataset.t).hidden = !aan; });
+}
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) { P.tab = b.dataset.t; tab(P.tab); S.bewaarProfiel(P); } });
+document.getElementById('tabs').addEventListener('keydown', e => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+  const bs = [...document.querySelectorAll('#tabs [role=tab]')], i = bs.findIndex(b => b.getAttribute('aria-selected') === 'true');
+  const n = bs[(i + (e.key === 'ArrowRight' ? 1 : bs.length - 1)) % bs.length]; n.focus(); n.click();
+});
+tab(P.tab || 'lo');
 teken();
 }
 </script>
