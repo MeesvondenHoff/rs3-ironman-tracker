@@ -248,7 +248,7 @@ const zoekRang = (lijst, q, naam, max = 60) => {
 };
 const monsterLabel = m => m[1] ? `${m[0]} (${m[1]})` : m[0];
 const monsterRij = m => ({label: monsterLabel(m), sub: `combat ${m[2]}, ${nl(m[3])} LP`, m});
-const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
+const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Flesh-hatcher Mhekarnahz", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
 const vindt = naam => D.monsters.find(m => m[0].toLowerCase() === naam.toLowerCase());
 const bossRijen = BOSSES.map(vindt).filter(Boolean);
 const SLAYER = ["Abyssal demon", "Aberrant spectre", "Greater demon", "Black demon", "Hellhound", "Gargoyle", "Nechryael", "Ankou", "Banshee", "Desert bandit", "Lesser demon", "Hill giant", "Moss giant", "Fire giant", "Blue dragon", "Black dragon", "Iron dragon", "Steel dragon", "Kalphite worker", "Kalphite soldier", "Cockatrice", "Turoth", "Kurask", "Jelly", "Bloodveld", "Crawling hand", "Cave horror", "Mutated jadinko male", "Vyrewatch", "Dagannoth"].map(vindt).filter(Boolean);
@@ -261,7 +261,7 @@ const huidigMonster = () => {
   return S.monsterObj(r);
 };
 const zoek = document.getElementById('zoek');
-const SNEL = ["King Black Dragon", "Giant mole", "Kalphite Queen", "K'ril Tsutsaroth", "Abyssal demon", "Hellhound"].map(vindt).filter(Boolean);
+const SNEL = ["Flesh-hatcher Mhekarnahz", "King Black Dragon", "Giant mole", "Kalphite Queen", "K'ril Tsutsaroth", "Abyssal demon", "Hellhound"].map(vindt).filter(Boolean);
 document.getElementById('snel').innerHTML = SNEL.map(m => `<button type="button" class="chip" data-n="${esc(m[0])}">${esc(m[0])}</button>`).join('');
 document.getElementById('snel').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const m = vindt(b.dataset.n); P.monster = m[0]; P.lp = m[3]; teken(); });
 
