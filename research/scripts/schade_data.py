@@ -188,6 +188,31 @@ def items(kb: pathlib.Path) -> list:
     return sorted(uit, key=lambda x: x[0].lower())
 
 
+BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Flesh-hatcher Mhekarnahz",
+          "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth",
+          "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast",
+          "Barrows Brothers", "Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"]
+
+
+def iconen_lijst(kb: pathlib.Path, lijst: list) -> dict:
+    """Welk wiki-bestand bij elk item hoort (infobox_item), plus een plaatje per boss; voor haal_iconen.py."""
+    per_pagina: dict[str, list] = {}
+    for r in bucket(kb, "infobox_item"):
+        for img in r.get("image") or []:
+            if isinstance(img, str) and img.startswith("File:"):
+                lst = per_pagina.setdefault(r.get("page_name") or "", [])
+                if img not in lst:
+                    lst.append(img)
+    items = {}
+    for rij in lijst:
+        naam = rij[0]
+        m = re.fullmatch(r"(.*) \((\d+)\)", naam)
+        pagina, nr = (m.group(1), int(m.group(2))) if m and m.group(1) in per_pagina else (naam, 1)
+        imgs = per_pagina.get(pagina) or []
+        items[naam] = imgs[nr - 1] if len(imgs) >= nr else (imgs[0] if imgs else f"File:{pagina}.png")
+    return {"items": items, "bosses": {b: f"File:{b}.png" for b in BOSSES}}
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kennisbank", default="kennisbank")
@@ -219,6 +244,9 @@ def main():
         "// [naam, slot, klasse, tier, aanvalsstijl, strength, ranged, magic, necromancy, armour]\n"
         f"window.SCHADE_ITEMS = {json.dumps(lijst, ensure_ascii=False, separators=(',', ':'))};\n", encoding="utf-8")
     print(f"schade-items.js: {len(lijst)} items")
+    il = iconen_lijst(kb, lijst)
+    pathlib.Path("research/iconen-lijst.json").write_text(json.dumps(il, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    print(f"research/iconen-lijst.json: {len(il['items'])} items, {len(set(il['items'].values()))} bestanden")
     print(f"{a.uit}: {len(data['monsters'])} monsters, {sum(map(len, data['abilities'].values()))} abilities, "
           f"{len(data['spreuken'])} spreuken, {len(tekst) // 1024} KB")
 
