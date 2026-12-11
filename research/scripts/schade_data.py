@@ -180,7 +180,7 @@ def bronnen(kb: pathlib.Path, levels: dict) -> dict:
         val = [v for v in (r.get("store_currency") or []) if isinstance(v, str)]
         if not val or any(v in GEEN_IRON_VALUTA for v in val):
             continue
-        winkel.setdefault(r.get("sold_item") or "", f"winkel: {r.get('page_name')} ({', '.join(val)})")
+        winkel.setdefault(r.get("sold_item") or "", f"shop: {r.get('page_name')} ({', '.join(val)})")
     for r in bucket(kb, "recipe"):
         try:
             j = json.loads(r.get("production_json") or "{}")
@@ -189,7 +189,7 @@ def bronnen(kb: pathlib.Path, levels: dict) -> dict:
         eisen = [(s.get("name"), int(getal(s.get("level")) or 1)) for s in j.get("skills") or [] if isinstance(s, dict)]
         te_hoog = [f"{n} {lv}" for n, lv in eisen if n in levels and lv > levels[n]]
         quest = re.sub(r"\[\[(?:[^]|]*\|)?([^]]*)\]\]", r"\1", j.get("quest") or "")
-        tekst = "maken: " + (", ".join(f"{n} {lv}" for n, lv in eisen) or "zonder skill") + (f" (quest {quest})" if quest else "")
+        tekst = "make: " + (", ".join(f"{n} {lv}" for n, lv in eisen) or "no skill") + (f" (quest {quest})" if quest else "")
         mats = [m.get("name") or m.get("page") for m in j.get("materials") or [] if isinstance(m, dict)]
         for o in j.get("outputs") or []:
             naam = o.get("name") or o.get("page")
@@ -232,7 +232,7 @@ def bronnen(kb: pathlib.Path, levels: dict) -> dict:
                 beste = ["m", tekst]
                 break
             if not beste or beste[0] == "x":
-                beste = ["d", f"{tekst}, met {vast[0]}"]
+                beste = ["d", f"{tekst}, with {vast[0]}"]
         bezig.discard(naam)
         if not beste or (beste[0] != "m" and naam in drop):
             beste = ["d", drop[naam][1]] if naam in drop else beste

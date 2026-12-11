@@ -113,7 +113,7 @@
     const wapen = h2 || mh;
     if (h2) { q.tier = h2[3]; q.wapen = "2h"; zetType(h2); }
     else if (mh) { q.tier = mh[3]; q.wapen = oh ? "dual" : "mh"; zetType(mh); if (oh) q.tierOh = oh[3]; }
-    if (wapen && wapen[2] !== KLASSE[st]) q.gearInfo.let.push(`${wapen[0]} is een ${wapen[2]}-wapen, geen ${KLASSE[st]}`);
+    if (wapen && wapen[2] !== KLASSE[st]) q.gearInfo.let.push(`${wapen[0]} is a ${wapen[2]} weapon, not ${KLASSE[st]}`);
     if (st === "ranged" && wapen) {
       if (ammo && ammo[2] === "ranged") q.ammo = ammo[3];
       else q.ammo = wapen[3];
@@ -252,8 +252,8 @@
       } else b.boostAcc = b.boost;
     }
     const z = ZWAKTE[k.zwak];
-    if (z) { b.vuln = z[1]; b.namen.push(z[2] + (magic < z[0] ? ` (vraagt Magic ${z[0]})` : "")); }
-    if (k.rook) { b.kritExtra = st === "magic" ? 0.15 : 0.06; b.namen.push("Smoke Cloud" + (magic < 74 ? " (vraagt Magic 74)" : "")); }
+    if (z) { b.vuln = z[1]; b.namen.push(z[2] + (magic < z[0] ? ` (requires Magic ${z[0]})` : "")); }
+    if (k.rook) { b.kritExtra = st === "magic" ? 0.15 : 0.06; b.namen.push("Smoke Cloud" + (magic < 74 ? " (requires Magic 74)" : "")); }
     return b;
   }
   function zetBuffs(keuze, lv) { BUF = keuze ? { keuze, lv } : null; }
