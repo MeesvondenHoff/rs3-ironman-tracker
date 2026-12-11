@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RS3 Ironman path</title>
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Cinzel:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same stone-and-gold look as the damage calculator: one hub, one voice.
+   Ironman path = which quest to do next with YOUR levels, and which level unlocks the most. */
+:root{color-scheme:dark;--bg:#110e0a;--plate:#231c14;--plate2:#2e251a;--ink:#ecdfbf;--mute:#ab9b78;--rule:#4b3c28;--iron:#6e5838;--edge:#8a7046;--gold:#f3c24f;--ok:#7fe05c;--nee:#ff8b50;--st:#77acff}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:radial-gradient(1200px 600px at 80% -10%,#2b2216 0,transparent 60%),repeating-linear-gradient(135deg,rgb(255 255 255 / .012) 0 2px,transparent 2px 7px),var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--gold);text-shadow:0 2px 0 #000;margin:0 0 8px}
+h1{font-size:clamp(26px,3vw,36px);font-weight:800}
+h2{font-size:24px;font-weight:800}
+h3{font-size:18px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:inherit;text-decoration-color:var(--gold);text-underline-offset:3px}
+.num{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:800}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sub{color:var(--mute);font-size:14px}
+.hubnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.hubnav a{font:600 14px Barlow,sans-serif;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--mute)}
+.hubnav a[aria-current=page]{border-color:var(--gold);color:var(--gold)}
+.top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+.chip{font:500 14px Barlow,sans-serif;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.panel{background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5);padding:18px}
+.kern{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kern div{display:flex;flex-direction:column}
+.kern .num{font-size:clamp(34px,4vw,52px);line-height:1;color:var(--gold);text-shadow:0 3px 0 #000}
+.kern small{color:var(--mute);font-size:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 24px;align-items:start}
+.qlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.q{border:1px solid var(--rule);border-radius:5px;background:#1b150f;padding:10px 12px;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:4px 10px;align-items:start}
+.q .nr{font:800 22px "Big Shoulders Display",sans-serif;color:var(--gold);line-height:1.1}
+.q b{font-weight:600;font-size:17px}
+.q .meta{color:var(--mute);font-size:13px}
+.q .waarom{color:var(--gold);font-size:14px}
+.q .iron{color:var(--nee);font-size:14px}
+.q details{grid-column:2/-1;font-size:14px;color:var(--mute)}
+.q details summary{cursor:pointer;min-height:28px}
+.q ul{margin:4px 0 0;padding-left:18px}
+.btn{font:600 14px Barlow,sans-serif;min-height:38px;padding:0 12px;border-radius:4px;border:2px solid var(--edge);background:linear-gradient(#3a2f21,#251d14);color:var(--ink);cursor:pointer;box-shadow:0 2px 0 #000;white-space:nowrap}
+.btn.g{background:linear-gradient(#f6d27a,#c8912c);color:#1a1208}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--st);outline-offset:2px}
+.knelp{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.knelp li{border-bottom:1px solid var(--rule);padding-bottom:8px}
+.knelp .kop{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.knelp .kop b{font:700 17px Cinzel,Georgia,serif;color:var(--gold)}
+.knelp .bar{height:8px;background:color-mix(in srgb,var(--rule) 60%,transparent);border-radius:3px;margin:4px 0;overflow:hidden}
+.knelp .bar span{display:block;height:100%;background:var(--gold)}
+.knelp small{color:var(--mute);font-size:13px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;min-height:42px;padding:0 10px}
+#zoek{flex:1 1 240px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font-weight:600;text-align:left;color:var(--mute);padding:6px;border-bottom:2px solid var(--edge)}
+td{padding:6px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.r,th.r{text-align:right;white-space:nowrap}
+.st-ok{color:var(--ok)}.st-nee{color:var(--nee)}.st-af{color:var(--mute)}
+.mis{color:var(--nee)}
+.scroll{overflow-x:auto;max-height:70vh;overflow-y:auto}
+.vink{width:22px;height:22px;min-height:0;accent-color:var(--gold)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}.kern{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.q{grid-template-columns:24px minmax(0,1fr)}.q .btn{grid-column:2}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<header class="band" style="padding-bottom:12px"><div class="wrap">
+  <nav class="hubnav" aria-label="Hub"><a href="schade.html">Damage calculator</a><a href="pad.html" aria-current="page">Ironman path</a></nav>
+  <div class="top">
+    <h1>Ironman path</h1>
+    <a class="chip" id="acc" href="schade.html"></a>
+  </div>
+  <p class="sub" style="margin-top:6px">Which quest to do next with your levels, and which level unlocks the most. Tick off what you have done; it is stored in this browser, per account.</p>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap panel">
+  <div class="kern">
+    <div><span class="num" id="kAf"></span><small id="kAfT">quests done</small></div>
+    <div><span class="num" id="kQp"></span><small>quest points</small></div>
+    <div><span class="num" id="kNu"></span><small>doable right now</small></div>
+    <div><span class="num" id="kBijna"></span><small>one skill short</small></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap grid2">
+  <div class="panel">
+    <h2>Do next</h2>
+    <p class="sub">Quests you meet the skill requirements for, best first: key ironman unlocks, then XP and rewards per length. Quest prerequisites (other quests) are not in this list yet: the wiki link shows them.</p>
+    <ol class="qlist" id="volgende"></ol>
+    <button type="button" class="btn" id="meer" style="margin-top:10px">Show more</button>
+  </div>
+  <div class="panel">
+    <h2>Level bottlenecks</h2>
+    <p class="sub">Quests that are blocked by one skill only. Train that skill to the level shown and they open up.</p>
+    <ul class="knelp" id="knelp"></ul>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap panel">
+  <h2>All quests</h2>
+  <div class="ctl">
+    <input id="zoek" placeholder="Search a quest" aria-label="Search a quest" autocomplete="off">
+    <select id="filter" aria-label="Filter">
+      <option value="alle">All</option><option value="nu">Doable now</option><option value="dicht">Locked by levels</option><option value="af">Done</option><option value="kern">Key ironman quests</option>
+    </select>
+    <label class="sub"><input type="checkbox" id="mini" checked class="vink"> miniquests</label>
+  </div>
+  <div class="scroll"><table>
+    <thead><tr><th>Done</th><th>Quest</th><th class="hide-s">Length</th><th>Skill requirements</th><th class="r hide-s">XP reward</th></tr></thead>
+    <tbody id="tabel"></tbody>
+  </table></div>
+</div></section>
+
+<footer class="band" style="padding-top:0"><div class="wrap">
+  <p>Data: RuneScape Wiki (quest requirements, rewards, ironman notes), knowledge base of <span id="stand"></span>. Levels: your account from the damage calculator, otherwise the default levels. RS3 only.</p>
+</div></footer>
+
+<script src="hub-data.js"></script>
+<script>
+'use strict';
+const H = window.HUB_DATA;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+const nl = n => Math.round(n).toLocaleString('en-GB');
+const wiki = n => 'https://runescape.wiki/w/' + encodeURIComponent(n.replace(/ /g, '_'));
+
+// Account: hetzelfde profiel als de schadecalculator (localStorage schade-profiel-v1).
+let profiel = null;
+try { profiel = JSON.parse(localStorage.getItem('schade-profiel-v1') || 'null'); } catch (e) { /* privémodus */ }
+const ACC = profiel && profiel.account && profiel.account.levels ? profiel.account : null;
+const LV = Object.assign({}, H.levels, ACC ? ACC.levels : {});
+const SLEUTEL = (ACC ? ACC.naam : 'redjohndeere').toLowerCase();
+document.getElementById('acc').textContent = ACC ? `Account: ${ACC.naam} · change in the calculator` : 'Default levels (redjohndeere) · load your own account';
+document.getElementById('stand').textContent = H.gemaakt;
+
+// Afgevinkte quests per account.
+const KLAAR_KEY = 'hub-klaar-v1';
+let alleKlaar = {};
+try { alleKlaar = JSON.parse(localStorage.getItem(KLAAR_KEY) || '{}') || {}; } catch (e) { alleKlaar = {}; }
+const klaar = new Set(alleKlaar[SLEUTEL] || H.klaar[SLEUTEL] || []);
+const bewaar = () => { alleKlaar[SLEUTEL] = [...klaar]; try { localStorage.setItem(KLAAR_KEY, JSON.stringify(alleKlaar)); } catch (e) { /* privémodus */ } };
+
+const LENGTE = {'Short': 0, 'Short to Medium': 1, 'Medium': 2, 'Medium to Long': 3, 'Long': 4, 'Long to Very Long': 5, 'Very Long': 6, 'Very Long to Extremely Long': 7, 'Extremely Long': 8};
+const qpNu = () => H.quests.reduce((s, q) => s + (klaar.has(q.n) ? q.qp : 0), 0);
+function tekort(q, qp) {
+  const mis = [];
+  for (const [sk, lv] of Object.entries(q.sk)) {
+    if (sk === 'quest points') { if (qp < lv) mis.push(['Quest points', lv, qp]); }
+    else if ((LV[sk] || 1) < lv) mis.push([sk, lv, LV[sk] || 1]);
+  }
+  return mis;
+}
+function score(q) {
+  const xp = Object.values(q.xp).reduce((a, b) => a + b, 0);
+  return (q.kern ? 60 : 0) + Math.min(xp, 60000) / 2500 + q.un.length * 1.5 + q.qp * 2 - (LENGTE[q.len] ?? 3) * 1.2 - (q.mq ? 1 : 0);
+}
+const xpTekst = q => Object.entries(q.xp).sort((a, b) => b[1] - a[1]).map(([s, v]) => `${nl(v)} ${s === 'Skill' ? 'XP lamp/choice' : s}`).join(', ');
+const reqTekst = (q, qp) => {
+  const e = Object.entries(q.sk);
+  if (!e.length) return '<span class="sub">none</span>';
+  return e.map(([s, l]) => { const heb = s === 'quest points' ? qp : (LV[s] || 1); const t = s === 'quest points' ? `${l} QP` : `${s} ${l}`; return heb < l ? `<span class="mis">${esc(t)}</span>` : esc(t); }).join(', ');
+};
+
+let toon = 8;
+function teken() {
+  const qp = qpNu();
+  const echt = H.quests.filter(q => q.n !== 'Unstable Foundations');
+  const open = echt.filter(q => !klaar.has(q.n));
+  const nu = open.filter(q => !tekort(q, qp).length).sort((a, b) => score(b) - score(a));
+  const een = open.filter(q => tekort(q, qp).length === 1);
+  document.getElementById('kAf').textContent = echt.filter(q => klaar.has(q.n)).length;
+  document.getElementById('kAfT').textContent = `of ${echt.length} quests done`;
+  document.getElementById('kQp').textContent = qp;
+  document.getElementById('kNu').textContent = nu.length;
+  document.getElementById('kBijna').textContent = een.length;
+
+  document.getElementById('volgende').innerHTML = nu.slice(0, toon).map((q, i) => `<li class="q">
+    <span class="nr">${i + 1}</span>
+    <div><b><a href="${wiki(q.n)}" target="_blank" rel="noopener">${esc(q.n)}</a></b>
+      <div class="meta">${q.mq ? 'Miniquest' : 'Quest'} · ${esc(q.len || '?')} · ${esc(q.dif || '?')}${q.qp ? ` · ${q.qp} QP` : ''}</div>
+      ${q.kern ? `<div class="waarom">Why: ${esc(q.kern)}</div>` : ''}
+      ${Object.keys(q.xp).length ? `<div class="meta">XP: ${esc(xpTekst(q))}</div>` : ''}
+      ${q.iron ? `<div class="iron">Ironman: ${esc(q.iron)}</div>` : ''}
+    </div>
+    <button type="button" class="btn" data-af="${esc(q.n)}">Done</button>
+    ${q.un.length ? `<details><summary>Rewards and unlocks</summary><ul>${q.un.map(u => `<li>${esc(u)}</li>`).join('')}</ul></details>` : ''}
+  </li>`).join('') || '<li class="sub">Nothing left that fits your levels: see the bottlenecks.</li>';
+  document.getElementById('meer').hidden = nu.length <= toon;
+
+  // Knelpunten: per skill de quests die alleen nog op die skill wachten.
+  const per = {};
+  for (const q of een) { const [sk, lv, heb] = tekort(q, qp)[0]; (per[sk] = per[sk] || {heb, q: []}).q.push([lv, q]); }
+  const rij = Object.entries(per).map(([sk, o]) => { o.q.sort((a, b) => a[0] - b[0]); return [sk, o]; })
+    .sort((a, b) => (a[1].q[0][0] - a[1].heb) - (b[1].q[0][0] - b[1].heb) || b[1].q.length - a[1].q.length).slice(0, 10);
+  const max = Math.max(1, ...rij.map(([, o]) => o.q.length));
+  document.getElementById('knelp').innerHTML = rij.map(([sk, o]) => {
+    const eerste = o.q[0][0], bij = o.q.filter(([l]) => l <= eerste + 5);
+    return `<li><div class="kop"><b>${esc(sk)} ${eerste}</b><span class="sub">now ${o.heb} · ${eerste - o.heb} to go</span></div>
+      <div class="bar"><span style="width:${o.q.length / max * 100}%"></span></div>
+      <small>Opens ${bij.map(([l, q]) => `${esc(q.n)}${l > eerste ? ` (${l})` : ''}${q.kern ? ' ★' : ''}`).join(', ')}${o.q.length > bij.length ? `; ${o.q.length - bij.length} more up to ${sk} ${o.q[o.q.length - 1][0]}` : ''}</small></li>`;
+  }).join('') || '<li class="sub">No quest is blocked by a single skill.</li>';
+
+  // Tabel.
+  const z = document.getElementById('zoek').value.trim().toLowerCase(), f = document.getElementById('filter').value, mini = document.getElementById('mini').checked;
+  const rijen = echt.filter(q => (mini || !q.mq) && (!z || q.n.toLowerCase().includes(z))).filter(q => {
+    const af = klaar.has(q.n), dicht = tekort(q, qp).length > 0;
+    return f === 'alle' || (f === 'af' && af) || (f === 'nu' && !af && !dicht) || (f === 'dicht' && !af && dicht) || (f === 'kern' && q.kern);
+  });
+  document.getElementById('tabel').innerHTML = rijen.map(q => {
+    const af = klaar.has(q.n), dicht = tekort(q, qp).length > 0;
+    return `<tr><td><input type="checkbox" class="vink" data-v="${esc(q.n)}" ${af ? 'checked' : ''} aria-label="${esc(q.n)} done"></td>
+      <td><a href="${wiki(q.n)}" target="_blank" rel="noopener" class="${af ? 'st-af' : dicht ? '' : 'st-ok'}">${esc(q.n)}</a>${q.mq ? ' <span class="sub">(mini)</span>' : ''}${q.kern ? ` <span class="sub" title="${esc(q.kern)}">★</span>` : ''}</td>
+      <td class="hide-s sub">${esc(q.len)}</td><td>${reqTekst(q, qp)}</td>
+      <td class="r hide-s">${nl(Object.values(q.xp).reduce((a, b) => a + b, 0))}</td></tr>`;
+  }).join('');
+}
+document.getElementById('volgende').addEventListener('click', e => { const b = e.target.closest('[data-af]'); if (b) { klaar.add(b.dataset.af); bewaar(); teken(); } });
+document.getElementById('tabel').addEventListener('change', e => { const v = e.target.closest('[data-v]'); if (v) { v.checked ? klaar.add(v.dataset.v) : klaar.delete(v.dataset.v); bewaar(); teken(); } });
+document.getElementById('meer').addEventListener('click', () => { toon += 8; teken(); });
+for (const id of ['zoek', 'filter', 'mini']) document.getElementById(id).addEventListener('input', teken);
+teken();
+</script>
+</body>
+</html>
