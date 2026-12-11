@@ -1,0 +1,39 @@
+Kalphite Queen: File:Kalphite Hive.png -> lair/kalphite-queen.webp (1063x726)
+King Black Dragon: File:KBD lair.png -> lair/king-black-dragon.webp (1600x900)
+Giant mole: File:Falador Mole Lair.png -> lair/giant-mole.webp (1600x900)
+Chaos Elemental: File:Chaos Elemental lair.png bestaat niet
+Chaos Elemental: File:Rogues' Castle.png -> lair/chaos-elemental.webp (1600x900)
+Flesh-hatcher Mhekarnahz: File:Flesh-hatcher Mhekarnahz resource dungeon.png -> lair/flesh-hatcher-mhekarnahz.webp (1600x900)
+Dagannoth Rex: File:Dagannoth Kings lair.png -> lair/dagannoth-rex.webp (1600x845)
+Dagannoth Prime: File:Dagannoth Kings lair.png (al opgehaald)
+Dagannoth Supreme: File:Dagannoth Kings lair.png (al opgehaald)
+Ivar, King of Bones: File:Hollow Hill.png -> lair/ivar--king-of-bones.webp (1600x900)
+K'ril Tsutsaroth: File:Zamorak's Fortress.png -> lair/k-ril-tsutsaroth.webp (1600x900)
+General Graardor: File:Bandos' Stronghold.png -> lair/general-graardor.webp (1600x900)
+Commander Zilyana: File:Saradomin's Encampment.png -> lair/commander-zilyana.webp (1600x900)
+Kree'arra: File:Armadyl's Eyrie.png -> lair/kree-arra.webp (1600x900)
+Queen Black Dragon: File:Queen Black Dragon's lair.png -> lair/queen-black-dragon.webp (1600x826)
+Corporeal Beast: File:Corporeal Beast's Lair.png -> lair/corporeal-beast.webp (1322x558)
+Ahrim the Blighted: File:Ahrim's tomb.png -> lair/ahrim-the-blighted.webp (1543x960)
+Dharok the Wretched: File:Dharok's tomb.png bestaat niet
+Dharok the Wretched: File:Barrows crypts.png -> lair/dharok-the-wretched.webp (1600x900)
+Guthan the Infested: File:Guthan's tomb.png bestaat niet
+Guthan the Infested: File:Barrows crypts.png (al opgehaald)
+Karil the Tainted: File:Karil's tomb.png bestaat niet
+Karil the Tainted: File:Barrows crypts.png (al opgehaald)
+Torag the Corrupted: File:Torag's tomb.png bestaat niet
+Torag the Corrupted: File:Barrows crypts.png (al opgehaald)
+Verac the Defiled: File:Verac's tomb.png -> lair/verac-the-defiled.webp (1600x899)
+Akrisae the Doomed: File:Akrisae's tomb.png bestaat niet
+Akrisae the Doomed: File:Barrows crypts.png (al opgehaald)
+Vindicta: File:Vindicta's lair.png bestaat niet
+Vindicta: File:Heart of Gielinor.png -> lair/vindicta.webp (1600x900)
+Helwyr: File:Helwyr's lair.png bestaat niet
+Helwyr: File:Heart of Gielinor.png (al opgehaald)
+Gregorovic: File:Gregorovic's lair.png bestaat niet
+Gregorovic: File:Heart of Gielinor.png (al opgehaald)
+Araxxor: File:Araxyte Hive.png -> lair/araxxor.webp (1600x900)
+Kalphite King: File:Exiled Kalphite Hive.png -> lair/kalphite-king.webp (1364x701)
+Nex: File:Ancient Prison.png -> lair/nex.webp (1600x900)
+Telos: File:Heart of Gielinor inner chamber.png -> lair/telos.webp (1600x875)
+klaar: 29/29 lairs
