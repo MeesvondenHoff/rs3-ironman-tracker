@@ -51,6 +51,8 @@ input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate
 .main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 24px;align-items:stretch}
 .target,.panel{position:relative;overflow:hidden;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5)}
 .target{padding:18px 18px 14px}
+.pagebg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgb(17 14 10 / .1) 0,rgb(17 14 10 / .45) 40%,rgb(17 14 10 / .88) 90%),var(--lair,none) center top/cover no-repeat;opacity:0;transition:opacity .4s}
+.pagebg.aan{opacity:1}
 .target.lair{background:linear-gradient(90deg,rgb(17 13 9 / .84) 0,rgb(17 13 9 / .55) 55%,rgb(17 13 9 / .2) 100%),linear-gradient(0deg,rgb(17 13 9 / .7),transparent 55%),var(--lair) center/cover no-repeat,var(--plate)}
 .target>*:not(.bossbg){position:relative}
 .bossbg{position:absolute;right:-30px;top:-10px;height:340px;width:auto;max-width:65%;object-fit:contain;opacity:.32;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);filter:saturate(.9)}
@@ -161,6 +163,7 @@ footer{color:var(--mute);font-size:14px}
 </style>
 </head>
 <body>
+<div class="pagebg" id="pagebg" aria-hidden="true"></div>
 <header class="band kopband"><div class="wrap top">
   <h1 id="kop">Schadecalculator</h1>
   <div class="ctl">
@@ -757,8 +760,8 @@ function teken(heelPaneel = true) {
   if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
   if (bf) { if (bb.getAttribute('src') !== 'iconen/' + bf) bb.src = 'iconen/' + bf; bb.hidden = false; } else bb.hidden = true;
-  const tk = document.querySelector('.target'), lr = LAIRS[m.naam];
-  tk.classList.toggle('lair', !!lr); tk.style.setProperty('--lair', lr ? `url("iconen/${lr}")` : 'none');
+  const pg = document.getElementById('pagebg'), lr = LAIRS[m.naam];
+  pg.classList.toggle('aan', !!lr); if (lr) pg.style.setProperty('--lair', `url("iconen/${lr}")`);
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
   document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
