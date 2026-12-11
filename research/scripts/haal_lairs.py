@@ -50,9 +50,13 @@ def main():
     out = pathlib.Path(a.out)
     (out / "lair").mkdir(parents=True, exist_ok=True)
     lijst = json.loads(pathlib.Path(a.lijst).read_text(encoding="utf-8"))
-    klaar = {}
+    klaar, per_bestand = {}, {}
     for boss, kandidaten in lijst.items():
         for b in kandidaten:
+            if b in per_bestand:
+                klaar[boss] = per_bestand[b]
+                print(f"{boss}: {b} (al opgehaald)", flush=True)
+                break
             u = url_van(b)
             time.sleep(0.3)
             if not u:
@@ -62,7 +66,7 @@ def main():
             img.thumbnail((1600, 1600), Image.LANCZOS)
             naam = "lair/" + "".join(c if c.isalnum() else "-" for c in boss.lower()).strip("-") + ".webp"
             img.save(out / naam, quality=78)
-            klaar[boss] = naam
+            klaar[boss] = per_bestand[b] = naam
             print(f"{boss}: {b} -> {naam} ({img.width}x{img.height})", flush=True)
             break
         else:
