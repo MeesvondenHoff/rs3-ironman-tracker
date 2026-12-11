@@ -85,6 +85,8 @@ h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
 .buffs{margin-top:12px;padding-top:10px;border-top:2px dashed var(--rule)}.buffs .chips{margin-top:0}.buffs select{min-height:36px;border-radius:999px;font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
 .klst{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.klst li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}.klst .ok{color:var(--lp-hi)}.klst .nee{color:var(--melee)}.klst .vraag{color:var(--gold)}.klst i{font-style:normal;font-weight:800;font-size:18px;line-height:1.3;text-align:center}
+.acc{flex-basis:100%;margin-top:-4px}.acc .chip{border-color:var(--gold);color:var(--gold)}
+.accvak{flex-basis:100%;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;padding:14px;display:grid;gap:8px;max-width:640px}.accvak textarea{font:14px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;padding:8px;width:100%}
 .oordeel{font:800 22px Cinzel,Georgia,serif;margin:4px 0 6px}
 .rot{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0;padding:0;counter-reset:r}.rot li{counter-increment:r;border:1px solid var(--rule);border-radius:4px;padding:4px 8px;font-size:14px;background:#1b150f}.rot li::before{content:counter(r) ". ";color:var(--mute)}.rot li.Ultimate{border-color:var(--gold)}.rot li.Threshold{border-color:var(--st)}.rot small{color:var(--mute)}
 .hist{display:flex;align-items:flex-end;gap:2px;height:110px;margin:10px 0 4px;border-bottom:1px solid var(--rule)}.hist span{flex:1;background:var(--st);opacity:.8;border-radius:2px 2px 0 0;min-height:1px}
@@ -176,6 +178,20 @@ footer{color:var(--mute);font-size:14px}
     <div class="grp" role="group" aria-label="Stijl" id="stijl"></div>
   </div>
   <div class="snel" id="snel" aria-label="Snel kiezen"></div>
+  <div class="acc"><button type="button" class="chip" id="accKnop" aria-expanded="false" aria-controls="accVak"></button></div>
+  <div class="accvak" id="accVak" hidden>
+    <h3>Rekenen met jouw account</h3>
+    <p class="sub" style="margin:0 0 8px">Vul je naam in: alle levels, buffs, eisen en voorstellen passen zich aan je hiscores aan. Je account wordt alleen in deze browser bewaard.</p>
+    <div class="losave"><input id="accNaam" placeholder="RuneScape-naam" aria-label="RuneScape-naam" maxlength="12" autocomplete="off"><button type="button" class="btn" id="accLaad">Laden</button></div>
+    <label class="pf"><input type="checkbox" id="accIron" checked> Ironman-hiscores (uit: gewone hiscores)</label>
+    <div id="accPlak" hidden>
+      <p class="sub" id="accPlakTxt"></p>
+      <textarea id="accTxt" rows="4" aria-label="Tekst van de hiscores" placeholder="Plak hier de tekst van de hiscores-pagina"></textarea>
+      <button type="button" class="btn" id="accPlakZet">Gebruik deze levels</button>
+    </div>
+    <p class="sub" id="accMeld" hidden></p>
+    <button type="button" class="btn l" id="accReset" style="margin-top:6px">Terug naar de standaardlevels</button>
+  </div>
 </div></header>
 
 <section class="band" style="padding-top:0"><div class="wrap main">
@@ -335,6 +351,10 @@ const D = window.SCHADE_DATA, S = window.SCHADE;
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nl = (v, d = 0) => Number(v).toLocaleString('nl-NL', {maximumFractionDigits: d, minimumFractionDigits: d});
 const ST = ['magic', 'melee', 'ranged', 'necro'];
+// Account: standaard de levels uit de data (redjohndeere); met een eigen naam de hiscores van die speler.
+const STANDAARD_LEVELS = {...D.levels};
+const OPGESLAGEN = S.leesProfiel();
+if (OPGESLAGEN && OPGESLAGEN.account && OPGESLAGEN.account.levels) Object.assign(D.levels, OPGESLAGEN.account.levels);
 const L = D.levels;
 const START = {
   stijl: 'magic', monster: 'King Black Dragon', lp: 45000, over: 6, eff: 80,
@@ -939,6 +959,67 @@ async function deel(i) {
   t.innerHTML = `${gekopieerd ? 'Link gekopieerd.' : 'Kopieer deze link.'} Wie hem opent of plakt bij "Een gedeelde loadout toevoegen" krijgt <b>${esc(l.naam)}</b> met zijn eigen levels.<br><input readonly value="${esc(link)}" style="width:100%;margin-top:6px" aria-label="Deellink" onfocus="this.select()">`;
 }
 
+// ---- Hub: eigen account inladen (hiscores lite: Overall + 29 skills, "rank,level,xp" per regel) ----
+const HISCORE_SKILLS = ["Attack", "Defence", "Strength", "Constitution", "Ranged", "Prayer", "Magic", "Cooking", "Woodcutting", "Fletching", "Fishing", "Firemaking", "Crafting", "Smithing", "Mining", "Herblore", "Agility", "Thieving", "Slayer", "Farming", "Runecrafting", "Hunter", "Construction", "Summoning", "Dungeoneering", "Divination", "Invention", "Archaeology", "Necromancy"];
+function leesHiscores(tekst) {
+  const regels = String(tekst).split(/\r?\n/).map(r => r.trim()).filter(r => /^-?\d+,-?\d+(,-?\d+)?$/.test(r));
+  if (regels.length < HISCORE_SKILLS.length + 1) throw new Error('te weinig regels');
+  const lv = {};
+  HISCORE_SKILLS.forEach((sk, i) => { const n = +regels[i + 1].split(',')[1]; lv[sk] = Math.max(1, n || 1); });
+  if (lv.Constitution < 10) lv.Constitution = 10;
+  return lv;
+}
+const hiscoreUrl = (naam, iron) => `https://secure.runescape.com/m=hiscore${iron ? '_ironman' : ''}/index_lite.ws?player=${encodeURIComponent(naam)}`;
+function zetAccount(naam, lv, bron) {
+  Object.assign(D.levels, lv);
+  P.account = naam ? {naam, levels: lv, at: new Date().toISOString(), bron} : null;
+  for (const st of ST) {
+    const p = P.stijlen[st];
+    p.level = st === 'melee' ? D.levels.Strength : D.levels[S.STIJLEN[st].skill];
+    if (st === 'melee') p.attack = D.levels.Attack;
+  }
+  P.buffs.Prayer = D.levels.Prayer; P.buffs.Herblore = D.levels.Herblore;
+  document.getElementById('bPray').value = P.buffs.Prayer; document.getElementById('bHerb').value = P.buffs.Herblore;
+  zetBuf(); accKnop(); teken();
+}
+function accKnop() {
+  const a = P.account, b = document.getElementById('accKnop');
+  b.textContent = a ? `Account: ${a.naam} (${new Date(a.at).toLocaleDateString('nl-NL', {day: 'numeric', month: 'short'})}) · wijzig` : `Standaardlevels (${D.stand ? 'redjohndeere' : 'voorbeeld'}) · laad je eigen account`;
+}
+document.getElementById('accKnop').addEventListener('click', () => { const v = document.getElementById('accVak'), b = document.getElementById('accKnop'); v.hidden = !v.hidden; b.setAttribute('aria-expanded', !v.hidden); if (!v.hidden) document.getElementById('accNaam').focus(); });
+document.getElementById('accLaad').addEventListener('click', async () => {
+  const naam = document.getElementById('accNaam').value.trim(), iron = document.getElementById('accIron').checked, meld = document.getElementById('accMeld');
+  if (!naam) return;
+  meld.hidden = false; meld.textContent = 'Hiscores ophalen…';
+  try {
+    const r = await fetch(`/api/hiscore/m=hiscore${iron ? '_ironman' : ''}/index_lite.ws?player=${encodeURIComponent(naam)}`);
+    if (r.status === 404) throw new Error('niet gevonden');
+    if (!r.ok) throw new Error('status ' + r.status);
+    zetAccount(naam, leesHiscores(await r.text()), 'hiscores');
+    meld.textContent = `${naam} geladen: total ${nl(Object.values(D.levels).reduce((a, b) => a + b, 0))}.`;
+    document.getElementById('accPlak').hidden = true;
+  } catch (e) {
+    // 404 kan "speler bestaat niet" zijn, maar ook "geen hiscores-doorgifte op deze plek" (preview, losse pagina).
+    meld.hidden = String(e.message) !== 'niet gevonden';
+    meld.textContent = `Niet gevonden via de doorgifte. Staat ${naam} op de ${iron ? 'Ironman-' : 'gewone '}hiscores? Zo niet, zet het vinkje om.`;
+    const u = hiscoreUrl(naam, iron);
+    document.getElementById('accPlak').hidden = false;
+    document.getElementById('accPlakTxt').innerHTML = `Deze pagina kan de hiscores niet zelf ophalen. Open <a href="${esc(u)}" target="_blank" rel="noopener">jouw hiscores-regels</a>, kopieer alle tekst (Ctrl+A, Ctrl+C) en plak die hieronder.`;
+    document.getElementById('accTxt').focus();
+  }
+});
+document.getElementById('accNaam').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('accLaad').click(); } });
+document.getElementById('accPlakZet').addEventListener('click', () => {
+  const meld = document.getElementById('accMeld'); meld.hidden = false;
+  try {
+    const naam = document.getElementById('accNaam').value.trim() || 'Eigen account';
+    zetAccount(naam, leesHiscores(document.getElementById('accTxt').value), 'geplakt');
+    meld.textContent = `${naam} geladen uit de geplakte hiscores.`; document.getElementById('accPlak').hidden = true;
+  } catch (e) { meld.textContent = 'Dit lijkt geen hiscores-tekst: plak alle regels met getallen en komma’s.'; }
+});
+document.getElementById('accReset').addEventListener('click', () => { zetAccount(null, {...STANDAARD_LEVELS}, null); const m = document.getElementById('accMeld'); m.hidden = false; m.textContent = 'Terug op de standaardlevels.'; });
+accKnop();
+
 function teken(heelPaneel = true) {
   knoppen();
   if (heelPaneel) velden();
@@ -1043,7 +1124,7 @@ const over = document.getElementById('sOver'), eff = document.getElementById('sE
 over.value = P.over; eff.value = P.eff;
 over.addEventListener('change', () => { P.over = Math.max(0, +over.value || 0); teken(false); });
 eff.addEventListener('change', () => { P.eff = Math.min(100, Math.max(10, +eff.value || 80)); teken(false); });
-document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stand ${D.stand}), gemaakt ${D.gemaakt}. ${D.monsters.length} monsters. Startlevels: hiscores van 9 december 2026.`;
+document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stand ${D.stand}), gemaakt ${D.gemaakt}. ${D.monsters.length} monsters. Standaardlevels: hiscores van redjohndeere, 9 december 2026; laad bovenaan je eigen account.`;
 function tab(t) {
   if (t === 'lv') setTimeout(tekenLevels, 0);
   if (t === 'up') setTimeout(tekenUpgrades, 0);
