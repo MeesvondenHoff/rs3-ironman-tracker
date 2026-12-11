@@ -1,31 +1,126 @@
 {
-  "Kalphite Queen": ["File:Kalphite Hive.png", "File:Kalphite Hive entrance.png"],
-  "King Black Dragon": ["File:KBD lair.png"],
-  "Giant mole": ["File:Falador Mole Lair.png"],
-  "Chaos Elemental": ["File:Chaos Elemental lair.png", "File:Rogues' Castle.png"],
-  "Flesh-hatcher Mhekarnahz": ["File:Flesh-hatcher Mhekarnahz resource dungeon.png"],
-  "Dagannoth Rex": ["File:Dagannoth Kings lair.png", "File:Waterbirth room.png"],
-  "Dagannoth Prime": ["File:Dagannoth Kings lair.png", "File:Waterbirth room.png"],
-  "Dagannoth Supreme": ["File:Dagannoth Kings lair.png", "File:Waterbirth room.png"],
-  "Ivar, King of Bones": ["File:Hollow Hill.png"],
-  "K'ril Tsutsaroth": ["File:Zamorak's Fortress.png"],
-  "General Graardor": ["File:Bandos' Stronghold.png"],
-  "Commander Zilyana": ["File:Saradomin's Encampment.png"],
-  "Kree'arra": ["File:Armadyl's Eyrie.png"],
-  "Queen Black Dragon": ["File:Queen Black Dragon's lair.png"],
-  "Corporeal Beast": ["File:Corporeal Beast's Lair.png"],
-  "Ahrim the Blighted": ["File:Barrows Town.png"],
-  "Dharok the Wretched": ["File:Barrows Town.png"],
-  "Guthan the Infested": ["File:Barrows Town.png"],
-  "Karil the Tainted": ["File:Barrows Town.png"],
-  "Torag the Corrupted": ["File:Barrows Town.png"],
-  "Verac the Defiled": ["File:Barrows Town.png"],
-  "Akrisae the Doomed": ["File:Barrows Town.png"],
-  "Vindicta": ["File:Vindicta's lair.png", "File:Heart of Gielinor.png"],
-  "Helwyr": ["File:Helwyr's lair.png", "File:Heart of Gielinor.png"],
-  "Gregorovic": ["File:Gregorovic's lair.png", "File:Heart of Gielinor.png"],
-  "Araxxor": ["File:Araxyte Hive.png"],
-  "Kalphite King": ["File:Exiled Kalphite Hive.png"],
-  "Nex": ["File:Ancient Prison.png"],
-  "Telos": ["File:Telos' lair.png", "File:Heart of Gielinor.png"]
+  "Kalphite Queen": [
+    "File:Kalphite Hive.png",
+    "File:Kalphite Hive entrance.png"
+  ],
+  "King Black Dragon": [
+    "File:KBD lair.png"
+  ],
+  "Giant mole": [
+    "File:Falador Mole Lair.png"
+  ],
+  "Chaos Elemental": [
+    "File:Chaos Elemental lair.png",
+    "File:Rogues' Castle.png"
+  ],
+  "Flesh-hatcher Mhekarnahz": [
+    "File:Flesh-hatcher Mhekarnahz resource dungeon.png"
+  ],
+  "Dagannoth Rex": [
+    "File:Dagannoth Kings lair.png",
+    "File:Waterbirth room.png"
+  ],
+  "Dagannoth Prime": [
+    "File:Dagannoth Kings lair.png",
+    "File:Waterbirth room.png"
+  ],
+  "Dagannoth Supreme": [
+    "File:Dagannoth Kings lair.png",
+    "File:Waterbirth room.png"
+  ],
+  "Ivar, King of Bones": [
+    "File:Hollow Hill.png"
+  ],
+  "K'ril Tsutsaroth": [
+    "File:Zamorak's Fortress.png"
+  ],
+  "General Graardor": [
+    "File:Bandos' Stronghold.png"
+  ],
+  "Commander Zilyana": [
+    "File:Saradomin's Encampment.png"
+  ],
+  "Kree'arra": [
+    "File:Armadyl's Eyrie.png"
+  ],
+  "Queen Black Dragon": [
+    "File:Queen Black Dragon's lair.png"
+  ],
+  "Corporeal Beast": [
+    "File:Corporeal Beast's Lair.png"
+  ],
+  "Ahrim the Blighted": [
+    "File:Barrows Town.png"
+  ],
+  "Dharok the Wretched": [
+    "File:Barrows Town.png"
+  ],
+  "Guthan the Infested": [
+    "File:Barrows Town.png"
+  ],
+  "Karil the Tainted": [
+    "File:Barrows Town.png"
+  ],
+  "Torag the Corrupted": [
+    "File:Barrows Town.png"
+  ],
+  "Verac the Defiled": [
+    "File:Barrows Town.png"
+  ],
+  "Akrisae the Doomed": [
+    "File:Barrows Town.png"
+  ],
+  "Vindicta": [
+    "File:Vindicta's lair.png",
+    "File:Heart of Gielinor.png"
+  ],
+  "Helwyr": [
+    "File:Helwyr's lair.png",
+    "File:Heart of Gielinor.png"
+  ],
+  "Gregorovic": [
+    "File:Gregorovic's lair.png",
+    "File:Heart of Gielinor.png"
+  ],
+  "Araxxor": [
+    "File:Araxyte Hive.png"
+  ],
+  "Kalphite King": [
+    "File:Exiled Kalphite Hive.png"
+  ],
+  "Nex": [
+    "File:Ancient Prison.png"
+  ],
+  "Telos": [
+    "File:Telos' lair.png",
+    "File:Heart of Gielinor.png"
+  ],
+  "_zoek": {
+    "Vindicta": [
+      "Vindicta lair",
+      "Vindicta arena",
+      "Vindicta and Gorvek"
+    ],
+    "Helwyr": [
+      "Helwyr lair",
+      "Helwyr arena"
+    ],
+    "Gregorovic": [
+      "Gregorovic lair",
+      "Gregorovic arena"
+    ],
+    "Telos": [
+      "Telos lair",
+      "Telos arena",
+      "Telos the Warden"
+    ],
+    "Chaos Elemental": [
+      "Chaos Elemental location",
+      "Chaos Elemental Wilderness"
+    ],
+    "Barrows": [
+      "Barrows tomb",
+      "Barrows crypt"
+    ]
+  }
 }

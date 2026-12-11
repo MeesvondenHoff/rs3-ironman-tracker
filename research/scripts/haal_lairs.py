@@ -42,6 +42,44 @@ def url_van(bestand: str) -> str | None:
     return None
 
 
+def zoek(term: str, n: int = 12) -> list[str]:
+    """Bestandsnamen (File:) op de wiki die bij een zoekterm passen."""
+    q = urllib.parse.urlencode({"action": "query", "format": "json", "list": "search", "srnamespace": 6,
+                                "srlimit": n, "maxlag": 5, "srsearch": term})
+    return [r["title"] for r in json.loads(haal(f"{API}?{q}")).get("query", {}).get("search", [])]
+
+
+def zoekronde(termen: dict, out: pathlib.Path):
+    """Schrijft per boss kleine voorbeelden van zoektreffers naar zoek/, plus zoek.json, om met de hand te kiezen."""
+    (out / "zoek").mkdir(parents=True, exist_ok=True)
+    gezien, res, i = {}, {}, 0
+    for boss, ts in termen.items():
+        res[boss] = []
+        for t in ts:
+            for b in zoek(t):
+                time.sleep(0.3)
+                if b in gezien:
+                    res[boss].append(gezien[b])
+                    continue
+                u = url_van(b)
+                if not u or not u.lower().split("?")[0].endswith((".png", ".jpg", ".jpeg")):
+                    continue
+                try:
+                    img = Image.open(io.BytesIO(haal(u))).convert("RGB")
+                except Exception as e:  # noqa: BLE001
+                    print(f"zoek {b}: {e}", flush=True)
+                    continue
+                w, h = img.size
+                img.thumbnail((320, 320))
+                i += 1
+                naam = f"zoek/{i:03d}.webp"
+                img.save(out / naam, quality=70)
+                gezien[b] = {"bestand": b, "plaatje": naam, "maat": f"{w}x{h}"}
+                res[boss].append(gezien[b])
+                print(f"zoek {boss} [{t}]: {b} ({w}x{h}) -> {naam}", flush=True)
+    (out / "zoek.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--lijst", default="research/lairs-lijst.json")
@@ -50,6 +88,9 @@ def main():
     out = pathlib.Path(a.out)
     (out / "lair").mkdir(parents=True, exist_ok=True)
     lijst = json.loads(pathlib.Path(a.lijst).read_text(encoding="utf-8"))
+    termen = lijst.pop("_zoek", None)
+    if termen:
+        zoekronde(termen, out)
     klaar, per_bestand = {}, {}
     for boss, kandidaten in lijst.items():
         for b in kandidaten:
