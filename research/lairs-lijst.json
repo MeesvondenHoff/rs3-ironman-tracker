@@ -106,29 +106,7 @@
     "File:Ancient Prison.png"
   ],
   "Telos": [
-    "File:Telos' lair.png",
+    "File:Heart of Gielinor inner chamber.png",
     "File:Heart of Gielinor.png"
-  ],
-  "_zoek": {
-    "Vindicta": [
-      "Zarosian quarter",
-      "Zarosian Quarter Heart of Gielinor"
-    ],
-    "Helwyr": [
-      "Serenist quarter",
-      "Serenist Quarter Heart of Gielinor"
-    ],
-    "Gregorovic": [
-      "Sliskean quarter",
-      "Sliskean Quarter Heart of Gielinor"
-    ],
-    "Telos": [
-      "Heart of Gielinor inner",
-      "Telos' arena"
-    ],
-    "Chaos Elemental": [
-      "Wilderness Chaos Elemental",
-      "Rogues' Castle"
-    ]
-  }
+  ]
 }
