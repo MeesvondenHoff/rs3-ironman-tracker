@@ -117,7 +117,8 @@ def spreuken(kb: pathlib.Path) -> list:
             continue
         if j.get("spellbook") not in ("standard", "ancient"):
             continue
-        uit.append([j["name"], int(j["level"]), j.get("element") or "", j["spellbook"]])
+        runes = [[x["name"], x["qty"]] for x in j.get("runes") or [] if x.get("name") and x.get("qty")]
+        uit.append([j["name"], int(j["level"]), j.get("element") or "", j["spellbook"], runes])
     return sorted(uit, key=lambda s: (s[3], s[1]))
 
 
@@ -290,6 +291,69 @@ def iconen_lijst(kb: pathlib.Path, lijst: list) -> dict:
     return {"items": items, "bosses": {b: f"File:{b}.png" for b in BOSSES}}
 
 
+def gebed_drain(kb: pathlib.Path) -> dict:
+    """[seconden per prayerpunt (drain2), level] uit infobox_prayer, voor de normale prayers."""
+    uit = {}
+    for r in bucket(kb, "infobox_prayer"):
+        j = json.loads(r.get("json") or "{}")
+        if j.get("book") == "Standard" and getal(j.get("drain2")):
+            uit[j["name"]] = [getal(j["drain2"]), int(getal(j.get("level")) or 1)]
+    return uit
+
+
+# Bosskaarten uit de app (gecontroleerd op de wiki), op de monsternaam van de calculator.
+BOSS_ALIAS = {"Vindicta & Gorvek": "Gorvek and Vindicta", "The Twin Furies": "Nymora, the Vengeful"}
+
+
+def boss_gids() -> dict:
+    pad = pathlib.Path("app/src/data/bosses.json")
+    if not pad.exists():
+        return {}
+    uit = {}
+    for b in json.loads(pad.read_text(encoding="utf-8")):
+        uit[BOSS_ALIAS.get(b["name"], b["name"])] = {
+            "plek": b.get("location"), "kort": b.get("summary"), "eisen": b.get("requirements", []),
+            "mechanics": b.get("mechanics", []), "klaar": b.get("ready", {}), "gecheckt": b.get("checked")}
+    return uit
+
+
+def drops(kb: pathlib.Path, cfg: dict, namen: set) -> dict:
+    """Ironman-waarde per kill (alch of winkel, nooit GE) per monster, met dezelfde regels als het muntenbord."""
+    import sys
+    sys.path.insert(0, str(pathlib.Path(__file__).parent))
+    import geldmethodes as gm
+    s = cfg["schattingen"]
+    w = gm.Waarden(kb, s, cfg["levels"])
+    per = {}
+    for r in gm.bucket(kb, "dropsline"):
+        d = json.loads(r["drop_json"])
+        naam = d.get("Dropped from") or r.get("page_name") or ""
+        if naam.split("#")[0] in namen:  # "King Black Dragon#Members": per versie apart, de beste telt
+            per.setdefault(naam, []).append(d)
+    uit = {}
+    for naam, lijst in per.items():
+        totaal, geschat, bron = 0.0, 0.0, {}
+        for d in lijst:
+            if not ({"combat", "slayer"} & set(d.get("Drop type") or [])):
+                continue
+            p, is_schatting = gm.kans(d.get("Rarity"), s["zeldzaamheid_zonder_getal"])
+            p *= d.get("Rolls") or 1
+            item = d.get("Dropped item") or d.get("Dropped item from RDT") or ""
+            stuk, hoe = w.per_stuk(item, d.get("Drop Value"))
+            bijdrage = p * gm.gem_aantal(d) * stuk
+            if bijdrage <= 0:
+                continue
+            totaal += bijdrage
+            geschat += bijdrage if is_schatting else 0
+            oud = bron.get(item, [0, hoe])
+            bron[item] = [oud[0] + bijdrage, hoe]
+        basis = naam.split("#")[0]
+        if totaal >= 1 and totaal > (uit.get(basis) or [0])[0]:
+            top = sorted(bron.items(), key=lambda x: -x[1][0])[:5]
+            uit[basis] = [round(totaal), round(geschat / totaal, 2), [[n, round(v[0]), v[1]] for n, v in top]]
+    return uit
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--kennisbank", default="kennisbank")
@@ -311,6 +375,9 @@ def main():
         "abilities": abilities(kb),
         "spreuken": spreuken(kb),
     }
+    data["drops"] = drops(kb, cfg, {m[0] for m in data["monsters"]})
+    data["gebedDrain"] = gebed_drain(kb)
+    data["bossGids"] = boss_gids()
     tekst = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     pathlib.Path(a.uit).write_text(
         "// Gegenereerd door research/scripts/schade_data.py uit de kennisbank. Niet met de hand bewerken.\n"

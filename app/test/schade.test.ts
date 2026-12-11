@@ -70,4 +70,33 @@ describe("schadecalculator", () => {
     S.zetBuffs(null);
     expect(met / zonder).toBeCloseTo(1.1, 5);
   });
+
+  it("killtijd: spreiding rond het gemiddelde van het model", () => {
+    const m = S.zoekMonster("King Black Dragon");
+    const r = S.bereken("magic", { level: 69, tier: 50, wapen: "mh", spreuk: "Smoke Burst", uit: [], ijk: 1, gear: {} }, m);
+    let a = 1;
+    const rnd = () => ((a = (a * 16807) % 2147483647) / 2147483647);
+    const kv = S.killVerdeling(r, m.lp, 800, rnd);
+    expect(kv.p10).toBeLessThanOrEqual(kv.p50);
+    expect(kv.p50).toBeLessThanOrEqual(kv.p90);
+    expect(kv.p50).toBeGreaterThan((m.lp / r.dps) * 0.85);
+    expect(kv.p50).toBeLessThan((m.lp / r.dps) * 1.15);
+    expect(kv.binnen(kv.max)).toBe(1);
+  });
+
+  it("trip: eten, prayer-doses en runes", () => {
+    const t = S.trip({ kills: 5, killS: 60, overS: 6, perKillOpJou: 3000, lp: 6000, prayer: 50, bescherm: true,
+      monsterStijl: "magic", buffNamen: ["Overcharge"], eten: "Tuna", stijl: "magic", spreuk: "Smoke Burst", potion: true });
+    expect(t.etenStuks).toBe(Math.ceil((15000 - 3000) / 750));
+    expect(t.actief).toEqual(["Protect from Magic", "Overcharge"]);
+    expect(t.verbruik).toBeCloseTo(300 * (1 / 0.4 + 1 / 0.6), 5);
+    expect(t.prayerDoses).toBe(Math.ceil((t.verbruik - 500) / (70 + 125)));
+    expect(t.runes.map((x: [string, number]) => x[0])).toEqual(["Air rune", "Death rune"]);
+  });
+
+  it("drops in ironman-waarde en bosskaarten zitten in de data", () => {
+    const D = (globalThis as unknown as { SCHADE_DATA: { drops: Record<string, [number, number, unknown[]]>; bossGids: Record<string, unknown> } }).SCHADE_DATA;
+    expect(D.drops["King Black Dragon"][0]).toBeGreaterThan(1000);
+    expect(D.bossGids["Gorvek and Vindicta"]).toBeTruthy();
+  });
 });

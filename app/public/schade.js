@@ -185,7 +185,7 @@
     const b = balk(st, p);
     const klaar = new Map();
     let adr = 0, t = 0, som = 0;
-    const reeks = [];
+    const reeks = [], beurten = [];
     while (t < ticks) {
       let keuze = null;
       for (const a of b) {
@@ -202,9 +202,10 @@
       som += pct;
       const duur = DUUR[naam] || 3;
       if (reeks.length < max) reeks.push({ naam, pct, t, adr: Math.round(adr), soort: keuze[5] });
+      beurten.push([pct, duur]);
       t += duur;
     }
-    return { perTick: som / t, balk: b, reeks };
+    return { perTick: som / t, balk: b, reeks, beurten };
   }
 
 
@@ -279,6 +280,58 @@
     return { stijl: st, p, ad, hk, kr, rev, ijk, extra, ruw, dps, buf };
   }
 
+  // ---- Killtijd als spreiding (Monte Carlo over de Revolution-balk) ----
+  // Per beurt: AD x pct x trefkans x extra x ijking, maal een crit (10% kans) en een spreiding van +-20% per hit
+  // (aanname: de wiki geeft per ability een bereik, het model rekent met het gemiddelde). Elke kill begint op een
+  // willekeurige plek in de balk. Overhead (lopen, looten) zit er niet in.
+  function killVerdeling(r, lp, n = 1500, rnd = Math.random) {
+    const b = r.rev.beurten || [];
+    if (!r.dps || !b.length || !lp) return null;
+    const basis = r.ad / 100 * r.hk.h * r.extra * r.ijk, krit = 1 + r.kr.schade, tijden = [];
+    for (let k = 0; k < n; k++) {
+      let i = Math.floor(rnd() * b.length), schade = 0, ticks = 0;
+      while (schade < lp && ticks < 6000) {
+        const [pct, duur] = b[i % b.length]; i++;
+        schade += basis * pct * (rnd() < r.kr.kans ? krit : 1) * (0.8 + 0.4 * rnd());
+        ticks += duur;
+      }
+      tijden.push(ticks * TICK);
+    }
+    tijden.sort((x, y) => x - y);
+    const q = f => tijden[Math.min(n - 1, Math.floor(f * n))];
+    const binnen = s => tijden.filter(t => t <= s).length / n;
+    return { p10: q(0.1), p50: q(0.5), p90: q(0.9), min: tijden[0], max: tijden[n - 1], binnen, tijden };
+  }
+
+  // ---- Supplies per trip ----
+  // Eten (wiki, kennisbank 2026-12-11): [naam, Cooking, heal]. Lobster en monkfish: standaardwaarden, niet in de kennisbank gevonden.
+  const ETEN = [["Trout", 15, 375], ["Salmon", 25, 625], ["Tuna", 30, 750], ["Lobster", 40, 1200], ["Swordfish", 45, 1400],
+    ["Monkfish", 62, 1600], ["Shark", 80, 2000], ["Cavefish", 88, 2200], ["Rocktail", 93, 2300], ["Sailfish", 99, 2400]];
+  const PROTECT = { melee: "Protect from Melee", ranged: "Protect from Ranged", magic: "Protect from Magic", necromancy: "Protect from Necromancy" };
+  // o: {kills, killS, overS, perKillOpJou, lp, prayer, bescherm, monsterStijl, buffNamen, eten, stijl, spreuk, potion}
+  function trip(o) {
+    const tijd = o.kills * (o.killS + o.overS), vecht = o.kills * o.killS, beurten = vecht / (3 * TICK);
+    const eten = ETEN.find(e => e[0] === o.eten) || ETEN[2];
+    const schade = Math.max(0, o.perKillOpJou * o.kills - o.lp * 0.5);
+    const drain = D().gebedDrain || {}, actief = [];
+    if (o.bescherm && PROTECT[o.monsterStijl]) actief.push(PROTECT[o.monsterStijl]);
+    for (const nm of o.buffNamen || []) if (drain[nm]) actief.push(nm);
+    const perSec = actief.reduce((a, nm) => a + 1 / drain[nm][0], 0);
+    const pool = (o.prayer || 1) * 10, verbruik = perSec * vecht;
+    const perDosis = 70 + 0.25 * pool;
+    const prayerDoses = Math.max(0, Math.ceil((verbruik - pool) / perDosis));
+    const potDoses = o.potion ? Math.ceil(tijd / 300) : 0;
+    let runes = [];
+    if (o.stijl === "magic") {
+      const sp = spreuk(o.spreuk), casts = beurten * 0.15;
+      if (sp && sp[4]) runes = sp[4].map(([naam, n]) => [naam, Math.ceil(n * casts)]);
+    }
+    const ammo = o.stijl === "ranged" ? Math.ceil(beurten) : 0;
+    const etenStuks = Math.ceil(schade / eten[2]);
+    const slots = etenStuks + Math.ceil(prayerDoses / 4) + Math.ceil(potDoses / 4);
+    return { tijd, vecht, beurten, eten, etenStuks, schade, actief, perSec, pool, verbruik, perDosis, prayerDoses, potDoses, runes, ammo, slots };
+  }
+
   function killsPerUur(dps, lp, s) {
     if (!dps) return 0;
     return Math.min(s.max_kills_per_uur || 400, (3600 * (s.efficientie ?? 0.8)) / (lp / dps + (s.overhead_per_kill_s ?? 6)));
@@ -335,5 +388,5 @@
   }
 
   g.SCHADE = { f, gL, STIJLEN, zoekMonster, monsterObj, spreuk, abilityDamage, accuracy, affiniteit, hitkans,
-    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, inkomend, PROFIEL_KEY, buffsVoor, zetBuffs, GEBEDEN, DRANKEN };
+    kritFactor, balk, item, metGear, revolution, bereken, killsPerUur, leesProfiel, bewaarProfiel, dpsVoorMonster, inkomend, PROFIEL_KEY, buffsVoor, zetBuffs, GEBEDEN, DRANKEN, killVerdeling, trip, ETEN, PROTECT };
 })(typeof window !== "undefined" ? window : globalThis);

@@ -84,6 +84,11 @@ h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
 #plakVak{margin-top:8px;display:grid;gap:8px}#plakVak textarea{font:15px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;padding:8px;width:100%}.imp .btn{min-height:38px;font-size:14px}
 .buffs{margin-top:12px;padding-top:10px;border-top:2px dashed var(--rule)}.buffs .chips{margin-top:0}.buffs select{min-height:36px;border-radius:999px;font-size:14px}
 .warn{color:var(--melee);font-size:15px;margin-top:10px}
+.klst{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.klst li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}.klst .ok{color:var(--lp-hi)}.klst .nee{color:var(--melee)}.klst .vraag{color:var(--gold)}.klst i{font-style:normal;font-weight:800;font-size:18px;line-height:1.3;text-align:center}
+.oordeel{font:800 22px Cinzel,Georgia,serif;margin:4px 0 6px}
+.rot{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0;padding:0;counter-reset:r}.rot li{counter-increment:r;border:1px solid var(--rule);border-radius:4px;padding:4px 8px;font-size:14px;background:#1b150f}.rot li::before{content:counter(r) ". ";color:var(--mute)}.rot li.Ultimate{border-color:var(--gold)}.rot li.Threshold{border-color:var(--st)}.rot small{color:var(--mute)}
+.hist{display:flex;align-items:flex-end;gap:2px;height:110px;margin:10px 0 4px;border-bottom:1px solid var(--rule)}.hist span{flex:1;background:var(--st);opacity:.8;border-radius:2px 2px 0 0;min-height:1px}
+.kans3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}.kans3 div{display:flex;flex-direction:column}.kans3 .num{font-size:32px;font-weight:800;color:var(--st);line-height:1}.kans3 small{color:var(--mute);font-size:13px}
 .lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
 .vlijst{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
 .vlijst li{display:flex;gap:8px;align-items:center}
@@ -181,6 +186,7 @@ footer{color:var(--mute);font-size:14px}
       <div><span class="num" id="fKph"></span><small>kills per uur</small></div>
     </div>
     <p class="det">Trefkans <b id="fHit"></b> · ability damage <b id="fAd"></b></p>
+    <p class="det" id="fKt"></p>
     <div class="inkom" id="inkom">
       <div class="ikop"><b>Wat hij op jou doet</b><label class="pf"><input type="checkbox" id="bescherm"> Protect-prayer</label></div>
       <div class="kern in">
@@ -213,6 +219,10 @@ footer{color:var(--mute);font-size:14px}
 <section class="band" style="padding-top:0"><div class="wrap">
   <div class="tabs" role="tablist" aria-label="Meer" id="tabs">
     <button type="button" role="tab" id="t-lo" aria-controls="p-lo" data-t="lo">Loadouts</button>
+    <button type="button" role="tab" id="t-kl" aria-controls="p-kl" data-t="kl">Klaar?</button>
+    <button type="button" role="tab" id="t-ro" aria-controls="p-ro" data-t="ro">Rotatie</button>
+    <button type="button" role="tab" id="t-tr" aria-controls="p-tr" data-t="tr">Killtijd en trip</button>
+    <button type="button" role="tab" id="t-dr" aria-controls="p-dr" data-t="dr">Drops</button>
     <button type="button" role="tab" id="t-up" aria-controls="p-up" data-t="up">Upgrades</button>
     <button type="button" role="tab" id="t-lv" aria-controls="p-lv" data-t="lv">Levelgrafiek</button>
     <button type="button" role="tab" id="t-vgl" aria-controls="p-vgl" data-t="vgl">Stijlen vergelijken</button>
@@ -225,8 +235,36 @@ footer{color:var(--mute);font-size:14px}
       <div class="vrow"><button type="button" class="btn l" id="loVoorstel">Stel de beste loadout voor (binnen je levels)</button>
       <label class="pf"><input type="checkbox" id="loHaal" checked> alleen te kopen of zelf te maken</label></div>
       <p class="sub" id="loVtxt" style="margin:8px 0 0" hidden></p>
+      <details class="uitleg" style="margin-top:10px"><summary>Een gedeelde loadout toevoegen</summary>
+        <div class="losave" style="margin-top:6px"><input id="loCode" placeholder="Plak een link of code" aria-label="Gedeelde loadout"><button type="button" class="btn l" id="loCodeZet">Toevoegen</button></div>
+      </details>
+      <p class="sub" id="loDeel" style="margin:8px 0 0" hidden></p>
       <div id="loLijst"></div>
     </div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-kl" aria-labelledby="t-kl" hidden>
+    <h2 id="klKop">Klaar voor dit monster?</h2>
+    <div id="klLijst"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-ro" aria-labelledby="t-ro" hidden>
+    <h2>Rotatie en spreuk</h2>
+    <div id="roInh"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-tr" aria-labelledby="t-tr" hidden>
+    <div class="two">
+      <div><h3>Hoe lang duurt een kill?</h3><div id="ktInh"></div></div>
+      <div><h3>Wat neem je mee?</h3>
+        <div class="form" style="margin-bottom:10px">
+          <label>Kills per trip<input id="trKills" type="number" min="1" max="500" step="1"></label>
+          <label>Eten<select id="trEten"></select></label>
+        </div>
+        <div id="trInh"></div>
+      </div>
+    </div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-dr" aria-labelledby="t-dr" hidden>
+    <h2 id="drKop">Wat levert het op?</h2>
+    <div id="drInh"></div>
   </div>
   <div class="tabp" role="tabpanel" id="p-up" aria-labelledby="t-up" hidden>
     <h2>Wat moet je nu halen?</h2>
@@ -348,7 +386,7 @@ const zoekRang = (lijst, q, naam, max = 60) => {
 };
 const monsterLabel = m => m[1] ? `${m[0]} (${m[1]})` : m[0];
 const monsterRij = m => ({label: monsterLabel(m), sub: `combat ${m[2]}, ${nl(m[3])} LP`, m});
-const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Flesh-hatcher Mhekarnahz", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
+const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Flesh-hatcher Mhekarnahz", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Gorvek and Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
 const vindt = naam => D.monsters.find(m => m[0].toLowerCase() === naam.toLowerCase());
 const bossRijen = BOSSES.map(vindt).filter(Boolean);
 const SLAYER = ["Abyssal demon", "Aberrant spectre", "Greater demon", "Black demon", "Hellhound", "Gargoyle", "Nechryael", "Ankou", "Banshee", "Desert bandit", "Lesser demon", "Hill giant", "Moss giant", "Fire giant", "Blue dragon", "Black dragon", "Iron dragon", "Steel dragon", "Kalphite worker", "Kalphite soldier", "Cockatrice", "Turoth", "Kurask", "Jelly", "Bloodveld", "Crawling hand", "Cave horror", "Mutated jadinko male", "Vyrewatch", "Dagannoth"].map(vindt).filter(Boolean);
@@ -518,7 +556,7 @@ function tekenLoadouts(m) {
   el.innerHTML = `<div class="scroll"><table class="lotab"><thead><tr><th>Loadout</th><th class="r">Schade/s</th><th class="r">Trefkans</th><th class="r">Op jou/kill</th><th></th></tr></thead><tbody>${rijen.map(r => `<tr class="${r.q.dps === best && best > 0 ? 'best' : ''}">
     <td><span class="lnaam"><span class="dot" style="background:var(--${r.l.stijl})"></span>${esc(r.l.naam)}</span></td>
     <td class="r d">${nl(r.q.dps)}</td><td class="r">${nl(r.q.hk.h * 100)}%</td><td class="r">${r.perKill != null ? nl(r.perKill) : '-'}</td>
-    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-over="${r.i}" title="Overschrijf met je huidige gear">Overschrijf</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
+    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-over="${r.i}" title="Overschrijf met je huidige gear">Overschrijf</button> <button type="button" data-deel="${r.i}" title="Link om deze loadout te delen">Deel</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
 }
 // ---- Voorstel: beste gear binnen je levels (tier <= level is de draageis in RS3), slot voor slot op schade ----
 const NIET_MEE = /\((Dominion Tower|Dungeoneering|Deathmatch|Crucible|historical|broken|class \d|Stealing Creation|Castle Wars|uncharged)\)|^(Corrupt|C\. )|\b(PvP|Bandos godsword \(e\))\b/i;
@@ -590,6 +628,7 @@ document.getElementById('loNaam').addEventListener('keydown', e => { if (e.key =
 document.getElementById('loLijst').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.laad != null) { const l = P.loadouts[+b.dataset.laad]; P.stijl = l.stijl; P.stijlen[l.stijl] = structuredClone(l.inst); open = null; document.getElementById('kies').hidden = true; }
+  if (b.dataset.deel != null) { deel(+b.dataset.deel); return; }
   if (b.dataset.weg != null) P.loadouts.splice(+b.dataset.weg, 1);
   if (b.dataset.over != null) { const l = P.loadouts[+b.dataset.over]; P.loadouts[+b.dataset.over] = {naam: l.naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])}; b.closest('tr').dataset.flits = '1'; }
   teken();
@@ -746,6 +785,160 @@ for (const [id, k] of [['bPray', 'Prayer'], ['bHerb', 'Herblore']]) {
   const el = document.getElementById(id); el.value = P.buffs[k];
   el.addEventListener('change', () => { P.buffs[k] = Math.max(1, Math.min(120, +el.value || 1)); zetBuf(); teken(); });
 }
+
+// ---- Gedeelde namen: lairs en bosskaarten gebruiken soms een andere naam dan de monsterlijst ----
+const NAAM_ALIAS = {'Gorvek and Vindicta': 'Vindicta'};
+const lairVan = n => LAIRS[n] || LAIRS[NAAM_ALIAS[n]];
+// Vaste toevalsreeks per monster, zodat de killtijd niet bij elke klik verspringt.
+const zaad = n => { let a = 0; for (const c of String(n)) a = (a * 31 + c.charCodeAt(0)) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; };
+const tijdTxt = sec => sec >= 90 ? `${nl(Math.floor(sec / 60))}:${String(Math.round(sec % 60)).padStart(2, '0')} min` : `${nl(sec)} s`;
+const besteEten = () => S.ETEN.filter(e => e[1] <= (D.levels.Cooking || 1)).pop() || S.ETEN[0];
+
+// ---- 5. Klaar voor deze boss? ----
+const STIJL_SKILLS = ['Necromancy', 'Magic', 'Ranged', 'Attack', 'Strength'];
+function tekenKlaar(m, r, kv, ik) {
+  const rows = [], s = P.stijl, Lv = D.levels;
+  const zet = (st, tekst, uitleg = '') => rows.push({st, tekst, uitleg});
+  const h = r.hk.h * 100;
+  zet(h >= 60 ? 'ok' : h >= 30 ? 'vraag' : 'nee', `Trefkans ${nl(h)}%`, h >= 60 ? '' : 'Hoger wapentier, accuracy-potion of de zwakte van het monster helpt.');
+  if (kv) zet(kv.p50 <= 180 ? 'ok' : kv.p50 <= 480 ? 'vraag' : 'nee', `Kill duurt meestal ${tijdTxt(kv.p50)}`, kv.p50 > 180 ? 'Lange kills kosten veel eten en prayer; zie Upgrades.' : '');
+  if (ik) {
+    const e = besteEten(), per = r.dps ? ik.dps * m.lp / r.dps : Infinity, st = Math.ceil(per / e[2]);
+    zet(st <= 12 ? 'ok' : st <= 24 ? 'vraag' : 'nee', isFinite(st) ? `${nl(st)} ${e[0].toLowerCase()} per kill` : 'Eten per kill onbekend', st > 24 ? 'Past niet in één inventaris: betere armour, Protect-prayer of sneller doden.' : `Beste eten binnen Cooking ${Lv.Cooking}.`);
+    const pr = S.PROTECT[ik.stijl], dr = pr && (D.gebedDrain || {})[pr];
+    if (dr) zet(Lv.Prayer >= dr[1] ? 'ok' : 'nee', `${pr} (Prayer ${dr[1]})`, Lv.Prayer >= dr[1] ? '' : `Je hebt Prayer ${Lv.Prayer}.`);
+  }
+  if (/dragon/i.test(m.naam)) { const heeft = /anti-dragon|dragonfire/i.test(Object.values(P.stijlen[s].gear || {}).join(' ')); zet(heeft ? 'ok' : 'nee', 'Bescherming tegen dragonfire', heeft ? '' : 'Anti-dragon shield of antifire meenemen.'); }
+  const gids = (D.bossGids || {})[m.naam];
+  if (gids) {
+    for (const [sk, lv] of Object.entries((gids.klaar || {}).skills || {})) {
+      const eigen = STIJL_SKILLS.includes(sk) ? (s === 'melee' ? Lv.Attack : Lv[STIJL_LEVEL[s]]) : Lv[sk];
+      const naam = STIJL_SKILLS.includes(sk) ? `${S.STIJLEN[s].naam} ${lv} (advies)` : `${sk} ${lv}`;
+      zet((eigen || 0) >= lv ? 'ok' : 'nee', naam, (eigen || 0) >= lv ? '' : `Je hebt ${eigen || 1}.`);
+    }
+    for (const q of (gids.klaar || {}).quests || []) zet('vraag', `Quest ${q}`, 'Kan de calculator niet zien; vink af in de tracker.');
+    for (const u of (gids.klaar || {}).unlocks || []) zet('vraag', u.label || u, u.how || '');
+  }
+  const nee = rows.filter(x => x.st === 'nee').length, vraag = rows.filter(x => x.st === 'vraag').length;
+  const oordeel = nee ? ['nee', `Nog niet: ${nee} punt${nee > 1 ? 'en' : ''} te gaan`] : vraag ? ['vraag', 'Bijna: check de vraagtekens'] : ['ok', 'Klaar om te gaan'];
+  const ic = {ok: '✓', nee: '✗', vraag: '?'};
+  document.getElementById('klKop').textContent = `Klaar voor ${m.naam}?`;
+  document.getElementById('klLijst').innerHTML = `<p class="oordeel ${oordeel[0]}" style="color:var(${oordeel[0] === 'ok' ? '--lp-hi' : oordeel[0] === 'nee' ? '--melee' : '--gold'})">${esc(oordeel[1])}</p>
+    <p class="sub">Met je ${esc(S.STIJLEN[s].naam)}-gear, buffs en levels zoals ze nu staan.</p>
+    <ul class="klst">${rows.map(x => `<li class="${x.st}"><i aria-label="${x.st === 'ok' ? 'in orde' : x.st === 'nee' ? 'ontbreekt' : 'zelf checken'}">${ic[x.st]}</i><span><b>${esc(x.tekst)}</b>${x.uitleg ? `<br><small class="sub">${esc(x.uitleg)}</small>` : ''}</span></li>`).join('')}</ul>` +
+    (gids ? `<details class="uitleg"><summary>Bosskaart: eisen en mechanics (${esc(gids.plek || '')}, gecheckt ${esc(gids.gecheckt || '')})</summary><p class="sub">${esc(gids.kort || '')}</p><ul class="sub">${gids.eisen.map(e => `<li>${esc(e)}</li>`).join('')}</ul><h3 style="margin-top:10px">Mechanics</h3><ul class="sub">${gids.mechanics.map(e => `<li>${esc(e)}</li>`).join('')}</ul></details>` : '<p class="sub">Voor dit monster is er nog geen bosskaart met quest- en unlock-eisen; die check je op de wiki.</p>');
+}
+
+// ---- 3. Rotatie-advies ----
+function tekenRotatie(m, r) {
+  const s = P.stijl, p = P.stijlen[s], delen = [];
+  delen.push(`<h3>Openingsrotatie</h3><p class="sub">Wat Revolution met jouw balk doet vanaf 0 adrenaline (beurten van 1,8 s). Goud = ultimate, gekleurd = threshold.</p>
+    <ol class="rot">${r.rev.reeks.slice(0, 14).map(x => `<li class="${esc(x.soort)}">${esc(x.naam)} <small>${nl(x.pct)}%, adr ${x.adr}</small></li>`).join('')}</ol>`);
+  const uit = [];
+  for (const a of r.rev.balk) {
+    const q = S.bereken(s, {...p, uit: [...(p.uit || []), a[0]]}, m);
+    if (q.dps > r.dps * 1.005) uit.push([a[0], q.dps / r.dps - 1]);
+  }
+  uit.sort((a, b) => b[1] - a[1]);
+  delen.push(`<h3 style="margin-top:16px">Abilities uitzetten</h3>` + (uit.length
+    ? `<p class="sub">Deze abilities houden betere abilities op. Zet ze uit op je balk (of klik ze weg bij Levels en balk):</p><ul class="sub">${uit.map(([n, w]) => `<li><b>${esc(n)}</b>: +${nl(w * 100, 1)}% schade zonder</li>`).join('')}</ul>`
+    : '<p class="sub">Elke ability op je balk helpt; niets uitzetten.</p>'));
+  if (s === 'magic') {
+    const lijst = D.spreuken.filter(x => x[1] <= p.level).map(x => ({x, d: S.bereken(s, {...p, spreuk: x[0]}, m).dps})).sort((a, b) => (b.d - a.d) || ((b.x[0] === p.spreuk) - (a.x[0] === p.spreuk)) || (b.x[1] - a.x[1])).slice(0, 4);
+    delen.push(`<h3 style="margin-top:16px">Beste spreuk hier</h3><table class="lotab"><thead><tr><th>Spreuk</th><th class="r">Schade/s</th><th>Runes per cast</th></tr></thead><tbody>${lijst.map(({x, d}) => `<tr><td><b>${esc(x[0])}</b>${x[0] === p.spreuk ? ' <small class="sub">(nu)</small>' : ''}<br><small class="sub">${esc(x[3] === 'ancient' ? 'Ancient (Desert Treasure)' : 'standaard')}, ${esc(x[2])}</small></td><td class="r d">${nl(d)}</td><td class="sub">${esc((x[4] || []).map(([n, q]) => q + ' ' + n.replace(' rune', '')).join(', '))}</td></tr>`).join('')}</tbody></table><p class="sub" style="margin-top:6px">Spreuktier boven je wapentier levert niets op; de zwakte van het monster wel.</p>`);
+  }
+  const gids = (D.bossGids || {})[m.naam];
+  if (gids && gids.mechanics.length) delen.push(`<h3 style="margin-top:16px">Waar je op let</h3><ul class="sub">${gids.mechanics.map(e => `<li>${esc(e)}</li>`).join('')}</ul>`);
+  delen.push('<p class="sub" style="margin-top:10px">Het model kent geen bleeds die langer duren dan de kill, geen ultimates als buff en geen multi-target. De volgorde is dus een startpunt, geen perfecte rotatie.</p>');
+  document.getElementById('roInh').innerHTML = delen.join('');
+}
+
+// ---- 1 en 6. Killtijd als spreiding en supplies per trip ----
+P.trip = Object.assign({kills: 10, eten: ''}, P.trip || {});
+function tekenTrip(m, r, kv, ik) {
+  const el = document.getElementById('ktInh');
+  if (!kv) { el.innerHTML = '<p class="sub">Je doet hier geen schade.</p>'; document.getElementById('trInh').innerHTML = ''; return; }
+  // Bakjes van een veelvoud van 1,8 s (één beurt), anders ontstaan lege gaten tussen de beurten.
+  const lo = kv.min, hi = kv.max, w = 1.8 * Math.max(1, Math.ceil((hi - lo) / 1.8 / 18)), N = Math.max(1, Math.floor((hi - lo) / w) + 1), bins = Array(N).fill(0);
+  for (const t of kv.tijden) bins[Math.min(N - 1, Math.floor((t - lo + 1e-6) / w))]++;
+  const mx = Math.max(...bins);
+  el.innerHTML = `<div class="kans3">${[60, 120, 180].map(sec => `<div><span class="num">${nl(kv.binnen(sec) * 100)}%</span><small>kans op een kill binnen ${sec / 60} min</small></div>`).join('')}</div>
+    <div class="hist" role="img" aria-label="Spreiding van de killtijd van ${tijdTxt(lo)} tot ${tijdTxt(hi)}">${bins.map(b => `<span style="height:${b / mx * 100}%"></span>`).join('')}</div>
+    <div style="display:flex;justify-content:space-between" class="sub"><span>${tijdTxt(lo)}</span><span>${tijdTxt(hi)}</span></div>
+    <p class="sub" style="margin-top:8px">8 van de 10 kills duren ${tijdTxt(kv.p10)} tot ${tijdTxt(kv.p90)}, de helft korter dan ${tijdTxt(kv.p50)}. Nagespeeld met ${nl(kv.tijden.length)} kills: crits (10%), een spreiding van 20% per hit (aanname) en een willekeurig startpunt in je balk. Lopen en looten zit er niet in.</p>`;
+  const sel = document.getElementById('trEten'), e0 = P.trip.eten || besteEten()[0];
+  sel.innerHTML = S.ETEN.map(e => `<option value="${esc(e[0])}"${e[0] === e0 ? ' selected' : ''}>${esc(e[0])} (${nl(e[2])} LP, Cooking ${e[1]})</option>`).join('');
+  document.getElementById('trKills').value = P.trip.kills;
+  const tripMet = kills => S.trip({kills, killS: kv.p50, overS: +P.over, perKillOpJou: ik && r.dps ? ik.dps * m.lp / r.dps : 0, lp: ik ? ik.lp : 6500,
+    prayer: P.buffs.Prayer, bescherm: P.bescherm !== false && !!ik, monsterStijl: ik && ik.stijl, buffNamen: P.buffs.gebed && r.buf ? r.buf.namen : [],
+    eten: e0, stijl: P.stijl, spreuk: P.stijlen[P.stijl].spreuk, potion: P.buffs.drank && r.p.boost > 0});
+  const t = tripMet(P.trip.kills);
+  let past = 0; while (past < 300 && tripMet(past + 1).slots <= 28) past++;
+  const regels = [
+    [`${nl(t.etenStuks)} ${t.eten[0].toLowerCase()}`, ik ? `${nl(t.schade)} schade op jou na een halve balk LP` : 'onbekend wat hij raakt'],
+    [`${nl(t.prayerDoses)} doses prayer potion`, t.actief.length ? `${t.actief.join(' + ')}: ${nl(t.verbruik)} punten in ${tijdTxt(t.vecht)} vechten; je hebt er ${nl(t.pool)}, een dosis geeft ${nl(t.perDosis)}` : 'geen prayer aan'],
+    [`${nl(t.potDoses)} doses combat-potion`, t.potDoses ? 'één dosis per 5 minuten (aanname)' : 'potion staat uit'],
+  ];
+  for (const [n, q] of t.runes) regels.push([`${nl(q)} ${n.toLowerCase()}s`, 'Magic-abilities kosten runes met 15% kans per cast (sinds maart 2026); een elementstaf geeft zijn rune gratis']);
+  if (t.ammo) regels.push([`tot ${nl(t.ammo)} pijlen of bolts`, 'één per beurt; een deel raap je weer op']);
+  document.getElementById('trInh').innerHTML = `<p class="sub" style="margin:0 0 8px">${nl(P.trip.kills)} kills duren ongeveer ${tijdTxt(t.tijd)} (inclusief ${P.over} s per kill tussendoor).</p>
+    <ul class="vlijst">${regels.map(([a, b]) => `<li><span><b>${esc(a)}</b><small>${esc(b)}</small></span></li>`).join('')}</ul>
+    <p class="${t.slots > 28 ? 'warn' : 'sub'}">Eten en potions samen: ${nl(t.slots)} van de 28 vakken${t.slots > 28 ? '. Past niet.' : '.'} ${past ? `Met een volle inventaris haal je ongeveer ${nl(past)} kill${past > 1 ? 's' : ''} per trip.` : 'Zelfs één kill past niet in je inventaris: betere armour, Protect-prayer of sneller doden.'}</p>`;
+}
+document.getElementById('trKills').addEventListener('change', e => { P.trip.kills = Math.max(1, Math.min(500, +e.target.value || 1)); teken(false); });
+document.getElementById('trEten').addEventListener('change', e => { P.trip.eten = e.target.value; teken(false); });
+
+// ---- 4. Drops per uur in ironman-waarde (alch of winkel, nooit GE) ----
+function tekenDrops(m, kph) {
+  const d = (D.drops || {})[m.naam], el = document.getElementById('drInh');
+  document.getElementById('drKop').textContent = `Wat levert ${m.naam} op?`;
+  if (!d) { el.innerHTML = '<p class="sub">Geen droptabel met ironman-waarde gevonden voor dit monster.</p>'; return; }
+  const [pk, geschat, top] = d, hoe = {alch: 'High Alch (min nature rune)', winkel: 'aan een winkel', munten: 'munten'};
+  el.innerHTML = `<div class="kans3"><div><span class="num">${nl(pk)}</span><small>munten per kill</small></div><div><span class="num">${nl(pk * kph)}</span><small>per uur bij ${nl(kph, kph < 10 ? 1 : 0)} kills/u</small></div><div><span class="num">${nl(pk * P.trip.kills)}</span><small>per trip van ${nl(P.trip.kills)}</small></div></div>
+    <p class="sub">Ironman-waarde: wat je krijgt door te alchen of aan een winkel te verkopen, wat het meest oplevert. Geen GE-prijzen.${geschat > 0.3 ? ` Let op: ${nl(geschat * 100)}% hiervan rust op drops zonder exacte kans op de wiki.` : ''}</p>
+    <table class="lotab"><thead><tr><th>Grootste posten</th><th class="r">Per kill</th><th>Hoe</th></tr></thead><tbody>${top.map(([n, v, h]) => `<tr><td><span class="lnaam">${icoon(n)}${esc(n)}</span></td><td class="r">${nl(v)}</td><td class="sub">${esc(hoe[h] || h)}</td></tr>`).join('')}</tbody></table>
+    <p class="sub" style="margin-top:8px">Het <a href="geld.html">muntenbord</a> zet dit naast alle andere geldmethodes en rekent met dezelfde schade als hier.</p>`;
+}
+
+// ---- 2. Loadout delen ----
+const b64u = t => btoa(unescape(encodeURIComponent(t))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64u = t => decodeURIComponent(escape(atob(t.replace(/-/g, '+').replace(/_/g, '/'))));
+function deelCode(l) {
+  const i = l.inst;
+  return b64u(JSON.stringify({v: 1, n: l.naam, s: l.stijl, g: i.gear || {}, sp: i.spreuk, ty: i.type, u: i.uit || []}));
+}
+function leesCode(txt) {
+  const c = String(txt).trim().replace(/^.*#lo=/, '');
+  const o = JSON.parse(unb64u(c));
+  if (!o || o.v !== 1 || !ST.includes(o.s)) throw new Error('onbekend formaat');
+  // Eigen levels houden; alleen gear, spreuk, type en uitgezette abilities overnemen.
+  const inst = {...structuredClone(P.stijlen[o.s]), gear: {}};
+  for (const [vak, n] of Object.entries(o.g || {})) if (S.item(n)) inst.gear[vak] = n;
+  if (o.sp && S.spreuk(o.sp)) inst.spreuk = o.sp;
+  if (o.ty) inst.type = o.ty;
+  inst.uit = Array.isArray(o.u) ? o.u.filter(x => typeof x === 'string').slice(0, 30) : [];
+  return {naam: String(o.n || 'Gedeeld').slice(0, 40), stijl: o.s, inst};
+}
+function voegGedeeldToe(txt) {
+  const t = document.getElementById('loDeel'); t.hidden = false;
+  try {
+    const l = leesCode(txt); l.naam = 'Gedeeld: ' + l.naam.replace(/^Gedeeld: /, '');
+    P.loadouts = P.loadouts || []; const i = P.loadouts.findIndex(x => x.naam === l.naam);
+    if (i >= 0) P.loadouts[i] = l; else P.loadouts.push(l);
+    t.textContent = `${l.naam} toegevoegd (${Object.keys(l.inst.gear).length} items), met jouw eigen levels.`;
+    teken();
+  } catch (e) { t.textContent = 'Deze code kan ik niet lezen. Plak de hele link of code.'; }
+}
+document.getElementById('loCodeZet').addEventListener('click', () => voegGedeeldToe(document.getElementById('loCode').value));
+if (/#lo=/.test(location.hash)) setTimeout(() => { voegGedeeldToe(location.hash); history.replaceState(null, '', location.pathname + location.search); }, 0);
+async function deel(i) {
+  const l = P.loadouts[i], link = location.href.split('#')[0] + '#lo=' + deelCode(l), t = document.getElementById('loDeel');
+  t.hidden = false;
+  let gekopieerd = false;
+  try { await navigator.clipboard.writeText(link); gekopieerd = true; } catch (e) { /* klembord geblokkeerd */ }
+  t.innerHTML = `${gekopieerd ? 'Link gekopieerd.' : 'Kopieer deze link.'} Wie hem opent of plakt bij "Een gedeelde loadout toevoegen" krijgt <b>${esc(l.naam)}</b> met zijn eigen levels.<br><input readonly value="${esc(link)}" style="width:100%;margin-top:6px" aria-label="Deellink" onfocus="this.select()">`;
+}
+
 function teken(heelPaneel = true) {
   knoppen();
   if (heelPaneel) velden();
@@ -760,7 +953,7 @@ function teken(heelPaneel = true) {
   if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
   if (bf) { if (bb.getAttribute('src') !== 'iconen/' + bf) bb.src = 'iconen/' + bf; bb.hidden = false; } else bb.hidden = true;
-  const pg = document.getElementById('pagebg'), lr = LAIRS[m.naam];
+  const pg = document.getElementById('pagebg'), lr = lairVan(m.naam);
   pg.classList.toggle('aan', !!lr); if (lr) pg.style.setProperty('--lair', `url("iconen/${lr}")`);
   document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
   const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
@@ -769,6 +962,8 @@ function teken(heelPaneel = true) {
   document.getElementById('fKph').textContent = r.dps ? nl(kph, kph < 10 ? 1 : 0) : '-';
   document.getElementById('fAd').textContent = nl(r.ad);
   document.getElementById('fHit').textContent = nl(r.hk.h * 100) + '%';
+  const kv = S.killVerdeling(r, m.lp, 600, zaad(m.naam + m.lp));
+  document.getElementById('fKt').innerHTML = kv ? `Kill meestal in <b>${tijdTxt(kv.p10)} tot ${tijdTxt(kv.p90)}</b> · ${nl(kv.binnen(120) * 100)}% kans binnen 2 min` : '';
   // Inkomende schade
   const bes = P.bescherm !== false;
   document.getElementById('bescherm').checked = bes;
@@ -824,6 +1019,12 @@ function teken(heelPaneel = true) {
     ? `${S.STIJLEN[s].naam} is geijkt: het model maal ${nl(p.ijk, 2)}.`
     : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${r.dps ? nl(m.lp / r.dps, 1) + ' s' : 'eeuwig'}.`;
   tekenLoadouts(m);
+  const ikT = S.inkomend(p, m, {bescherming: P.bescherm !== false});
+  const zichtbaar = id => !document.getElementById(id).hidden;
+  if (zichtbaar('p-kl')) tekenKlaar(m, r, kv, ikT);
+  if (zichtbaar('p-ro')) tekenRotatie(m, r);
+  if (zichtbaar('p-tr')) tekenTrip(m, r, S.killVerdeling(r, m.lp, 1500, zaad(m.naam + m.lp)), ikT);
+  if (zichtbaar('p-dr')) tekenDrops(m, kph);
   if (!document.getElementById('p-lv').hidden) tekenLevels();
   if (!document.getElementById('p-up').hidden && document.getElementById('upLijst').innerHTML) tekenUpgrades();
   S.bewaarProfiel(P);
@@ -846,6 +1047,7 @@ document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stan
 function tab(t) {
   if (t === 'lv') setTimeout(tekenLevels, 0);
   if (t === 'up') setTimeout(tekenUpgrades, 0);
+  if (['kl', 'ro', 'tr', 'dr'].includes(t)) setTimeout(() => teken(false), 0);
   document.querySelectorAll('#tabs [role=tab]').forEach(b => { const aan = b.dataset.t === t; b.setAttribute('aria-selected', aan); b.tabIndex = aan ? 0 : -1; document.getElementById('p-' + b.dataset.t).hidden = !aan; });
 }
 document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) { P.tab = b.dataset.t; tab(P.tab); S.bewaarProfiel(P); } });
