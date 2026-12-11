@@ -50,24 +50,38 @@
     "File:Corporeal Beast's Lair.png"
   ],
   "Ahrim the Blighted": [
+    "File:Ahrim's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Dharok the Wretched": [
+    "File:Dharok's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Guthan the Infested": [
+    "File:Guthan's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Karil the Tainted": [
+    "File:Karil's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Torag the Corrupted": [
+    "File:Torag's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Verac the Defiled": [
+    "File:Verac's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Akrisae the Doomed": [
+    "File:Akrisae's tomb.png",
+    "File:Barrows crypts.png",
     "File:Barrows Town.png"
   ],
   "Vindicta": [
@@ -97,30 +111,24 @@
   ],
   "_zoek": {
     "Vindicta": [
-      "Vindicta lair",
-      "Vindicta arena",
-      "Vindicta and Gorvek"
+      "Zarosian quarter",
+      "Zarosian Quarter Heart of Gielinor"
     ],
     "Helwyr": [
-      "Helwyr lair",
-      "Helwyr arena"
+      "Serenist quarter",
+      "Serenist Quarter Heart of Gielinor"
     ],
     "Gregorovic": [
-      "Gregorovic lair",
-      "Gregorovic arena"
+      "Sliskean quarter",
+      "Sliskean Quarter Heart of Gielinor"
     ],
     "Telos": [
-      "Telos lair",
-      "Telos arena",
-      "Telos the Warden"
+      "Heart of Gielinor inner",
+      "Telos' arena"
     ],
     "Chaos Elemental": [
-      "Chaos Elemental location",
-      "Chaos Elemental Wilderness"
-    ],
-    "Barrows": [
-      "Barrows tomb",
-      "Barrows crypt"
+      "Wilderness Chaos Elemental",
+      "Rogues' Castle"
     ]
   }
 }
