@@ -39,6 +39,11 @@ local CONFIG = {
     maxQueuedEvents = 100,
     -- Een verzending die na ca. 60 s nog loopt, breken we af (voor het geval de callback nooit komt).
     inFlightMaxTicks = 100,
+    -- Gedragen gear (voor de schadecalculator) zoveel ticks na elkaar controleren (ca. 5 s).
+    gearCheckTicks = 8,
+    -- aanname: de worn-equipment-inventory heet config.Inv.WORN; anders proberen we inventory-id 94
+    -- (de bekende id van worn equipment in RS3). Klopt geen van beide, dan stuurt de plugin geen gear.
+    wornInvId = 94,
 }
 
 -- Eén logregel naar de console. log() zet de pluginnaam ervoor (docs: core/index.html).
@@ -244,6 +249,10 @@ local state = {
     inFlight = nil,         -- lopend HTTPRequest (we houden een verwijzing vast)
     inFlightTicks = 0,
     snapshotPending = false,-- volledige snapshot moet nog weg
+    gear = nil,             -- laatst gelezen gear: lijst van { slot, id, name }
+    gearSig = nil,          -- korte handtekening om wijzigingen te zien
+    gearDirty = false,      -- gear gewijzigd sinds de laatste verzending
+    gearTicks = 0,
     quests = {
         scanning = false,
         nextId = 0,
@@ -411,6 +420,48 @@ end
 -- Versturen
 ---------------------------------------------------------------------------------------------------------
 
+
+---------------------------------------------------------------------------------------------------------
+-- Gedragen gear (docs: game/inventory.html, game/config/objtype.html)
+---------------------------------------------------------------------------------------------------------
+
+-- Inventory.Find(InvType of id) -> Inv met isValid en GetSlots(); een InvSlot heeft obj (ObjType: id, name)
+-- en count. Alleen het eigen personage; niets over andere spelers.
+local function wornInventory()
+    local inv = safeCall(function() return Inventory.Find(config.Inv.WORN) end)
+    if not (inv and safeCall(function() return inv.isValid end)) then
+        inv = safeCall(function() return Inventory.Find(CONFIG.wornInvId) end)
+    end
+    if inv and safeCall(function() return inv.isValid end) then return inv end
+    return nil
+end
+
+local function readGear()
+    local inv = wornInventory()
+    if not inv then return nil, nil end
+    local slots = safeCall(function() return inv:GetSlots() end)
+    if type(slots) ~= "table" then return nil, nil end
+    local list, sig = jsonArray(), {}
+    for i, slot in pairs(slots) do
+        local obj = slot and safeCall(function() return slot.obj end)
+        local name = obj and safeCall(function() return obj.name end)
+        if type(name) == "string" and name ~= "" and name ~= "null" then
+            local id = safeCall(function() return obj.id end)
+            list[#list + 1] = { slot = i, id = num(id, JSON_NULL), name = name }
+            sig[#sig + 1] = tostring(i) .. ":" .. tostring(id)
+        end
+    end
+    return list, table.concat(sig, ",")
+end
+
+-- Kijkt of de gear veranderd is; zo ja, dan gaat hij mee met de volgende verzending.
+local function checkGear()
+    local list, sig = readGear()
+    if not list or sig == state.gearSig then return false end
+    state.gear, state.gearSig, state.gearDirty = list, sig, true
+    return true
+end
+
 local function canSend()
     return Plugin.HasPermission(PluginPermissions.httpAccess) and Plugin.urls and Plugin.urls.tracker ~= nil
 end
@@ -434,7 +485,7 @@ local function scheduleRetry()
     openWindow()
 end
 
-local function onSendDone(lastSeq, sentQuests)
+local function onSendDone(lastSeq, sentQuests, sentGear)
     return guarded("verzending afronden", function(request)
         if state.inFlight ~= request then return end -- al afgebroken door de time-out in onServerLogic
         state.inFlight = nil
@@ -449,6 +500,7 @@ local function onSendDone(lastSeq, sentQuests)
         end
         -- Mislukt: tracker draait niet, timeout of foutcode. Later opnieuw, steeds iets langer wachten.
         if sentQuests then state.quests.dirty = true end
+        if sentGear then state.gearDirty = true end
         scheduleRetry()
         if request.timedOut then
             debugLog("Ons Pap sync: tracker reageert niet (timeout)")
@@ -479,7 +531,10 @@ send = function(includeQuests)
         skills = skillsPayload(),
         quests = withQuests and questsPayload() or JSON_NULL,
         events = events,
+        gear = (state.gearDirty and state.gear) or JSON_NULL,
     })
+    local sentGear = state.gearDirty
+    state.gearDirty = false
     -- docs: core/http.html. Basis-URL uit het manifest, pad erachter geplakt.
     local request = HTTPRequest.new(Plugin.urls.tracker, CONFIG.syncPath)
     -- aanname: zonder Content-Type stuurt de client mogelijk text/plain; de tracker leest de body hoe dan ook
@@ -487,11 +542,12 @@ send = function(includeQuests)
     request:AddHeader("Content-Type", "application/json")
     state.inFlight = request
     state.inFlightTicks = 0
-    local ok, err = pcall(function() request:Post(body, onSendDone(lastSeq, withQuests)) end)
+    local ok, err = pcall(function() request:Post(body, onSendDone(lastSeq, withQuests, sentGear)) end)
     if not ok then
         state.inFlight = nil
         say("Ons Pap sync: verzenden kon niet starten: " .. tostring(err))
         if withQuests then state.quests.dirty = true end
+        if sentGear then state.gearDirty = true end
         scheduleRetry()
         return false
     end
@@ -518,6 +574,7 @@ local function endSession()
     state.loginCountdown = nil
     state.windowTicks = nil
     state.quests.scanning = false
+    state.gearSig = nil
 end
 
 -- Na inloggen: skills lezen en de volledige snapshot klaarzetten (die gaat weg zodra de questscan klaar is).
@@ -531,6 +588,8 @@ local function takeSnapshot()
     state.lastAccount = name
     state.account = name
     state.skills = skills
+    state.gearSig = nil
+    checkGear()
     state.snapshotPending = true
     return true
 end
@@ -610,6 +669,15 @@ local function onServerLogic()
 
     -- 2. Questscan in porties.
     if state.quests.scanning then questScanStep() end
+
+    -- 2b. Gedragen gear af en toe bekijken; een wissel opent het bundelvenster.
+    if state.account then
+        state.gearTicks = state.gearTicks + 1
+        if state.gearTicks >= CONFIG.gearCheckTicks then
+            state.gearTicks = 0
+            if checkGear() and state.windowTicks == nil and not state.snapshotPending then openWindow() end
+        end
+    end
 
     -- 3. Een verzending die blijft hangen afbreken.
     if state.inFlight then

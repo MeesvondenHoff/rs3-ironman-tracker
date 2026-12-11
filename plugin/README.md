@@ -16,6 +16,7 @@ staat, heeft in `main.lua` een commentaar `aanname: ...`.
 | XP-winst (`SkillTransmit`) | De winst wordt verzameld. De eerste wijziging opent een venster van 17 servertikken (ongeveer 10 seconden); aan het eind gaat alles in één verzoek weg. Zo krijgt de app hooguit één verzoek per 10 seconden, ook als je onafgebroken XP krijgt. |
 | Levelup | Bij een hoger level op basis van XP (niet het geboostte level) gaat er een event `levelup` mee, bijvoorbeeld "Necromancy level 50 gehaald". |
 | Quest voltooid (`VarTransmit` op de voortgangsvariabele van de quest) | Event `quest` ("Quest voltooid: ..."), en de volgende verzending bevat de hele questlijst opnieuw. Hiervoor is geen `chatAccess` nodig. |
+| Gear wisselen (ca. elke 5 s gecontroleerd, en bij inloggen) | De plugin leest de worn-equipment-inventory (`Inventory.Find`, docs `game/inventory.html`; per `InvSlot` de `obj.id` en `obj.name`, docs `game/config/objtype.html`) en stuurt `gear: [{ slot, id, name }]` mee. De dev-server bewaart dat in `latest.json` (`gear`, `gearAt`); de knop "Gear uit de game" in de schadecalculator (tab Schade) leest het daar. **Aanname:** de inventory heet `config.Inv.WORN`, anders id 94. |
 | Uitloggen (inlogscherm of lobby) | Wat nog in het venster zit, gaat met de laatst bekende stand mee. |
 | Tracker draait niet | De plugin probeert het later opnieuw (eerst na ongeveer 30 seconden, dan steeds langer tot ongeveer 5 minuten) en bewaart intussen hooguit 100 events. |
 

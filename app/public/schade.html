@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ironman schadecalculator</title>
+<meta name="claude:search" content="Schadecalculator voor RuneScape 3: kies een monster en een vechtstijl en zie je schade per seconde, trefkans en kills per uur, berekend met de wiki-formules voor accuracy, armour, affinity en ability damage en een nagebootste Revolution-balk. Grote schade-output (per seconde, per minuut, per ability); daaronder een vergelijking van Magic, Melee, Ranged en Necromancy en de volledige rekensom. Ook wel DPS-calculator of kill-tijdcalculator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Cinzel:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE an in-game interface for a returning ironman: how hard he hits, how hard he gets hit
+   IDEA the RS3 worn-equipment and combat windows: stone-and-bronze frames, gold titles, item icons in slots
+   PICTURE the big damage number over the chosen boss, his art fading in from the right edge of the window
+   COLOUR night stone ground, bronze frames, parchment text, RS gold titles, one style colour per combat style
+   TYPE Cinzel (carved titles) + Big Shoulders Display (numbers) + Barlow
+   LAYOUT finding + monster + style across the top; combat window left with equipment window right; comparison; the worked sum */
+:root{color-scheme:dark;--bg:#110e0a;--plate:#231c14;--plate2:#2e251a;--ink:#ecdfbf;--mute:#ab9b78;--rule:#4b3c28;--iron:#6e5838;--edge:#8a7046;--lp:#3fae2a;--lp-hi:#7fe05c;--lp-lo:#a5170f;--gold:#f3c24f;--magic:#77acff;--melee:#ff8b50;--ranged:#63d98f;--necro:#c793ff;--st:var(--magic)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0}
+body{background:radial-gradient(1200px 600px at 80% -10%,#2b2216 0,transparent 60%),repeating-linear-gradient(135deg,rgb(255 255 255 / .012) 0 2px,transparent 2px 7px),var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;color:var(--gold);text-shadow:0 2px 0 #000}
+.num,.big{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;margin:0 0 8px;text-wrap:balance;font-weight:800}
+h2{font-size:26px;line-height:1.05;margin:0 0 6px;font-weight:800}
+p{margin:0 0 10px;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--st);text-underline-offset:3px}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}.top h1{margin:0;font-size:clamp(24px,2.6vw,32px)}.top .ctl{flex:1;justify-content:flex-end}.top .snel{flex-basis:100%;margin-top:0}
+.kopband{padding-bottom:18px}
+.lede{color:var(--mute)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grp{display:inline-flex;border:2px solid var(--edge);box-shadow:0 2px 0 #000;border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.grp button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.grp button{background:linear-gradient(#3a2f21,#251d14)!important}.grp button+button{border-left:2px solid var(--rule)}
+.grp button[aria-pressed=true]{background:linear-gradient(#f6d27a,#c8912c)!important;color:#1a1208}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--st);outline-offset:2px}
+input,select{font:16px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;min-height:44px;padding:0 10px}
+#zoek{width:100%}
+.zk{position:relative;width:min(100%,360px)}
+.drop{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(60vh,420px);overflow-y:auto;margin:0;padding:4px;list-style:none;background:#1b150f;border:2px solid var(--edge);border-radius:8px;box-shadow:0 10px 24px rgb(0 0 0 / .25)}
+.drop li{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 10px;min-height:40px;border-radius:5px;cursor:pointer}
+.drop li[aria-selected=true],.drop li:hover{background:color-mix(in srgb,var(--st) 18%,transparent)}
+.drop li span{color:var(--mute);font-size:13px;white-space:nowrap}
+.drop li.kop{cursor:default;font-weight:600;color:var(--mute);font-size:13px;min-height:28px;padding-top:6px}
+.drop li.kop:hover{background:none}
+.snel{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 24px;align-items:stretch}
+.target,.panel{position:relative;overflow:hidden;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;box-shadow:inset 0 0 0 2px #120d08,inset 0 3px 0 2px rgb(255 220 150 / .08),0 6px 18px rgb(0 0 0 / .5)}
+.target{padding:18px 18px 14px}
+.pagebg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgb(17 14 10 / .1) 0,rgb(17 14 10 / .45) 40%,rgb(17 14 10 / .88) 90%),var(--lair,none) center top/cover no-repeat;opacity:0;transition:opacity .4s}
+.pagebg.aan{opacity:1}
+.target.lair{background:linear-gradient(90deg,rgb(17 13 9 / .84) 0,rgb(17 13 9 / .55) 55%,rgb(17 13 9 / .2) 100%),linear-gradient(0deg,rgb(17 13 9 / .7),transparent 55%),var(--lair) center/cover no-repeat,var(--plate)}
+.target>*:not(.bossbg){position:relative}
+.bossbg{position:absolute;right:-30px;top:-10px;height:340px;width:auto;max-width:65%;object-fit:contain;opacity:.32;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%);filter:saturate(.9)}
+.tname{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.tname b{font:800 26px Cinzel,Georgia,serif;color:var(--gold);text-shadow:0 2px 0 #000}
+.tname span{color:var(--mute);font-size:15px}
+.hoofd{display:flex;flex-direction:column;margin-top:14px}
+.hoofd .num{font-size:clamp(56px,8vw,96px);font-weight:800;line-height:.95;color:var(--st);white-space:nowrap;text-shadow:0 3px 0 #000,0 0 24px color-mix(in srgb,var(--st) 35%,transparent)}
+.hoofd small{color:var(--mute);font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px;border-top:2px solid var(--edge);padding-top:12px}
+.figs div{display:flex;flex-direction:column}
+.figs .num{font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1;white-space:nowrap}
+.figs small{color:var(--mute);font-size:14px}
+.kern{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin-top:12px;align-items:end}
+.kern div{display:flex;flex-direction:column}
+.kern .num{font-size:clamp(34px,4vw,52px);font-weight:800;line-height:1;white-space:nowrap}
+.kern .k1 .num{font-size:clamp(56px,7.5vw,92px);color:var(--st);text-shadow:0 3px 0 #000,0 0 24px color-mix(in srgb,var(--st) 35%,transparent)}
+.kern small{color:var(--mute);font-size:14px}
+.kern.in{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:6px}
+.kern.in .num{color:var(--melee);font-size:clamp(30px,3.4vw,42px)}
+.det{color:var(--mute);font-size:15px;margin:10px 0 0}.det b{color:var(--ink);font-weight:600}
+details.uitleg{margin-top:6px}details.uitleg summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:32px;display:flex;align-items:center;list-style:none}details.uitleg summary::-webkit-details-marker{display:none}details.uitleg summary::before{content:"▸";margin-right:6px;color:var(--gold)}details.uitleg[open] summary::before{content:"▾"}
+h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid var(--edge)}
+.tabs button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--rule);border-bottom:0;border-radius:6px 6px 0 0;background:linear-gradient(#2c241a,#1b150f);color:var(--mute);cursor:pointer;margin-bottom:-2px}
+.tabs button[aria-selected=true]{background:linear-gradient(var(--plate2),var(--plate));color:var(--gold);border-color:var(--edge);border-bottom:2px solid var(--plate2)}
+.tabp{background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-top:0;border-radius:0 0 6px 6px;padding:18px}
+.tabp .lo{margin:0;padding:0;border:0}
+#plakVak{margin-top:8px;display:grid;gap:8px}#plakVak textarea{font:15px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;padding:8px;width:100%}.imp .btn{min-height:38px;font-size:14px}
+.buffs{margin-top:12px;padding-top:10px;border-top:2px dashed var(--rule)}.buffs .chips{margin-top:0}.buffs select{min-height:36px;border-radius:999px;font-size:14px}
+.warn{color:var(--melee);font-size:15px;margin-top:10px}
+.klst{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.klst li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}.klst .ok{color:var(--lp-hi)}.klst .nee{color:var(--melee)}.klst .vraag{color:var(--gold)}.klst i{font-style:normal;font-weight:800;font-size:18px;line-height:1.3;text-align:center}
+.acc{flex-basis:100%;margin-top:-4px}.acc .chip{border-color:var(--gold);color:var(--gold)}
+.accvak{flex-basis:100%;background:linear-gradient(var(--plate2),var(--plate));border:2px solid var(--edge);border-radius:6px;padding:14px;display:grid;gap:8px;max-width:640px}.accvak textarea{font:14px Barlow,sans-serif;color:var(--ink);background:var(--plate);border:1px solid var(--iron);border-radius:6px;padding:8px;width:100%}
+.oordeel{font:800 22px Cinzel,Georgia,serif;margin:4px 0 6px}
+.rot{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:8px 0;padding:0;counter-reset:r}.rot li{counter-increment:r;border:1px solid var(--rule);border-radius:4px;padding:4px 8px;font-size:14px;background:#1b150f}.rot li::before{content:counter(r) ". ";color:var(--mute)}.rot li.Ultimate{border-color:var(--gold)}.rot li.Threshold{border-color:var(--st)}.rot small{color:var(--mute)}
+.hist{display:flex;align-items:flex-end;gap:2px;height:110px;margin:10px 0 4px;border-bottom:1px solid var(--rule)}.hist span{flex:1;background:var(--st);opacity:.8;border-radius:2px 2px 0 0;min-height:1px}
+.kans3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}.kans3 div{display:flex;flex-direction:column}.kans3 .num{font-size:32px;font-weight:800;color:var(--st);line-height:1}.kans3 small{color:var(--mute);font-size:13px}
+.lo{margin:14px 0 6px;padding-top:10px;border-top:2px dashed var(--rule)}
+.vlijst{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}
+.vlijst li{display:flex;gap:8px;align-items:center}
+.vlijst li span{display:flex;flex-direction:column}
+.vlijst small{color:var(--mute);font-size:13px}
+.vrow{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:8px}
+.lo h3{font:700 18px Cinzel,Georgia,serif;color:var(--gold);margin:0 0 8px}
+.losave{display:flex;gap:8px}.losave input{flex:1}
+.lotab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.lotab th{color:var(--mute);font-weight:500;text-align:left;padding:4px 6px;border-bottom:1px solid var(--rule)}
+.lotab td{padding:6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.lotab td.r,.lotab th.r{text-align:right;white-space:nowrap}
+.lotab tr.best td.d{color:var(--gold);font-weight:700}
+.lotab .lnaam{display:flex;gap:6px;align-items:center}
+.lotab button{font:600 13px Barlow,sans-serif;min-height:34px;min-width:34px;padding:0 8px;border-radius:4px;border:1px solid var(--edge);background:linear-gradient(#3a2f21,#251d14);color:var(--ink);cursor:pointer}
+.lotab .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.inkom{margin-top:18px;padding-top:12px;border-top:2px dashed var(--rule)}
+.ikop{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 14px;align-items:baseline}
+.ikop b{font:800 20px Cinzel,Georgia,serif;color:var(--gold)}
+.pf{display:flex;gap:6px;align-items:center;font-size:15px;color:var(--mute);min-height:40px}
+.inkom .figs{border-top:0;margin-top:6px;padding-top:0}
+.inkom .num{color:var(--melee);font-size:clamp(26px,3vw,36px)!important}
+.panel{padding:16px;overflow:visible;z-index:5}
+.panel h2{font-size:26px}
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 14px}
+.form label{display:flex;flex-direction:column;gap:3px;font-size:14px;color:var(--mute)}
+.form label.vol{grid-column:1/-1}
+.form input,.form select{width:100%}
+.gear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:480px;margin:6px 0 12px}
+.slot{min-height:96px;align-items:center;text-align:center;border-radius:4px;border:2px solid #4a3b27;background:linear-gradient(#2c241a,#1b150f);color:var(--ink);font:500 14px/1.2 Barlow,sans-serif;padding:8px 6px;gap:5px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start;box-shadow:inset 0 0 0 1px #0d0a06,inset 0 2px 0 1px rgb(255 220 150 / .07)}
+.slot:hover{border-color:var(--edge)}
+.slot small{color:var(--mute);font-size:12px}
+.ico{position:relative;width:44px;height:44px;flex:none;display:grid;place-items:center;border-radius:3px;background:#120e09;border:1px solid #3d3020;box-shadow:inset 0 2px 5px #000}
+.spr{display:inline-block;flex:none;width:32px;height:32px;background-repeat:no-repeat;image-rendering:auto}
+.ico.vol .spr{transform:scale(1.2)}
+.drop li .spr{margin-right:2px}
+.drop li em{font-style:normal;flex:1}
+.ico svg{width:28px;height:28px;fill:none;stroke:#6d5a3d;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.slot:not(.leeg) .ico svg{stroke:var(--st)}
+.slot b{font-size:13px;line-height:1.15}
+.slot b{font-weight:600;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.slot.leeg b{color:var(--mute);font-weight:400}
+.slot.mis{border-color:var(--melee)}
+.slot[aria-expanded=true]{border-color:var(--st);box-shadow:0 0 0 2px var(--st)}
+.gat{visibility:hidden}
+.kies{display:flex;flex-wrap:wrap;gap:8px;align-items:end;margin-bottom:10px}
+.kies label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:3px;flex:1 1 220px}
+.kies input{width:100%}
+.gsom{font-size:14px;color:var(--mute);margin:0 0 6px}
+details.hand summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{font:500 14px Barlow,sans-serif;min-height:36px;padding:0 10px;border-radius:999px;border:1px solid var(--st);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=false]{border-color:var(--rule);color:var(--mute);text-decoration:line-through}
+.sub{color:var(--mute);font-size:14px}
+.cmp{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr) 6.5em 6em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;color:inherit;font:inherit;text-align:left;min-height:44px}
+.row b{font-weight:600}
+.row .bar{height:18px;background:color-mix(in srgb,var(--rule) 60%,transparent);border-radius:3px;overflow:hidden}
+.row .bar span{display:block;height:100%;border-radius:3px}
+.row .num{font-size:24px;font-weight:800;text-align:right;white-space:nowrap}
+.row[aria-pressed=true] b::after{content:" (actief)";color:var(--mute);font-weight:400}
+.vgl{margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+table{width:100%;border-collapse:collapse}
+th{font-weight:600;text-align:left;color:var(--mute);font-size:14px;padding:8px;border-bottom:2px solid var(--ink)}
+td{padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}
+td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ijk{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:8px}
+.ijk label{display:flex;flex-direction:column;font-size:14px;color:var(--mute);gap:3px}
+.ijk input{width:9em}
+.btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:4px;border:2px solid var(--edge);background:linear-gradient(#f6d27a,#c8912c);color:#1a1208;cursor:pointer;box-shadow:0 2px 0 #000}
+.btn.l{background:linear-gradient(#3a2f21,#251d14);color:var(--ink)}
+.scroll{overflow-x:auto}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:900px){.main,.two{grid-template-columns:minmax(0,1fr)}.top .ctl{justify-content:flex-start;flex-basis:100%}.top .zk{width:100%}}
+@media(max-width:600px){.row{grid-template-columns:6.5em minmax(0,1fr) 5.2em}.row .kph{display:none}.form{grid-template-columns:minmax(0,1fr)}.kern .k1 .num{font-size:52px}.tabs{flex-wrap:nowrap;overflow-x:auto}.tabs button{padding:0 10px;font-size:14px;white-space:nowrap}.grp{width:100%}.grp button{flex:1}table{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="pagebg" id="pagebg" aria-hidden="true"></div>
+<header class="band kopband"><div class="wrap top">
+  <h1 id="kop">Schadecalculator</h1>
+  <div class="ctl">
+    <div class="zk"><input id="zoek" role="combobox" aria-expanded="false" aria-controls="zoekDrop" placeholder="Zoek een monster of boss" aria-label="Monster" autocomplete="off"><ul class="drop" id="zoekDrop" role="listbox" hidden></ul></div>
+    <div class="grp" role="group" aria-label="Stijl" id="stijl"></div>
+  </div>
+  <div class="snel" id="snel" aria-label="Snel kiezen"></div>
+  <div class="acc"><button type="button" class="chip" id="accKnop" aria-expanded="false" aria-controls="accVak"></button> <button type="button" class="chip" id="accVers">Haal mijn stats op</button></div>
+  <div class="accvak" id="accVak" hidden>
+    <h3>Rekenen met jouw account</h3>
+    <p class="sub" style="margin:0 0 8px">Vul je naam in: alle levels, buffs, eisen en voorstellen passen zich aan je hiscores aan. Je account wordt alleen in deze browser bewaard.</p>
+    <div class="losave"><input id="accNaam" placeholder="RuneScape-naam" aria-label="RuneScape-naam" maxlength="12" autocomplete="off"><button type="button" class="btn" id="accLaad">Laden</button></div>
+    <label class="pf"><input type="checkbox" id="accIron" checked> Ironman-hiscores (uit: gewone hiscores)</label>
+    <div id="accPlak" hidden>
+      <p class="sub" id="accPlakTxt"></p>
+      <textarea id="accTxt" rows="4" aria-label="Tekst van de hiscores" placeholder="Plak hier de tekst van de hiscores-pagina"></textarea>
+      <button type="button" class="btn" id="accPlakZet">Gebruik deze levels</button>
+    </div>
+    <p class="sub" id="accMeld" hidden></p>
+    <button type="button" class="btn l" id="accReset" style="margin-top:6px">Terug naar de standaardlevels</button>
+  </div>
+</div></header>
+
+<section class="band" style="padding-top:0"><div class="wrap main">
+  <div class="target" aria-live="polite"><img class="bossbg" id="bossbg" alt="" hidden>
+    <div class="tname"><b id="mnaam"></b><span id="minfo"></span></div>
+    <div class="kern">
+      <div class="k1"><span class="num" id="fDps"></span><small>schade per seconde</small></div>
+      <div><span class="num" id="fKph"></span><small>kills per uur</small></div>
+    </div>
+    <p class="det">Trefkans <b id="fHit"></b> · ability damage <b id="fAd"></b></p>
+    <p class="det" id="fKt"></p>
+    <div class="inkom" id="inkom">
+      <div class="ikop"><b>Wat hij op jou doet</b><label class="pf"><input type="checkbox" id="bescherm"> Protect-prayer</label></div>
+      <div class="kern in">
+        <div><span class="num" id="iKill"></span><small>schade op jou per kill</small></div>
+        <div><span class="num" id="iEten"></span><small id="iEtenTxt">eten per kill</small></div>
+      </div>
+      <p class="det">Zijn trefkans <b id="iHit"></b> · <b id="iDps"></b> per seconde</p>
+      <details class="uitleg"><summary>Hoe is dit berekend?</summary><p class="sub" id="iTxt"></p></details>
+    </div>
+    <p class="warn" id="waarsch" hidden></p>
+  </div>
+
+  <form class="panel" id="paneel" onsubmit="return false">
+    <h2 id="pkop">Jouw Magic</h2>
+    <p class="sub" style="margin:0">Klik een vak en kies een item; de schade rekent meteen mee.</p>
+    <div class="gear" id="gear" role="group" aria-label="Uitrusting"></div>
+    <div class="kies" id="kies" hidden>
+      <label for="kiesIn" id="kiesLab">Item<span class="zk" style="width:100%"><input id="kiesIn" role="combobox" aria-expanded="false" aria-controls="kiesDrop" autocomplete="off" placeholder="Typ een itemnaam"><ul class="drop" id="kiesDrop" role="listbox" hidden></ul></span></label>
+      <button type="button" class="btn l" id="kiesLeeg">Leeg</button>
+      <button type="button" class="btn" id="kiesDicht">Klaar</button>
+    </div>
+    <p class="gsom" id="gsom"></p>
+    <div class="vrow imp"><button type="button" class="btn l" id="gameGear">Gear uit de game</button><button type="button" class="btn l" id="plakOpen">Lijst plakken</button></div>
+    <div id="plakVak" hidden><textarea id="plakTxt" rows="5" placeholder="Eén itemnaam per regel, bijv.&#10;Mystic wand&#10;Anti-dragon shield&#10;Mystic hat" aria-label="Itemnamen"></textarea><button type="button" class="btn" id="plakZet">Zet in mijn gear</button></div>
+    <p class="sub" id="impTxt" hidden></p>
+    <div class="buffs"><h3>Buffs</h3><div class="chips" id="buffs"></div><p class="sub" id="bufTxt" style="margin:6px 0 0"></p></div>
+  </form>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="tabs" role="tablist" aria-label="Meer" id="tabs">
+    <button type="button" role="tab" id="t-lo" aria-controls="p-lo" data-t="lo">Loadouts</button>
+    <button type="button" role="tab" id="t-kl" aria-controls="p-kl" data-t="kl">Klaar?</button>
+    <button type="button" role="tab" id="t-ro" aria-controls="p-ro" data-t="ro">Rotatie</button>
+    <button type="button" role="tab" id="t-tr" aria-controls="p-tr" data-t="tr">Killtijd en trip</button>
+    <button type="button" role="tab" id="t-dr" aria-controls="p-dr" data-t="dr">Drops</button>
+    <button type="button" role="tab" id="t-up" aria-controls="p-up" data-t="up">Upgrades</button>
+    <button type="button" role="tab" id="t-lv" aria-controls="p-lv" data-t="lv">Levelgrafiek</button>
+    <button type="button" role="tab" id="t-vgl" aria-controls="p-vgl" data-t="vgl">Stijlen vergelijken</button>
+    <button type="button" role="tab" id="t-set" aria-controls="p-set" data-t="set">Levels en balk</button>
+    <button type="button" role="tab" id="t-som" aria-controls="p-som" data-t="som">Rekensom en ijken</button>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-lo" aria-labelledby="t-lo">
+    <div class="lo">
+      <div class="losave"><input id="loNaam" placeholder="Naam, bijv. KBD magic" aria-label="Naam van de loadout" maxlength="40"><button type="button" class="btn" id="loZet">Huidige gear opslaan</button></div>
+      <div class="vrow"><button type="button" class="btn l" id="loVoorstel">Stel de beste loadout voor (binnen je levels)</button>
+      <label class="pf"><input type="checkbox" id="loHaal" checked> alleen te kopen of zelf te maken</label></div>
+      <p class="sub" id="loVtxt" style="margin:8px 0 0" hidden></p>
+      <details class="uitleg" style="margin-top:10px"><summary>Een gedeelde loadout toevoegen</summary>
+        <div class="losave" style="margin-top:6px"><input id="loCode" placeholder="Plak een link of code" aria-label="Gedeelde loadout"><button type="button" class="btn l" id="loCodeZet">Toevoegen</button></div>
+      </details>
+      <p class="sub" id="loDeel" style="margin:8px 0 0" hidden></p>
+      <div id="loLijst"></div>
+    </div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-kl" aria-labelledby="t-kl" hidden>
+    <h2 id="klKop">Klaar voor dit monster?</h2>
+    <div id="klLijst"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-ro" aria-labelledby="t-ro" hidden>
+    <h2>Rotatie en spreuk</h2>
+    <div id="roInh"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-tr" aria-labelledby="t-tr" hidden>
+    <div class="two">
+      <div><h3>Hoe lang duurt een kill?</h3><div id="ktInh"></div></div>
+      <div><h3>Wat neem je mee?</h3>
+        <div class="form" style="margin-bottom:10px">
+          <label>Kills per trip<input id="trKills" type="number" min="1" max="500" step="1"></label>
+          <label>Eten<select id="trEten"></select></label>
+        </div>
+        <div id="trInh"></div>
+      </div>
+    </div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-dr" aria-labelledby="t-dr" hidden>
+    <h2 id="drKop">Wat levert het op?</h2>
+    <div id="drInh"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-up" aria-labelledby="t-up" hidden>
+    <h2>Wat moet je nu halen?</h2>
+    <button type="button" class="btn l" id="upGo">Zoek de beste upgrades voor deze stijl en dit monster</button>
+    <div id="upLijst" style="margin-top:12px"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-lv" aria-labelledby="t-lv" hidden>
+    <h2>Wat leveren levels op?</h2>
+    <div id="lvSvg"></div>
+    <div id="lvTab" class="scroll" style="margin-top:10px"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-vgl" aria-labelledby="t-vgl" hidden>
+    <h2 id="vkop">Welke stijl past bij dit monster?</h2>
+    <p class="sub">Elke stijl met zijn eigen gear. Klik een rij om die stijl te kiezen; het muntenbord rekent met de stijl die je hier kiest.</p>
+    <div class="cmp" id="cmp"></div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-set" aria-labelledby="t-set" hidden>
+    <div class="two">
+      <div><h3>Levels en handmatige waarden</h3><div class="form" id="velden"></div></div>
+      <div>
+        <h3>Revolution-balk</h3><p class="sub" style="margin:0">Klik een ability om hem uit te zetten.</p>
+        <div class="chips" id="chips"></div>
+        <h3 style="margin-top:20px">Levels voor buffs</h3>
+        <div class="form">
+          <label>Prayer<input id="bPray" type="number" min="1" max="99" step="1"></label>
+          <label>Herblore<input id="bHerb" type="number" min="1" max="120" step="1"></label>
+        </div>
+        <h3 style="margin-top:20px">Kills per uur</h3>
+        <div class="form">
+          <label>Overhead per kill (s)<input id="sOver" type="number" min="0" step="1"></label>
+          <label>Deel van het uur vechten (%)<input id="sEff" type="number" min="10" max="100" step="5"></label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="tabp" role="tabpanel" id="p-som" aria-labelledby="t-som" hidden>
+    <div class="two">
+      <div>
+        <h3>De rekensom</h3>
+        <div class="scroll"><table><thead><tr><th>Stap</th><th>Formule</th><th class="r" style="text-align:right">Waarde</th></tr></thead><tbody id="som"></tbody></table></div>
+        <h3 style="margin-top:22px">Ijk aan je echte kill</h3>
+        <p class="sub">Het model kent geen buffs, prayers of conjures en gaat uit van een perfecte balk. Klok één kill in-game en vul de tijd in: daarna rekent alles voor deze stijl met jouw tempo.</p>
+        <div class="ijk">
+          <label for="ijkS">Seconden voor één kill<input id="ijkS" type="number" min="1" step="1" inputmode="numeric"></label>
+          <button type="button" class="btn" id="ijkZet">Ijk deze stijl</button>
+          <button type="button" class="btn l" id="ijkWeg">Ijking wissen</button>
+        </div>
+        <p class="sub" id="ijkTxt" style="margin-top:10px"></p>
+      </div>
+      <div class="sub">
+        <h3>Wat erin zit en wat niet</h3>
+        <p>Trefkans: affinity van het monster maal jouw accuracy gedeeld door zijn armour. Sinds maart 2024 is dat in PvM geen raak-of-mis meer: elke hit doet trefkans maal de volle schade.</p>
+        <p>Ability damage volgt de formule van na de Combat Style Modernisation (2 maart 2026). Magic rekent met de laagste van wapentier en spreuktier, dus een T60-staf met Smoke Burst (62) telt als 60.</p>
+        <p>De balk is de wiki-balk voor één doelwit, met de gewone versies van abilities en alleen wat je level toelaat. Prayers (normale prayers binnen je Prayer-level), potions (binnen je Herblore-level, zelf te maken) en Curse, Vulnerability en Smoke Cloud kun je bij Buffs aan- en uitzetten. Ultimates als buff (Berserk, Sunshine telt alleen als schade), Ancient Curses, conjures, multi-combat en bleeds zitten er niet in.</p>
+        <p>Kills per uur: levenspunten gedeeld door je schade, plus overhead per kill, maal het deel van het uur dat je echt vecht. Dezelfde regel als op het muntenbord.</p>
+        <footer id="voet"></footer>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<script src="schade-data.js"></script>
+<script src="schade-items.js"></script>
+<script src="schade.js"></script>
+<script>
+{
+const D = window.SCHADE_DATA, S = window.SCHADE;
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nl = (v, d = 0) => Number(v).toLocaleString('nl-NL', {maximumFractionDigits: d, minimumFractionDigits: d});
+const ST = ['magic', 'melee', 'ranged', 'necro'];
+// Account: standaard de levels uit de data (redjohndeere); met een eigen naam de hiscores van die speler.
+const STANDAARD_LEVELS = {...D.levels};
+const OPGESLAGEN = S.leesProfiel();
+if (OPGESLAGEN && OPGESLAGEN.account && OPGESLAGEN.account.levels) Object.assign(D.levels, OPGESLAGEN.account.levels);
+const L = D.levels;
+const START = {
+  stijl: 'magic', monster: 'King Black Dragon', lp: 45000, over: 6, eff: 80,
+  stijlen: {
+    magic: {level: L.Magic, boost: 0, tier: 50, wapen: 'mh', tierOh: 50, spreuk: 'Smoke Burst', bonus: 0, accBonus: 0, hitBonus: 0, extraSchade: 0, uit: [], ijk: 1, gear: {mh: 'Mystic wand', oh: 'Anti-dragon shield', head: 'Mystic hat', torso: 'Mystic robe top', legs: 'Mystic robe bottom'}},
+    melee: {level: L.Strength, attack: L.Attack, boost: 0, tier: 60, wapen: '2h', tierOh: 60, type: 'slash', bonus: 0, accBonus: 0, hitBonus: 0, extraSchade: 0, uit: [], ijk: 1, gear: {}},
+    ranged: {level: L.Ranged, boost: 0, tier: 30, wapen: '2h', tierOh: 30, type: 'arrows', ammo: 30, bonus: 0, accBonus: 0, hitBonus: 0, extraSchade: 0, uit: [], ijk: 1, gear: {}},
+    necro: {level: L.Necromancy, boost: 0, tier: 50, wapen: 'dual', tierOh: 50, bonus: 0, accBonus: 0, hitBonus: 0, extraSchade: 0, uit: [], ijk: 1, gear: {mh: 'Death guard (tier 50)', oh: 'Skull lantern (tier 50)'}},
+  },
+};
+let P = S.leesProfiel();
+if (!P || !P.stijlen) P = structuredClone(START);
+for (const s of ST) P.stijlen[s] = {...START.stijlen[s], ...(P.stijlen[s] || {})};
+// Hoff vecht met Mystic wand + anti-dragon shield (12-09): oude standaard (Zamorak staff) eenmalig omzetten.
+P.buffs = Object.assign({gebed: true, drank: true, zwak: 'uit', rook: false, Prayer: D.levels.Prayer || 1, Herblore: D.levels.Herblore || 1}, P.buffs || {});
+const zetBuf = () => S.zetBuffs(P.buffs, {...D.levels, Prayer: P.buffs.Prayer, Herblore: P.buffs.Herblore});
+zetBuf();
+if ((P.gv || 0) < 2) { const g = P.stijlen.magic.gear || {}; if (g['2h'] === 'Zamorak staff' && !g.oh) { delete g['2h']; g.mh = 'Mystic wand'; g.oh = 'Anti-dragon shield'; P.stijlen.magic.gear = g; } P.gv = 2; }
+const sInst = () => ({overhead_per_kill_s: +P.over, efficientie: P.eff / 100, max_kills_per_uur: 400});
+
+// Eigen zoeklijst (een <datalist> toont niets in sommige viewers en apps)
+function zoeker(inp, drop, bron, kies) {
+  let rijen = [], sel = -1, getypt = false;
+  const toon = () => {
+    rijen = bron(getypt ? inp.value.trim().toLowerCase() : '');
+    sel = rijen.findIndex(r => !r.kop);
+    drop.innerHTML = rijen.length ? rijen.map((r, i) => r.kop ? `<li class="kop" role="presentation">${esc(r.kop)}</li>` : `<li role="option" data-i="${i}" aria-selected="${i === sel}">${r.ikoon ? icoon(r.ikoon) : ''}<em>${esc(r.label)}</em><span>${esc(r.sub || '')}</span></li>`).join('') : '<li class="kop" role="presentation">Niets gevonden</li>';
+    drop.hidden = false; inp.setAttribute('aria-expanded', 'true');
+  };
+  const sluit = () => { drop.hidden = true; inp.setAttribute('aria-expanded', 'false'); };
+  const markeer = () => drop.querySelectorAll('[role=option]').forEach(li => { const ja = +li.dataset.i === sel; li.setAttribute('aria-selected', ja); if (ja) li.scrollIntoView({block: 'nearest'}); });
+  inp.addEventListener('focus', () => { getypt = false; inp.select(); toon(); });
+  inp.addEventListener('input', () => { getypt = true; toon(); });
+  inp.addEventListener('keydown', e => {
+    if (drop.hidden && e.key === 'ArrowDown') { toon(); return; }
+    const stap = d => { let i = sel; do { i += d; } while (rijen[i] && rijen[i].kop); if (rijen[i]) { sel = i; markeer(); } };
+    if (e.key === 'ArrowDown') { e.preventDefault(); stap(1); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); stap(-1); }
+    else if (e.key === 'Enter') { e.preventDefault(); if (rijen[sel] && !rijen[sel].kop) { kies(rijen[sel]); sluit(); inp.blur(); } }
+    else if (e.key === 'Escape') sluit();
+  });
+  drop.addEventListener('mousedown', e => { const li = e.target.closest('[role=option]'); if (!li) return; e.preventDefault(); kies(rijen[+li.dataset.i]); sluit(); inp.blur(); });
+  inp.addEventListener('blur', () => setTimeout(sluit, 120));
+}
+const zoekRang = (lijst, q, naam, max = 60) => {
+  const begin = [], erin = [];
+  for (const x of lijst) { const n = naam(x).toLowerCase(); if (n.startsWith(q)) begin.push(x); else if (n.includes(q)) erin.push(x); if (begin.length >= max) break; }
+  return [...begin, ...erin].slice(0, max);
+};
+const monsterLabel = m => m[1] ? `${m[0]} (${m[1]})` : m[0];
+const monsterRij = m => ({label: monsterLabel(m), sub: `combat ${m[2]}, ${nl(m[3])} LP`, m});
+const BOSSES = ["King Black Dragon", "Giant mole", "Kalphite Queen", "Chaos Elemental", "Flesh-hatcher Mhekarnahz", "Dagannoth Rex", "Dagannoth Prime", "Dagannoth Supreme", "Ivar, King of Bones", "K'ril Tsutsaroth", "General Graardor", "Commander Zilyana", "Kree'arra", "Queen Black Dragon", "Corporeal Beast", "Barrows Brothers", "Gorvek and Vindicta", "Helwyr", "Gregorovic", "Araxxor", "Kalphite King", "Nex", "Telos"];
+const vindt = naam => D.monsters.find(m => m[0].toLowerCase() === naam.toLowerCase());
+const bossRijen = BOSSES.map(vindt).filter(Boolean);
+const SLAYER = ["Abyssal demon", "Aberrant spectre", "Greater demon", "Black demon", "Hellhound", "Gargoyle", "Nechryael", "Ankou", "Banshee", "Desert bandit", "Lesser demon", "Hill giant", "Moss giant", "Fire giant", "Blue dragon", "Black dragon", "Iron dragon", "Steel dragon", "Kalphite worker", "Kalphite soldier", "Cockatrice", "Turoth", "Kurask", "Jelly", "Bloodveld", "Crawling hand", "Cave horror", "Mutated jadinko male", "Vyrewatch", "Dagannoth"].map(vindt).filter(Boolean);
+zoeker(document.getElementById('zoek'), document.getElementById('zoekDrop'), q => q
+  ? zoekRang(D.monsters, q, m => m[0]).map(monsterRij)
+  : [{kop: 'Bosses'}, ...bossRijen.map(monsterRij), {kop: 'Slayer en gewone monsters'}, ...SLAYER.map(monsterRij), {kop: `Typ om te zoeken in alle ${nl(D.monsters.length)} monsters`}],
+  r => { P.monster = r.m[0]; P.lp = r.m[3]; teken(); });
+const huidigMonster = () => {
+  const r = D.monsters.find(m => m[0] === P.monster && m[3] === P.lp) || D.monsters.find(m => m[0] === P.monster) || D.monsters.find(m => m[0] === 'King Black Dragon');
+  return S.monsterObj(r);
+};
+const zoek = document.getElementById('zoek');
+const SNEL = ["Flesh-hatcher Mhekarnahz", "King Black Dragon", "Giant mole", "Kalphite Queen", "K'ril Tsutsaroth", "Abyssal demon", "Hellhound"].map(vindt).filter(Boolean);
+document.getElementById('snel').innerHTML = SNEL.map(m => `<button type="button" class="chip" data-n="${esc(m[0])}">${esc(m[0])}</button>`).join('');
+document.getElementById('snel').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const m = vindt(b.dataset.n); P.monster = m[0]; P.lp = m[3]; teken(); });
+
+const VELDEN = {
+  level: s => [s === 'melee' ? 'Strength' : S.STIJLEN[s].skill, 'number', 1, 120],
+  attack: () => ['Attack (accuracy)', 'number', 1, 120],
+  boost: () => ['Levelboost (potion)', 'number', 0, 30],
+  tier: () => ['Wapentier', 'number', 1, 100],
+  wapen: s => ['Wapen', 'select', s === 'necro' ? [['dual', 'Main hand + off-hand']] : [['2h', 'Tweehandig'], ['mh', 'Alleen main hand'], ['dual', 'Main hand + off-hand']]],
+  tierOh: () => ['Off-hand tier', 'number', 1, 100],
+  spreuk: () => ['Spreuk (bepaalt tier en element)', 'select', D.spreuken.map(x => [x[0], `${x[0]} (${x[1]}, ${x[2]})`])],
+  type: s => [s === 'melee' ? 'Aanvalstype' : 'Ammo-soort', 'select', s === 'melee' ? [['stab', 'Stab'], ['slash', 'Slash'], ['crush', 'Crush']] : [['arrows', 'Arrows'], ['bolts', 'Bolts'], ['thrown', 'Thrown']]],
+  ammo: () => ['Ammotier', 'number', 1, 100],
+  bonus: () => ['Extra bonus bovenop gear', 'number', 0, 500],
+  accBonus: () => ['Accuracy-bonus % (salve, slayer helm)', 'number', 0, 50],
+  hitBonus: () => ['Trefkans-bonus % (bane ammo, keris)', 'number', 0, 60],
+  extraSchade: () => ['Extra schade % (prayer, buffs)', 'number', 0, 100],
+};
+const PER_STIJL = {
+  magic: ['level', 'boost', 'tier', 'wapen', 'tierOh', 'spreuk', 'bonus', 'accBonus', 'hitBonus', 'extraSchade'],
+  melee: ['level', 'attack', 'boost', 'tier', 'wapen', 'tierOh', 'type', 'bonus', 'accBonus', 'hitBonus', 'extraSchade'],
+  ranged: ['level', 'boost', 'tier', 'wapen', 'tierOh', 'type', 'ammo', 'bonus', 'accBonus', 'hitBonus', 'extraSchade'],
+  necro: ['level', 'boost', 'tier', 'tierOh', 'bonus', 'accBonus', 'hitBonus', 'extraSchade'],
+};
+function velden() {
+  const s = P.stijl, p = P.stijlen[s];
+  document.getElementById('pkop').textContent = 'Jouw ' + S.STIJLEN[s].naam;
+  document.getElementById('velden').innerHTML = PER_STIJL[s].filter(k => k !== 'tierOh' || p.wapen === 'dual' || s === 'necro').map(k => {
+    const [lab, soort, a, b] = VELDEN[k](s);
+    const id = 'v-' + k;
+    const vast = wapenGear() && ['tier', 'wapen', 'tierOh', 'type', 'ammo'].includes(k) ? ' disabled title="Komt uit je uitrusting"' : '';
+    if (soort === 'select') return `<label for="${id}" class="${k === 'spreuk' ? 'vol' : ''}">${esc(lab)}<select id="${id}" data-k="${k}"${vast}>${a.map(([v, t]) => `<option value="${esc(v)}"${String(p[k]) === v ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`;
+    return `<label for="${id}">${esc(lab)}<input id="${id}" data-k="${k}" type="number" min="${a}" max="${b}" step="1" value="${esc(p[k])}"${vast}></label>`;
+  }).join('');
+}
+document.getElementById('velden').addEventListener('change', e => {
+  const k = e.target.dataset.k; if (!k) return;
+  const p = P.stijlen[P.stijl];
+  p[k] = e.target.tagName === 'SELECT' ? e.target.value : (+e.target.value || 0);
+  if (k === 'wapen') velden();
+  teken(false);
+});
+
+// ---- Uitrusting ----
+const I = window.SCHADE_ITEMS || [];
+const VAKKEN = [['', ''], ['head', 'Helm'], ['', ''], ['back', 'Cape'], ['neck', 'Amulet'], ['ammo', 'Ammo'], ['mh', 'Wapen'], ['torso', 'Body'], ['oh', 'Off-hand'], ['', ''], ['legs', 'Legs'], ['', ''], ['hands', 'Handen'], ['feet', 'Voeten'], ['ring', 'Ring']];
+const SLOTS_VAN = {mh: ['mh', '2h'], oh: ['oh', 'schild']};
+const KL = {magic: 'magic', melee: 'melee', ranged: 'ranged', necro: 'necromancy'};
+let open = null;
+const wapenGear = () => { const g = P.stijlen[P.stijl].gear || {}; return !!(g.mh || g['2h']); };
+const gearVan = vak => { const g = P.stijlen[P.stijl].gear || {}; return vak === 'mh' ? (g['2h'] || g.mh) : g[vak]; };
+// Itemplaatje van de wiki (laadt alleen waar de wiki bereikbaar is); anders blijft het vaksilhouet staan.
+// Itemiconen en bossplaatjes van de wiki, als spritesheets in iconen/ (research/scripts/haal_iconen.py).
+let IKON = null, LAIRS = {};
+fetch('iconen/lairs.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { LAIRS = j; teken(); } }).catch(() => {});
+fetch('iconen/index.json').then(r => r.ok ? r.json() : null).then(j => { if (j) { IKON = j; teken(); } }).catch(() => {});
+const icoon = naam => {
+  const v = IKON && IKON.items[naam]; if (!v) return '';
+  const c = IKON.cel, k = IKON.kolommen, x = (v[1] % k) * c, y = Math.floor(v[1] / k) * c;
+  return `<span class="spr" aria-hidden="true" style="background-image:url(iconen/sheet-${v[0]}.png);background-position:-${x}px -${y}px"></span>`;
+};
+const svg = d => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="${d}"/></svg>`;
+const SILH = {
+  head: svg('M6 20c0-7 4.5-12 10-12s10 5 10 12v3h-4v-3h-12v3H6z'),
+  back: svg('M10 5h12l3 22-5-3-4 4-4-4-5 3z'),
+  neck: svg('M8 5c0 9 3 14 8 15 5-1 8-6 8-15M16 20v3m-3 1a3 3 0 1 0 6 0 3 3 0 1 0-6 0'),
+  ammo: svg('M6 26 22 10m0 0 1-5 4 4-5 1M8 22l-3 1m6 2-1 3M10 26 6 22'),
+  mh: svg('M7 25 22 10l3-4 1 1-4 3L7 25zm0 0-2 2m4-6 3 3'),
+  torso: svg('M11 6h10l6 4-2 6-3-1v11H10V15l-3 1-2-6z'),
+  oh: svg('M16 5l9 3v7c0 6-4 10-9 12-5-2-9-6-9-12V8z'),
+  legs: svg('M10 5h12l1 22h-5l-2-14-2 14H9z'),
+  hands: svg('M10 27V14l-3-4 2-1 3 3V6h2v7V5h2v8V6h2v8l3-3 1 2-4 6v8z'),
+  feet: svg('M9 6h6v12l11 4v4H7v-4z'),
+  ring: svg('M16 12a7 7 0 1 0 0.01 0zm0 3a4 4 0 1 1-0.01 0zM13 6h6l-3 4z'),
+};
+function tekenGear(r) {
+  const s = P.stijl;
+  document.getElementById('gear').innerHTML = VAKKEN.map(([vak, lab]) => {
+    if (!vak) return '<span class="gat"></span>';
+    const naam = gearVan(vak), it = naam && S.item(naam);
+    const mis = it && (vak === 'mh' || vak === 'oh') && it[2] !== 'none' && it[2] !== KL[s] && it[1] !== 'schild';
+    const sub = it ? [it[3] ? 'T' + it[3] : '', it[2] !== 'none' ? it[2] : ''].filter(Boolean).join(' ') : lab;
+    const spr = it ? icoon(naam) : '';
+    const ico = `<span class="ico${spr ? ' vol' : ''}">${spr || SILH[vak] || ''}</span>`;
+    return `<button type="button" class="slot${it ? '' : ' leeg'}${mis ? ' mis' : ''}" data-vak="${vak}" aria-expanded="${open === vak}" title="${esc(it ? naam + ' (' + sub + ')' : lab + ': leeg')}">${ico}<b>${esc(it ? naam : lab)}</b><small>${esc(it ? sub : '')}</small></button>`;
+  }).join('');
+  const gi = r.p.gearInfo || {straf: [], let: []};
+  const delen = [];
+  if (r.p.gearBonus) delen.push(`+${nl(r.p.gearBonus, 1)} ${S.STIJLEN[s].naam}-bonus`);
+  if (r.p.accStraf) delen.push(`accuracy -${nl(r.p.accStraf)} door verkeerde armour: ${gi.straf.join(', ')}`);
+  if (r.p.salve) delen.push(`salve +${r.p.salve * 100}% accuracy tegen undead`);
+  delen.push(...gi.let);
+  document.getElementById('gsom').textContent = delen.length ? delen.join('. ') + '.' : 'Klik een vak om een item te plaatsen; wapens bepalen tier en type.';
+}
+document.getElementById('gear').addEventListener('click', e => {
+  const b = e.target.closest('.slot'); if (!b) return;
+  open = open === b.dataset.vak ? null : b.dataset.vak;
+  const k = document.getElementById('kies');
+  k.hidden = !open;
+  if (open) {
+    const inp = document.getElementById('kiesIn');
+    inp.value = gearVan(open) || '';
+    document.getElementById('kiesLab').firstChild.textContent = `Item voor ${b.querySelector('b').textContent === '' ? open : VAKKEN.find(v => v[0] === open)[1].toLowerCase()} `;
+    setTimeout(() => inp.focus(), 0);
+  }
+  teken();
+});
+function zetItem(naam) {
+  const p = P.stijlen[P.stijl]; p.gear = {...(p.gear || {})};
+  if (open === 'mh') { delete p.gear.mh; delete p.gear['2h']; }
+  else delete p.gear[open];
+  const it = naam && S.item(naam);
+  if (it) {
+    p.gear[it[1] === 'schild' ? 'oh' : it[1]] = it[0];
+    if (it[1] === '2h') delete p.gear.oh;
+    if (open === 'oh' && p.gear['2h']) delete p.gear['2h'];
+  }
+  teken();
+}
+const itemSub = i => [i[3] ? 'tier ' + i[3] : '', i[2] !== 'none' ? i[2] : '', i[1] === '2h' ? 'tweehandig' : '', i[1] === 'schild' ? 'schild' : '', i[5] || i[6] || i[7] || i[8] ? '+' + Math.max(i[5], i[6], i[7], i[8]) : ''].filter(Boolean).join(', ');
+zoeker(document.getElementById('kiesIn'), document.getElementById('kiesDrop'), q => {
+  if (!open) return [];
+  const slots = SLOTS_VAN[open] || [open], kl = KL[P.stijl];
+  const lijst = I.filter(i => slots.includes(i[1])).sort((a, b) => ((b[2] === kl) - (a[2] === kl)) || (b[3] - a[3]) || (Math.max(b[5], b[6], b[7], b[8]) - Math.max(a[5], a[6], a[7], a[8])));
+  const rij = i => ({label: i[0], sub: itemSub(i), i, ikoon: i[0]});
+  return q ? zoekRang(lijst, q, i => i[0]).map(rij) : [{kop: `Beste eerst voor ${S.STIJLEN[P.stijl].naam}; typ om te zoeken in ${nl(lijst.length)} items`}, ...lijst.slice(0, 60).map(rij)];
+}, r => zetItem(r.i[0]));
+document.getElementById('kiesLeeg').addEventListener('click', () => { zetItem(null); document.getElementById('kiesIn').value = ''; });
+document.getElementById('kiesDicht').addEventListener('click', () => { open = null; document.getElementById('kies').hidden = true; teken(); });
+
+function chips(r) {
+  const p = P.stijlen[P.stijl];
+  const alle = S.balk(P.stijl, {...p, uit: []});
+  document.getElementById('chips').innerHTML = alle.map(a => `<button type="button" class="chip" data-a="${esc(a[0])}" aria-pressed="${!p.uit.includes(a[0])}">${esc(a[0])}</button>`).join('');
+}
+document.getElementById('chips').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  const p = P.stijlen[P.stijl], n = b.dataset.a;
+  p.uit = p.uit.includes(n) ? p.uit.filter(x => x !== n) : [...p.uit, n];
+  teken();
+});
+
+// ---- Loadouts: opgeslagen in het profiel (localStorage), vergeleken tegen het gekozen monster ----
+function tekenLoadouts(m) {
+  const L = P.loadouts || [];
+  const el = document.getElementById('loLijst');
+  if (!L.length) { el.innerHTML = '<p class="sub" style="margin:8px 0 0">Nog geen loadouts. Zet je gear in de vakken, geef een naam en sla op; daarna zie je ze hier naast elkaar tegen dit monster.</p>'; return; }
+  const rijen = L.map((l, i) => {
+    const q = S.bereken(l.stijl, l.inst, m), ik = S.inkomend(l.inst, m, {bescherming: P.bescherm !== false});
+    const perKill = q.dps && ik ? ik.dps * m.lp / q.dps : null;
+    return {l, i, q, ik, perKill};
+  });
+  const best = Math.max(...rijen.map(r => r.q.dps));
+  el.innerHTML = `<div class="scroll"><table class="lotab"><thead><tr><th>Loadout</th><th class="r">Schade/s</th><th class="r">Trefkans</th><th class="r">Op jou/kill</th><th></th></tr></thead><tbody>${rijen.map(r => `<tr class="${r.q.dps === best && best > 0 ? 'best' : ''}">
+    <td><span class="lnaam"><span class="dot" style="background:var(--${r.l.stijl})"></span>${esc(r.l.naam)}</span></td>
+    <td class="r d">${nl(r.q.dps)}</td><td class="r">${nl(r.q.hk.h * 100)}%</td><td class="r">${r.perKill != null ? nl(r.perKill) : '-'}</td>
+    <td class="r"><button type="button" data-laad="${r.i}" title="Deze loadout gebruiken">Laden</button> <button type="button" data-over="${r.i}" title="Overschrijf met je huidige gear">Overschrijf</button> <button type="button" data-deel="${r.i}" title="Link om deze loadout te delen">Deel</button> <button type="button" data-weg="${r.i}" aria-label="Verwijder ${esc(r.l.naam)}">×</button></td></tr>`).join('')}</tbody></table></div>`;
+}
+// ---- Voorstel: beste gear binnen je levels (tier <= level is de draageis in RS3), slot voor slot op schade ----
+const NIET_MEE = /\((Dominion Tower|Dungeoneering|Deathmatch|Crucible|historical|broken|class \d|Stealing Creation|Castle Wars|uncharged)\)|^(Corrupt|C\. )|\b(PvP|Bandos godsword \(e\))\b/i;
+const STIJL_LEVEL = {magic: 'Magic', melee: 'Attack', ranged: 'Ranged', necro: 'Necromancy'};
+function magDragen(it, st, o = {}) {
+  const marge = o.marge || 0, Lv = Object.fromEntries(Object.entries(D.levels).map(([k, v]) => [k, v + marge])), def = Lv.Defence || 1, kl = it[2], t = it[3];
+  if (NIET_MEE.test(it[0])) return false;
+  const bron = it[10] || '';
+  const haal = o.haal != null ? o.haal : document.getElementById('loHaal').checked;
+  if ((bron === 'x' && !o.marge) || (haal ? !['k', 'm'].includes(bron) : false)) return false;
+  if (['mh', 'oh', '2h'].includes(it[1])) return kl === KL[st] && t <= (Lv[STIJL_LEVEL[st]] || 1);
+  if (it[1] === 'ammo') return st === 'ranged' && kl === 'ranged' && t <= (Lv.Ranged || 1);
+  if (['head', 'torso', 'legs', 'hands', 'feet', 'schild'].includes(it[1])) {
+    if (kl === 'hybrid' || kl === 'none') return t <= def;
+    return kl === KL[st] && t <= Math.min(def, Lv[STIJL_LEVEL[st]] || 1);
+  }
+  return t <= def || t === 0; // cape, amulet, ring
+}
+function voorstel(st, m) {
+  const basis = structuredClone(P.stijlen[st]); basis.gear = {};
+  const kand = vak => I.filter(i => (SLOTS_VAN[vak] || [vak]).includes(i[1]) && magDragen(i, st));
+  const score = g => { const q = S.bereken(st, {...basis, gear: g}, m); return q.dps; };
+  const bonus = i => (i[[0, 0, 0, 0, 0, 5, 6, 7, 8][{melee: 5, ranged: 6, magic: 7, necro: 8}[st]]] || 0);
+  const kort = (lijst, n) => lijst.sort((a, b) => (b[3] - a[3]) || (bonus(b) - bonus(a)) || (b[9] - a[9])).slice(0, n);
+  let g = {};
+  // Wapens: beste tweehander tegen beste main-hand met (of zonder) off-hand.
+  const h2 = kort(kand('mh').filter(i => i[1] === '2h'), 15), mh = kort(kand('mh').filter(i => i[1] === 'mh'), 15);
+  let best = {dps: 0, g: {}};
+  for (const w of h2) { const t = {'2h': w[0]}; const d = score(t); if (d > best.dps) best = {dps: d, g: t}; }
+  for (const w of mh) {
+    let t = {mh: w[0]}, d = score(t); if (d > best.dps) best = {dps: d, g: t};
+    for (const o of kort(kand('oh'), 12)) { const t2 = {mh: w[0], oh: o[0]}; const d2 = score(t2); if (d2 > best.dps) best = {dps: d2, g: t2}; }
+  }
+  g = best.g;
+  for (const vak of (st === 'ranged' ? ['ammo'] : []).concat(['head', 'torso', 'legs', 'hands', 'feet', 'back', 'neck', 'ring'])) {
+    let top = best.dps, keuze = null;
+    for (const i of kort(kand(vak), 25)) { const d = score({...g, [vak]: i[0]}); if (d > top + 0.01 || (keuze === null && d >= top && i[9] > 0)) { top = Math.max(top, d); keuze = i[0]; } }
+    if (keuze) { g[vak] = keuze; best.dps = top; }
+  }
+  return {g, dps: best.dps};
+}
+document.getElementById('loVoorstel').addEventListener('click', () => {
+  const m = huidigMonster(), st = P.stijl, b = document.getElementById('loVoorstel');
+  b.disabled = true; b.textContent = 'Bezig met rekenen…';
+  setTimeout(() => {
+    const v = voorstel(st, m);
+    const inst = {...structuredClone(P.stijlen[st]), gear: v.g}, naam = `Voorstel ${S.STIJLEN[st].naam}`;
+    P.loadouts = P.loadouts || [];
+    const i = P.loadouts.findIndex(l => l.naam === naam), nieuw = {naam, stijl: st, inst};
+    if (i >= 0) P.loadouts[i] = nieuw; else P.loadouts.push(nieuw);
+    const t = document.getElementById('loVtxt'); t.hidden = false;
+    const haal = document.getElementById('loHaal').checked;
+    t.innerHTML = `<b>${esc(naam)}</b> tegen ${esc(m.naam)}, ${nl(v.dps)} schade/s${haal ? ', alleen wat je kunt kopen of zelf maken' : ', inclusief drops'}:` +
+      `<ul class="vlijst">${Object.values(v.g).map(n => { const it = S.item(n); return `<li>${icoon(n)}<span><b>${esc(n)}</b><small>${esc((it && it[11]) || 'bron onbekend: zie de wiki')}</small></span></li>`; }).join('')}</ul>` +
+      `Level-eisen: tier tot je level (Defence ${D.levels.Defence}, ${STIJL_LEVEL[st]} ${D.levels[STIJL_LEVEL[st]]}). Quest-eisen en wat je al hebt check je zelf. Klik Laden om hem te dragen.`;
+    b.disabled = false; b.textContent = 'Stel de beste loadout voor (binnen je levels)';
+    teken();
+  }, 30);
+});
+document.getElementById('loZet').addEventListener('click', () => {
+  const inp = document.getElementById('loNaam');
+  const naam = inp.value.trim() || `${S.STIJLEN[P.stijl].naam} ${(P.loadouts || []).length + 1}`;
+  P.loadouts = P.loadouts || [];
+  const nieuw = {naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])}, i = P.loadouts.findIndex(l => l.naam === naam);
+  if (i >= 0) P.loadouts[i] = nieuw; else P.loadouts.push(nieuw);
+  inp.value = ''; teken();
+});
+document.getElementById('loNaam').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('loZet').click(); } });
+document.getElementById('loLijst').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.laad != null) { const l = P.loadouts[+b.dataset.laad]; P.stijl = l.stijl; P.stijlen[l.stijl] = structuredClone(l.inst); open = null; document.getElementById('kies').hidden = true; }
+  if (b.dataset.deel != null) { deel(+b.dataset.deel); return; }
+  if (b.dataset.weg != null) P.loadouts.splice(+b.dataset.weg, 1);
+  if (b.dataset.over != null) { const l = P.loadouts[+b.dataset.over]; P.loadouts[+b.dataset.over] = {naam: l.naam, stijl: P.stijl, inst: structuredClone(P.stijlen[P.stijl])}; b.closest('tr').dataset.flits = '1'; }
+  teken();
+});
+
+function knoppen() {
+  const el = document.getElementById('stijl');
+  el.innerHTML = ST.map(s => `<button type="button" data-s="${s}" aria-pressed="${P.stijl === s}">${S.STIJLEN[s].naam}</button>`).join('');
+}
+const kies = s => { P.stijl = s; open = null; document.getElementById('kies').hidden = true; teken(); };
+document.getElementById('bescherm').addEventListener('change', e => { P.bescherm = e.target.checked; teken(); });
+document.getElementById('stijl').addEventListener('click', e => { const b = e.target.closest('button'); if (b) kies(b.dataset.s); });
+document.getElementById('cmp').addEventListener('click', e => { const b = e.target.closest('.row'); if (b) kies(b.dataset.s); });
+
+
+// ---- Upgradepad: welk ene item levert nu het meest op, en wat vraagt het ----
+const BRON_KORT = {k: 'te koop', m: 'zelf te maken', x: 'te maken met hogere levels', d: 'drop'};
+function eisVan(it, st) {
+  const Lv = D.levels, t = it[3], kl = it[2], tekort = [];
+  if (['mh', 'oh', '2h', 'ammo'].includes(it[1])) { const sk = it[1] === 'ammo' ? 'Ranged' : STIJL_LEVEL[st]; if (t > Lv[sk]) tekort.push(`${sk} ${t}`); }
+  else if (t > 0) { if (t > Lv.Defence) tekort.push(`Defence ${t}`); if (kl === KL[st] && ['head', 'torso', 'legs', 'hands', 'feet', 'schild'].includes(it[1]) && t > Lv[STIJL_LEVEL[st]]) tekort.push(`${STIJL_LEVEL[st]} ${t}`); }
+  for (const [, sk, n] of (it[11] || '').matchAll(/\b([A-Z][a-z]+) (\d+)\b/g)) if (Lv[sk] != null && +n > Lv[sk]) tekort.push(`${sk} ${n}`);
+  return [...new Set(tekort)];
+}
+function upgrades(st, m) {
+  const p = P.stijlen[st], g0 = {...(p.gear || {})}, basis = S.bereken(st, p, m).dps;
+  if (!basis) return {basis, rijen: []};
+  const bonus = i => (i[{melee: 5, ranged: 6, magic: 7, necro: 8}[st]] || 0);
+  const rijen = [];
+  for (const vak of ['mh', 'oh', 'head', 'torso', 'legs', 'hands', 'feet', 'back', 'neck', 'ring'].concat(st === 'ranged' ? ['ammo'] : [])) {
+    const kand = I.filter(i => (SLOTS_VAN[vak] || [vak]).includes(i[1]) && magDragen(i, st, {marge: 15, haal: false}) && i[10])
+      .sort((a, b) => (b[3] - a[3]) || (bonus(b) - bonus(a)) || (b[9] - a[9])).slice(0, 30);
+    const perVak = [];
+    for (const i of kand) {
+      const g = {...g0};
+      if (i[1] === '2h') { delete g.mh; delete g.oh; g['2h'] = i[0]; }
+      else { if (vak === 'mh' || vak === 'oh') delete g['2h']; g[vak] = i[0]; }
+      if (Object.values(g0).includes(i[0])) continue;
+      const d = S.bereken(st, {...p, gear: g}, m).dps;
+      if (d > basis * 1.01) perVak.push({i, d, vak});
+    }
+    perVak.sort((a, b) => b.d - a.d);
+    const nu = perVak.find(x => !eisVan(x.i, st).length), later = perVak.find(x => eisVan(x.i, st).length);
+    for (const x of [nu, later]) if (x) rijen.push({...x, eis: eisVan(x.i, st)});
+  }
+  rijen.sort((a, b) => b.d - a.d);
+  return {basis, rijen: rijen.slice(0, 12)};
+}
+function tekenUpgrades() {
+  const el = document.getElementById('upLijst'), m = huidigMonster(), st = P.stijl;
+  const u = upgrades(st, m);
+  if (!u.rijen.length) { el.innerHTML = '<p class="sub">Geen enkel item levert hier meer dan 1% extra schade op.</p>'; return; }
+  el.innerHTML = `<p class="sub">Eén item tegelijk wisselen, met de rest van je gear zoals hij nu is (${nl(u.basis)} schade/s tegen ${esc(m.naam)}). Per vak het beste wat je nu kunt dragen en het beste met hogere levels (tot 15 erbij).</p>
+  <div class="scroll"><table class="lotab"><thead><tr><th>Item</th><th class="r">Erbij</th><th>Wat je nog mist</th><th>Hoe kom je eraan</th></tr></thead><tbody>${u.rijen.map(r => `<tr>
+    <td><span class="lnaam">${icoon(r.i[0])}<span><b>${esc(r.i[0])}</b><br><small class="sub">${esc(r.i[1] === '2h' ? 'tweehandig' : (VAKKEN.find(v => v[0] === r.vak) || ['', r.vak])[1].toLowerCase())}, tier ${r.i[3]}</small></span></span></td>
+    <td class="r d">+${nl(r.d - u.basis)}<br><small class="sub">+${nl((r.d / u.basis - 1) * 100)}%</small></td>
+    <td>${r.eis.length ? esc(r.eis.join(', ')) : '<span style="color:var(--lp-hi)">levels ok</span>'}</td>
+    <td class="sub">${esc(r.i[11] || BRON_KORT[r.i[10]] || 'onbekend')}</td></tr>`).join('')}</tbody></table></div>`;
+}
+document.getElementById('upGo').addEventListener('click', () => { const b = document.getElementById('upGo'); b.disabled = true; setTimeout(() => { tekenUpgrades(); b.disabled = false; }, 20); });
+
+// ---- Levelgrafiek: schade per stijl als je levels omhoog gaan (gear en buffs blijven gelijk) ----
+function tekenLevels() {
+  const m = huidigMonster(), N = 20, W = 660, H = 270, L = 46, R = 140, T = 14, B = 44;
+  const reeks = ST.map(st => {
+    const p = P.stijlen[st];
+    return {st, pts: Array.from({length: N + 1}, (_, k) => {
+      const q = {...p, level: Math.min(120, p.level + k)}; if (st === 'melee') q.attack = Math.min(120, (p.attack || p.level) + k);
+      return S.bereken(st, q, m).dps;
+    }).map((v, k, a) => Math.max(v, ...a.slice(0, k)))}; // een nieuwe ability mag je ook laten liggen: nooit lager dan ervoor
+  });
+  const max = Math.max(1, ...reeks.flatMap(r => r.pts));
+  const x = k => L + k / N * (W - L - R), y = v => T + (1 - v / max) * (H - T - B);
+  const stap = Math.pow(10, Math.floor(Math.log10(max))) * (max / Math.pow(10, Math.floor(Math.log10(max))) > 5 ? 2 : 1) / (max / Math.pow(10, Math.floor(Math.log10(max))) > 5 ? 1 : 2);
+  const lijnen = [];
+  for (let v = 0; v <= max; v += stap) lijnen.push(`<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)" stroke-width="1"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" fill="var(--mute)" font-size="11">${nl(v)}</text>`);
+  for (let k = 0; k <= N; k += 5) lijnen.push(`<text x="${x(k)}" y="${H - 24}" text-anchor="middle" fill="var(--mute)" font-size="11">+${k}</text>`);
+  const pad = reeks.map(r => `<polyline fill="none" stroke="var(--${r.st})" stroke-width="${r.st === P.stijl ? 3 : 1.6}" stroke-linejoin="round" points="${r.pts.map((v, k) => `${x(k).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}"/>`);
+  const eind = reeks.map(r => ({r, v: r.pts[N]})).sort((a, b) => b.v - a.v);
+  let vorig = -99; const labels = eind.map(({r, v}) => { let yy = Math.max(y(v) + 4, vorig + 13); vorig = yy; return `<text x="${W - R + 6}" y="${yy}" fill="var(--${r.st})" font-size="12" font-weight="600">${esc(S.STIJLEN[r.st].naam)} ${nl(v)}</text>`; });
+  document.getElementById('lvSvg').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Schade per seconde per stijl bij 0 tot 20 levels erbij">${lijnen.join('')}${pad.join('')}${labels.join('')}<text x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle" fill="var(--mute)" font-size="11">levels erbij (Melee: Attack en Strength samen)</text></svg>`;
+  const cur = reeks.find(r => r.st === P.stijl), lp = m.lp;
+  document.getElementById('lvTab').innerHTML = `<table class="lotab"><thead><tr><th>${esc(S.STIJLEN[P.stijl].naam)}</th>${[0, 5, 10, 20].map(k => `<th class="r">+${k}</th>`).join('')}</tr></thead><tbody>
+    <tr><td>Schade/s</td>${[0, 5, 10, 20].map(k => `<td class="r">${nl(cur.pts[k])}</td>`).join('')}</tr>
+    <tr><td>Kills/u</td>${[0, 5, 10, 20].map(k => { const v = S.killsPerUur(cur.pts[k], lp, sInst()); return `<td class="r">${nl(v, v < 10 ? 1 : 0)}</td>`; }).join('')}</tr></tbody></table>
+    <p class="sub" style="margin-top:8px">Met dezelfde gear en buffs; nieuwe abilities en de hogere potionboost tellen mee. Een hoger level laat je ook betere gear dragen: zie Upgrades.</p>`;
+}
+
+// ---- Gear importeren: uit de game (plugin "Ons Pap sync" via de tracker-app) of een geplakte lijst ----
+let ITEM_LC = null;
+function vindItem(naam) {
+  if (!ITEM_LC) ITEM_LC = new Map(I.map(i => [i[0].toLowerCase(), i]));
+  const n = String(naam).replace(/ /g, ' ').trim().toLowerCase();
+  if (!n) return null;
+  for (const v of [n, n.replace(/ \((charged|uncharged|o|or|i|e|t\d+|\d+)\)$/, ''), n.replace(/ \+\d+$/, '')]) if (ITEM_LC.has(v)) return ITEM_LC.get(v);
+  return null;
+}
+const STIJL_VAN_KL = {magic: 'magic', melee: 'melee', ranged: 'ranged', necromancy: 'necro'};
+function zetGearVanNamen(namen, bron) {
+  const g = {}, mis = [];
+  let st = P.stijl;
+  for (const naam of namen) {
+    const it = vindItem(naam);
+    if (!it) { mis.push(naam); continue; }
+    const vak = it[1] === 'schild' ? 'oh' : it[1];
+    if (vak === '2h') { delete g.mh; delete g.oh; }
+    if ((vak === 'mh' || vak === 'oh') && g['2h']) delete g['2h'];
+    g[vak] = it[0];
+    if (['mh', '2h'].includes(it[1]) && STIJL_VAN_KL[it[2]]) st = STIJL_VAN_KL[it[2]];
+  }
+  const t = document.getElementById('impTxt'); t.hidden = false;
+  if (!Object.keys(g).length) { t.textContent = `Geen enkel item herkend${mis.length ? ': ' + mis.join(', ') : ''}.`; return; }
+  P.stijl = st; P.stijlen[st].gear = g; open = null; document.getElementById('kies').hidden = true;
+  t.textContent = `${bron}: ${Object.keys(g).length} items in je ${S.STIJLEN[st].naam}-gear gezet.` + (mis.length ? ` Niet herkend (geen combatbonus of andere naam): ${mis.join(', ')}.` : '');
+  teken();
+}
+document.getElementById('plakOpen').addEventListener('click', () => { const v = document.getElementById('plakVak'); v.hidden = !v.hidden; if (!v.hidden) document.getElementById('plakTxt').focus(); });
+document.getElementById('plakZet').addEventListener('click', () => zetGearVanNamen(document.getElementById('plakTxt').value.split(/\n|,|;/), 'Geplakt'));
+document.getElementById('gameGear').addEventListener('click', async () => {
+  const t = document.getElementById('impTxt'); t.hidden = false; t.textContent = 'Gear ophalen…';
+  try {
+    const r = await fetch('/api/plugin/latest', {cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status === 404 ? 'nog niets van de plugin ontvangen' : 'status ' + r.status);
+    const j = await r.json();
+    if (!Array.isArray(j.gear) || !j.gear.length) { t.textContent = 'De plugin heeft nog geen gear gestuurd. Log in met de plugin aan en wacht een paar seconden.'; return; }
+    zetGearVanNamen(j.gear.map(x => x.name), `Uit de game (${new Date(j.gearAt || j.receivedAt).toLocaleTimeString('nl-NL', {hour: '2-digit', minute: '2-digit'})})`);
+  } catch (e) {
+    t.textContent = `Gear uit de game werkt alleen in de tracker-app op je eigen computer (npm run dev) met de plugin "Ons Pap sync" aan (${e.message || e}). Hier kun je de lijst plakken.`;
+  }
+});
+
+function tekenBuffs(r) {
+  const B = P.buffs, st = P.stijl, b = r.buf || {namen: []}, lv = {...D.levels, Prayer: B.Prayer, Herblore: B.Herblore};
+  const gebed = S.buffsVoor(st, r.p, {...B, gebed: true, drank: false, zwak: 'uit', rook: false}, lv).namen.join(' + ') || 'geen binnen Prayer ' + B.Prayer;
+  const dr = S.buffsVoor(st, r.p, {...B, gebed: false, drank: true, zwak: 'uit', rook: false}, lv);
+  const drank = dr.namen.length ? `${dr.namen.join(' + ')} (+${dr.boost})` : 'geen binnen Herblore ' + B.Herblore;
+  document.getElementById('buffs').innerHTML =
+    `<button type="button" class="chip" data-b="gebed" aria-pressed="${!!B.gebed}">Prayer: ${esc(gebed)}</button>` +
+    `<button type="button" class="chip" data-b="drank" aria-pressed="${!!B.drank}">Potion: ${esc(drank)}</button>` +
+    `<select id="bZwak" aria-label="Debuff op het doelwit"><option value="uit"${B.zwak === 'uit' ? ' selected' : ''}>Geen debuff</option><option value="curse"${B.zwak === 'curse' ? ' selected' : ''}>Curse (+5%)</option><option value="vuln"${B.zwak === 'vuln' ? ' selected' : ''}>Vulnerability (+10%)</option></select>` +
+    `<button type="button" class="chip" data-b="rook" aria-pressed="${!!B.rook}">Smoke Cloud${D.levels.Magic < 74 ? ' (Magic 74)' : ''}</button>`;
+  const t = [];
+  if (b.dmgPct || b.vuln) t.push(`schade x ${nl((1 + b.dmgPct / 100) * (1 + b.vuln / 100), 2)}`);
+  if (r.p.boostAcc) t.push(`+${r.p.boostAcc} levels voor accuracy`);
+  if (r.p.boost) t.push(`+${r.p.boost} levels voor schade`);
+  if (b.kritExtra) t.push(`+${nl(b.kritExtra * 100)}% critschade`);
+  document.getElementById('bufTxt').textContent = (t.length ? 'Zit in je schade: ' + t.join(', ') + '. ' : 'Geen buffs aan. ') +
+    (B.zwak !== 'uit' ? 'Curse en Vulnerability cast je vanuit het standaard spellbook; sommige bosses zijn er immuun voor. ' : '') +
+    (B.rook ? 'Smoke Cloud vraagt Magic 74 en City of Senntisten. ' : '');
+}
+document.getElementById('buffs').addEventListener('click', e => { const b = e.target.closest('[data-b]'); if (!b) return; P.buffs[b.dataset.b] = !P.buffs[b.dataset.b]; zetBuf(); teken(); });
+document.getElementById('buffs').addEventListener('change', e => { if (e.target.id === 'bZwak') { P.buffs.zwak = e.target.value; zetBuf(); teken(); } });
+for (const [id, k] of [['bPray', 'Prayer'], ['bHerb', 'Herblore']]) {
+  const el = document.getElementById(id); el.value = P.buffs[k];
+  el.addEventListener('change', () => { P.buffs[k] = Math.max(1, Math.min(120, +el.value || 1)); zetBuf(); teken(); });
+}
+
+// ---- Gedeelde namen: lairs en bosskaarten gebruiken soms een andere naam dan de monsterlijst ----
+const NAAM_ALIAS = {'Gorvek and Vindicta': 'Vindicta'};
+const lairVan = n => LAIRS[n] || LAIRS[NAAM_ALIAS[n]];
+// Vaste toevalsreeks per monster, zodat de killtijd niet bij elke klik verspringt.
+const zaad = n => { let a = 0; for (const c of String(n)) a = (a * 31 + c.charCodeAt(0)) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; };
+const tijdTxt = sec => sec >= 90 ? `${nl(Math.floor(sec / 60))}:${String(Math.round(sec % 60)).padStart(2, '0')} min` : `${nl(sec)} s`;
+const besteEten = () => S.ETEN.filter(e => e[1] <= (D.levels.Cooking || 1)).pop() || S.ETEN[0];
+
+// ---- 5. Klaar voor deze boss? ----
+const STIJL_SKILLS = ['Necromancy', 'Magic', 'Ranged', 'Attack', 'Strength'];
+function tekenKlaar(m, r, kv, ik) {
+  const rows = [], s = P.stijl, Lv = D.levels;
+  const zet = (st, tekst, uitleg = '') => rows.push({st, tekst, uitleg});
+  const h = r.hk.h * 100;
+  zet(h >= 60 ? 'ok' : h >= 30 ? 'vraag' : 'nee', `Trefkans ${nl(h)}%`, h >= 60 ? '' : 'Hoger wapentier, accuracy-potion of de zwakte van het monster helpt.');
+  if (kv) zet(kv.p50 <= 180 ? 'ok' : kv.p50 <= 480 ? 'vraag' : 'nee', `Kill duurt meestal ${tijdTxt(kv.p50)}`, kv.p50 > 180 ? 'Lange kills kosten veel eten en prayer; zie Upgrades.' : '');
+  if (ik) {
+    const e = besteEten(), per = r.dps ? ik.dps * m.lp / r.dps : Infinity, st = Math.ceil(per / e[2]);
+    zet(st <= 12 ? 'ok' : st <= 24 ? 'vraag' : 'nee', isFinite(st) ? `${nl(st)} ${e[0].toLowerCase()} per kill` : 'Eten per kill onbekend', st > 24 ? 'Past niet in één inventaris: betere armour, Protect-prayer of sneller doden.' : `Beste eten binnen Cooking ${Lv.Cooking}.`);
+    const pr = S.PROTECT[ik.stijl], dr = pr && (D.gebedDrain || {})[pr];
+    if (dr) zet(Lv.Prayer >= dr[1] ? 'ok' : 'nee', `${pr} (Prayer ${dr[1]})`, Lv.Prayer >= dr[1] ? '' : `Je hebt Prayer ${Lv.Prayer}.`);
+  }
+  if (/dragon/i.test(m.naam)) { const heeft = /anti-dragon|dragonfire/i.test(Object.values(P.stijlen[s].gear || {}).join(' ')); zet(heeft ? 'ok' : 'nee', 'Bescherming tegen dragonfire', heeft ? '' : 'Anti-dragon shield of antifire meenemen.'); }
+  const gids = (D.bossGids || {})[m.naam];
+  if (gids) {
+    for (const [sk, lv] of Object.entries((gids.klaar || {}).skills || {})) {
+      const eigen = STIJL_SKILLS.includes(sk) ? (s === 'melee' ? Lv.Attack : Lv[STIJL_LEVEL[s]]) : Lv[sk];
+      const naam = STIJL_SKILLS.includes(sk) ? `${S.STIJLEN[s].naam} ${lv} (advies)` : `${sk} ${lv}`;
+      zet((eigen || 0) >= lv ? 'ok' : 'nee', naam, (eigen || 0) >= lv ? '' : `Je hebt ${eigen || 1}.`);
+    }
+    for (const q of (gids.klaar || {}).quests || []) zet('vraag', `Quest ${q}`, 'Kan de calculator niet zien; vink af in de tracker.');
+    for (const u of (gids.klaar || {}).unlocks || []) zet('vraag', u.label || u, u.how || '');
+  }
+  const nee = rows.filter(x => x.st === 'nee').length, vraag = rows.filter(x => x.st === 'vraag').length;
+  const oordeel = nee ? ['nee', `Nog niet: ${nee} punt${nee > 1 ? 'en' : ''} te gaan`] : vraag ? ['vraag', 'Bijna: check de vraagtekens'] : ['ok', 'Klaar om te gaan'];
+  const ic = {ok: '✓', nee: '✗', vraag: '?'};
+  document.getElementById('klKop').textContent = `Klaar voor ${m.naam}?`;
+  document.getElementById('klLijst').innerHTML = `<p class="oordeel ${oordeel[0]}" style="color:var(${oordeel[0] === 'ok' ? '--lp-hi' : oordeel[0] === 'nee' ? '--melee' : '--gold'})">${esc(oordeel[1])}</p>
+    <p class="sub">Met je ${esc(S.STIJLEN[s].naam)}-gear, buffs en levels zoals ze nu staan.</p>
+    <ul class="klst">${rows.map(x => `<li class="${x.st}"><i aria-label="${x.st === 'ok' ? 'in orde' : x.st === 'nee' ? 'ontbreekt' : 'zelf checken'}">${ic[x.st]}</i><span><b>${esc(x.tekst)}</b>${x.uitleg ? `<br><small class="sub">${esc(x.uitleg)}</small>` : ''}</span></li>`).join('')}</ul>` +
+    (gids ? `<details class="uitleg"><summary>Bosskaart: eisen en mechanics (${esc(gids.plek || '')}, gecheckt ${esc(gids.gecheckt || '')})</summary><p class="sub">${esc(gids.kort || '')}</p><ul class="sub">${gids.eisen.map(e => `<li>${esc(e)}</li>`).join('')}</ul><h3 style="margin-top:10px">Mechanics</h3><ul class="sub">${gids.mechanics.map(e => `<li>${esc(e)}</li>`).join('')}</ul></details>` : '<p class="sub">Voor dit monster is er nog geen bosskaart met quest- en unlock-eisen; die check je op de wiki.</p>');
+}
+
+// ---- 3. Rotatie-advies ----
+function tekenRotatie(m, r) {
+  const s = P.stijl, p = P.stijlen[s], delen = [];
+  delen.push(`<h3>Openingsrotatie</h3><p class="sub">Wat Revolution met jouw balk doet vanaf 0 adrenaline (beurten van 1,8 s). Goud = ultimate, gekleurd = threshold.</p>
+    <ol class="rot">${r.rev.reeks.slice(0, 14).map(x => `<li class="${esc(x.soort)}">${esc(x.naam)} <small>${nl(x.pct)}%, adr ${x.adr}</small></li>`).join('')}</ol>`);
+  const uit = [];
+  for (const a of r.rev.balk) {
+    const q = S.bereken(s, {...p, uit: [...(p.uit || []), a[0]]}, m);
+    if (q.dps > r.dps * 1.005) uit.push([a[0], q.dps / r.dps - 1]);
+  }
+  uit.sort((a, b) => b[1] - a[1]);
+  delen.push(`<h3 style="margin-top:16px">Abilities uitzetten</h3>` + (uit.length
+    ? `<p class="sub">Deze abilities houden betere abilities op. Zet ze uit op je balk (of klik ze weg bij Levels en balk):</p><ul class="sub">${uit.map(([n, w]) => `<li><b>${esc(n)}</b>: +${nl(w * 100, 1)}% schade zonder</li>`).join('')}</ul>`
+    : '<p class="sub">Elke ability op je balk helpt; niets uitzetten.</p>'));
+  if (s === 'magic') {
+    const lijst = D.spreuken.filter(x => x[1] <= p.level).map(x => ({x, d: S.bereken(s, {...p, spreuk: x[0]}, m).dps})).sort((a, b) => (b.d - a.d) || ((b.x[0] === p.spreuk) - (a.x[0] === p.spreuk)) || (b.x[1] - a.x[1])).slice(0, 4);
+    delen.push(`<h3 style="margin-top:16px">Beste spreuk hier</h3><table class="lotab"><thead><tr><th>Spreuk</th><th class="r">Schade/s</th><th>Runes per cast</th></tr></thead><tbody>${lijst.map(({x, d}) => `<tr><td><b>${esc(x[0])}</b>${x[0] === p.spreuk ? ' <small class="sub">(nu)</small>' : ''}<br><small class="sub">${esc(x[3] === 'ancient' ? 'Ancient (Desert Treasure)' : 'standaard')}, ${esc(x[2])}</small></td><td class="r d">${nl(d)}</td><td class="sub">${esc((x[4] || []).map(([n, q]) => q + ' ' + n.replace(' rune', '')).join(', '))}</td></tr>`).join('')}</tbody></table><p class="sub" style="margin-top:6px">Spreuktier boven je wapentier levert niets op; de zwakte van het monster wel.</p>`);
+  }
+  const gids = (D.bossGids || {})[m.naam];
+  if (gids && gids.mechanics.length) delen.push(`<h3 style="margin-top:16px">Waar je op let</h3><ul class="sub">${gids.mechanics.map(e => `<li>${esc(e)}</li>`).join('')}</ul>`);
+  delen.push('<p class="sub" style="margin-top:10px">Het model kent geen bleeds die langer duren dan de kill, geen ultimates als buff en geen multi-target. De volgorde is dus een startpunt, geen perfecte rotatie.</p>');
+  document.getElementById('roInh').innerHTML = delen.join('');
+}
+
+// ---- 1 en 6. Killtijd als spreiding en supplies per trip ----
+P.trip = Object.assign({kills: 10, eten: ''}, P.trip || {});
+function tekenTrip(m, r, kv, ik) {
+  const el = document.getElementById('ktInh');
+  if (!kv) { el.innerHTML = '<p class="sub">Je doet hier geen schade.</p>'; document.getElementById('trInh').innerHTML = ''; return; }
+  // Bakjes van een veelvoud van 1,8 s (één beurt), anders ontstaan lege gaten tussen de beurten.
+  const lo = kv.min, hi = kv.max, w = 1.8 * Math.max(1, Math.ceil((hi - lo) / 1.8 / 18)), N = Math.max(1, Math.floor((hi - lo) / w) + 1), bins = Array(N).fill(0);
+  for (const t of kv.tijden) bins[Math.min(N - 1, Math.floor((t - lo + 1e-6) / w))]++;
+  const mx = Math.max(...bins);
+  el.innerHTML = `<div class="kans3">${[60, 120, 180].map(sec => `<div><span class="num">${nl(kv.binnen(sec) * 100)}%</span><small>kans op een kill binnen ${sec / 60} min</small></div>`).join('')}</div>
+    <div class="hist" role="img" aria-label="Spreiding van de killtijd van ${tijdTxt(lo)} tot ${tijdTxt(hi)}">${bins.map(b => `<span style="height:${b / mx * 100}%"></span>`).join('')}</div>
+    <div style="display:flex;justify-content:space-between" class="sub"><span>${tijdTxt(lo)}</span><span>${tijdTxt(hi)}</span></div>
+    <p class="sub" style="margin-top:8px">8 van de 10 kills duren ${tijdTxt(kv.p10)} tot ${tijdTxt(kv.p90)}, de helft korter dan ${tijdTxt(kv.p50)}. Nagespeeld met ${nl(kv.tijden.length)} kills: crits (10%), een spreiding van 20% per hit (aanname) en een willekeurig startpunt in je balk. Lopen en looten zit er niet in.</p>`;
+  const sel = document.getElementById('trEten'), e0 = P.trip.eten || besteEten()[0];
+  sel.innerHTML = S.ETEN.map(e => `<option value="${esc(e[0])}"${e[0] === e0 ? ' selected' : ''}>${esc(e[0])} (${nl(e[2])} LP, Cooking ${e[1]})</option>`).join('');
+  document.getElementById('trKills').value = P.trip.kills;
+  const tripMet = kills => S.trip({kills, killS: kv.p50, overS: +P.over, perKillOpJou: ik && r.dps ? ik.dps * m.lp / r.dps : 0, lp: ik ? ik.lp : 6500,
+    prayer: P.buffs.Prayer, bescherm: P.bescherm !== false && !!ik, monsterStijl: ik && ik.stijl, buffNamen: P.buffs.gebed && r.buf ? r.buf.namen : [],
+    eten: e0, stijl: P.stijl, spreuk: P.stijlen[P.stijl].spreuk, potion: P.buffs.drank && r.p.boost > 0});
+  const t = tripMet(P.trip.kills);
+  let past = 0; while (past < 300 && tripMet(past + 1).slots <= 28) past++;
+  const regels = [
+    [`${nl(t.etenStuks)} ${t.eten[0].toLowerCase()}`, ik ? `${nl(t.schade)} schade op jou na een halve balk LP` : 'onbekend wat hij raakt'],
+    [`${nl(t.prayerDoses)} doses prayer potion`, t.actief.length ? `${t.actief.join(' + ')}: ${nl(t.verbruik)} punten in ${tijdTxt(t.vecht)} vechten; je hebt er ${nl(t.pool)}, een dosis geeft ${nl(t.perDosis)}` : 'geen prayer aan'],
+    [`${nl(t.potDoses)} doses combat-potion`, t.potDoses ? 'één dosis per 5 minuten (aanname)' : 'potion staat uit'],
+  ];
+  for (const [n, q] of t.runes) regels.push([`${nl(q)} ${n.toLowerCase()}s`, 'Magic-abilities kosten runes met 15% kans per cast (sinds maart 2026); een elementstaf geeft zijn rune gratis']);
+  if (t.ammo) regels.push([`tot ${nl(t.ammo)} pijlen of bolts`, 'één per beurt; een deel raap je weer op']);
+  document.getElementById('trInh').innerHTML = `<p class="sub" style="margin:0 0 8px">${nl(P.trip.kills)} kills duren ongeveer ${tijdTxt(t.tijd)} (inclusief ${P.over} s per kill tussendoor).</p>
+    <ul class="vlijst">${regels.map(([a, b]) => `<li><span><b>${esc(a)}</b><small>${esc(b)}</small></span></li>`).join('')}</ul>
+    <p class="${t.slots > 28 ? 'warn' : 'sub'}">Eten en potions samen: ${nl(t.slots)} van de 28 vakken${t.slots > 28 ? '. Past niet.' : '.'} ${past ? `Met een volle inventaris haal je ongeveer ${nl(past)} kill${past > 1 ? 's' : ''} per trip.` : 'Zelfs één kill past niet in je inventaris: betere armour, Protect-prayer of sneller doden.'}</p>`;
+}
+document.getElementById('trKills').addEventListener('change', e => { P.trip.kills = Math.max(1, Math.min(500, +e.target.value || 1)); teken(false); });
+document.getElementById('trEten').addEventListener('change', e => { P.trip.eten = e.target.value; teken(false); });
+
+// ---- 4. Drops per uur in ironman-waarde (alch of winkel, nooit GE) ----
+function tekenDrops(m, kph) {
+  const d = (D.drops || {})[m.naam], el = document.getElementById('drInh');
+  document.getElementById('drKop').textContent = `Wat levert ${m.naam} op?`;
+  if (!d) { el.innerHTML = '<p class="sub">Geen droptabel met ironman-waarde gevonden voor dit monster.</p>'; return; }
+  const [pk, geschat, top] = d, hoe = {alch: 'High Alch (min nature rune)', winkel: 'aan een winkel', munten: 'munten'};
+  el.innerHTML = `<div class="kans3"><div><span class="num">${nl(pk)}</span><small>munten per kill</small></div><div><span class="num">${nl(pk * kph)}</span><small>per uur bij ${nl(kph, kph < 10 ? 1 : 0)} kills/u</small></div><div><span class="num">${nl(pk * P.trip.kills)}</span><small>per trip van ${nl(P.trip.kills)}</small></div></div>
+    <p class="sub">Ironman-waarde: wat je krijgt door te alchen of aan een winkel te verkopen, wat het meest oplevert. Geen GE-prijzen.${geschat > 0.3 ? ` Let op: ${nl(geschat * 100)}% hiervan rust op drops zonder exacte kans op de wiki.` : ''}</p>
+    <table class="lotab"><thead><tr><th>Grootste posten</th><th class="r">Per kill</th><th>Hoe</th></tr></thead><tbody>${top.map(([n, v, h]) => `<tr><td><span class="lnaam">${icoon(n)}${esc(n)}</span></td><td class="r">${nl(v)}</td><td class="sub">${esc(hoe[h] || h)}</td></tr>`).join('')}</tbody></table>
+    <p class="sub" style="margin-top:8px">Het <a href="geld.html">muntenbord</a> zet dit naast alle andere geldmethodes en rekent met dezelfde schade als hier.</p>`;
+}
+
+// ---- 2. Loadout delen ----
+const b64u = t => btoa(unescape(encodeURIComponent(t))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64u = t => decodeURIComponent(escape(atob(t.replace(/-/g, '+').replace(/_/g, '/'))));
+function deelCode(l) {
+  const i = l.inst;
+  return b64u(JSON.stringify({v: 1, n: l.naam, s: l.stijl, g: i.gear || {}, sp: i.spreuk, ty: i.type, u: i.uit || []}));
+}
+function leesCode(txt) {
+  const c = String(txt).trim().replace(/^.*#lo=/, '');
+  const o = JSON.parse(unb64u(c));
+  if (!o || o.v !== 1 || !ST.includes(o.s)) throw new Error('onbekend formaat');
+  // Eigen levels houden; alleen gear, spreuk, type en uitgezette abilities overnemen.
+  const inst = {...structuredClone(P.stijlen[o.s]), gear: {}};
+  for (const [vak, n] of Object.entries(o.g || {})) if (S.item(n)) inst.gear[vak] = n;
+  if (o.sp && S.spreuk(o.sp)) inst.spreuk = o.sp;
+  if (o.ty) inst.type = o.ty;
+  inst.uit = Array.isArray(o.u) ? o.u.filter(x => typeof x === 'string').slice(0, 30) : [];
+  return {naam: String(o.n || 'Gedeeld').slice(0, 40), stijl: o.s, inst};
+}
+function voegGedeeldToe(txt) {
+  const t = document.getElementById('loDeel'); t.hidden = false;
+  try {
+    const l = leesCode(txt); l.naam = 'Gedeeld: ' + l.naam.replace(/^Gedeeld: /, '');
+    P.loadouts = P.loadouts || []; const i = P.loadouts.findIndex(x => x.naam === l.naam);
+    if (i >= 0) P.loadouts[i] = l; else P.loadouts.push(l);
+    t.textContent = `${l.naam} toegevoegd (${Object.keys(l.inst.gear).length} items), met jouw eigen levels.`;
+    teken();
+  } catch (e) { t.textContent = 'Deze code kan ik niet lezen. Plak de hele link of code.'; }
+}
+document.getElementById('loCodeZet').addEventListener('click', () => voegGedeeldToe(document.getElementById('loCode').value));
+if (/#lo=/.test(location.hash)) setTimeout(() => { voegGedeeldToe(location.hash); history.replaceState(null, '', location.pathname + location.search); }, 0);
+async function deel(i) {
+  const l = P.loadouts[i], link = location.href.split('#')[0] + '#lo=' + deelCode(l), t = document.getElementById('loDeel');
+  t.hidden = false;
+  let gekopieerd = false;
+  try { await navigator.clipboard.writeText(link); gekopieerd = true; } catch (e) { /* klembord geblokkeerd */ }
+  t.innerHTML = `${gekopieerd ? 'Link gekopieerd.' : 'Kopieer deze link.'} Wie hem opent of plakt bij "Een gedeelde loadout toevoegen" krijgt <b>${esc(l.naam)}</b> met zijn eigen levels.<br><input readonly value="${esc(link)}" style="width:100%;margin-top:6px" aria-label="Deellink" onfocus="this.select()">`;
+}
+
+// ---- Hub: eigen account inladen (hiscores lite: Overall + 29 skills, "rank,level,xp" per regel) ----
+const HISCORE_SKILLS = ["Attack", "Defence", "Strength", "Constitution", "Ranged", "Prayer", "Magic", "Cooking", "Woodcutting", "Fletching", "Fishing", "Firemaking", "Crafting", "Smithing", "Mining", "Herblore", "Agility", "Thieving", "Slayer", "Farming", "Runecrafting", "Hunter", "Construction", "Summoning", "Dungeoneering", "Divination", "Invention", "Archaeology", "Necromancy"];
+function leesHiscores(tekst) {
+  const regels = String(tekst).split(/\r?\n/).map(r => r.trim()).filter(r => /^-?\d+,-?\d+(,-?\d+)?$/.test(r));
+  if (regels.length < HISCORE_SKILLS.length + 1) throw new Error('te weinig regels');
+  const lv = {};
+  HISCORE_SKILLS.forEach((sk, i) => { const n = +regels[i + 1].split(',')[1]; lv[sk] = Math.max(1, n || 1); });
+  if (lv.Constitution < 10) lv.Constitution = 10;
+  return lv;
+}
+const hiscoreUrl = (naam, iron) => `https://secure.runescape.com/m=hiscore${iron ? '_ironman' : ''}/index_lite.ws?player=${encodeURIComponent(naam)}`;
+function zetAccount(naam, lv, bron) {
+  Object.assign(D.levels, lv);
+  P.account = naam ? {naam, levels: lv, at: new Date().toISOString(), bron} : null;
+  for (const st of ST) {
+    const p = P.stijlen[st];
+    p.level = st === 'melee' ? D.levels.Strength : D.levels[S.STIJLEN[st].skill];
+    if (st === 'melee') p.attack = D.levels.Attack;
+  }
+  P.buffs.Prayer = D.levels.Prayer; P.buffs.Herblore = D.levels.Herblore;
+  document.getElementById('bPray').value = P.buffs.Prayer; document.getElementById('bHerb').value = P.buffs.Herblore;
+  zetBuf(); accKnop(); teken();
+}
+function accKnop() {
+  const a = P.account, b = document.getElementById('accKnop');
+  if (a) document.getElementById('accNaam').value = a.naam;
+  document.getElementById('accVers').textContent = a ? `Stats verversen (${a.naam})` : 'Haal mijn stats op';
+  b.textContent = a ? `Account: ${a.naam} (${new Date(a.at).toLocaleDateString('nl-NL', {day: 'numeric', month: 'short'})}) · wijzig` : `Standaardlevels (${D.stand ? 'redjohndeere' : 'voorbeeld'}) · laad je eigen account`;
+}
+document.getElementById('accVers').addEventListener('click', () => { const n = (P.account && P.account.naam) || document.getElementById('accNaam').value.trim(); if (!n) { document.getElementById('accVak').hidden = false; document.getElementById('accNaam').focus(); return; } document.getElementById('accNaam').value = n; laadStats(n); });
+document.getElementById('accKnop').addEventListener('click', () => { const v = document.getElementById('accVak'), b = document.getElementById('accKnop'); v.hidden = !v.hidden; b.setAttribute('aria-expanded', !v.hidden); if (!v.hidden) document.getElementById('accNaam').focus(); });
+// Ophalen in drie stappen: de hiscores-doorgifte van de tracker-app, dan de Firecrawl-connector van de kijker
+// (Claude-artifact: de pagina zelf mag geen andere sites bereiken), anders de tekst laten plakken.
+async function haalHiscores(naam, iron) {
+  try {
+    const r = await fetch(`/api/hiscore/m=hiscore${iron ? '_ironman' : ''}/index_lite.ws?player=${encodeURIComponent(naam)}`);
+    if (r.ok) return leesHiscores(await r.text());
+  } catch (e) { /* geen doorgifte hier */ }
+  const mcp = window.claude && await window.claude.use('mcp').catch(() => null);
+  if (!mcp) throw {code: 'geen'};
+  const res = await mcp.callTool('Firecrawl', 'firecrawl_scrape', {url: hiscoreUrl(naam, iron), formats: ['rawHtml'], maxAge: 0, objective: 'Load RuneScape 3 hiscore levels into a damage calculator'});
+  const ruw = typeof res.payload === 'string' ? res.payload : JSON.stringify(res.payload ?? res.content);
+  const tekst = ruw.replace(/\\n/g, '\n').replace(/<[^>]*>/g, '\n');
+  if (/page not found|404/i.test(tekst) && !/\d+,\d+,\d+/.test(tekst)) throw {code: 'niet gevonden'};
+  return leesHiscores(tekst);
+}
+async function laadStats(naam) {
+  const iron = document.getElementById('accIron').checked, meld = document.getElementById('accMeld'), knop = document.getElementById('accLaad');
+  if (!naam) { document.getElementById('accVak').hidden = false; document.getElementById('accNaam').focus(); return; }
+  meld.hidden = false; meld.textContent = 'Hiscores ophalen…'; knop.disabled = true;
+  try {
+    zetAccount(naam, await haalHiscores(naam, iron), 'hiscores');
+    meld.textContent = `${naam} geladen: total ${nl(Object.values(D.levels).reduce((a, b) => a + b, 0))}.`;
+    document.getElementById('accPlak').hidden = true;
+  } catch (e) {
+    const code = e && e.code;
+    if (code === 'niet gevonden' || code === 'tool_error') meld.textContent = `${naam} niet gevonden op de ${iron ? 'Ironman-' : 'gewone '}hiscores. Klopt de naam? Anders het vinkje omzetten.`;
+    else if (code === 'server_not_connected' || code === 'needs_reauth') meld.textContent = 'Firecrawl is niet verbonden: zet de connector aan in claude.ai (Settings > Connectors), of plak de tekst hieronder.';
+    else if (code === 'approval_required' || code === 'not_in_manifest') meld.textContent = 'Firecrawl is niet toegestaan voor deze pagina; sta het toe of plak de tekst hieronder.';
+    else meld.hidden = true;
+    const u = hiscoreUrl(naam, iron);
+    document.getElementById('accPlak').hidden = false;
+    document.getElementById('accPlakTxt').innerHTML = `Of: open <a href="${esc(u)}" target="_blank" rel="noopener">jouw hiscores-regels</a>, kopieer alle tekst (Ctrl+A, Ctrl+C) en plak die hieronder.`;
+  } finally { knop.disabled = false; }
+}
+document.getElementById('accLaad').addEventListener('click', () => laadStats(document.getElementById('accNaam').value.trim()));
+document.getElementById('accNaam').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); document.getElementById('accLaad').click(); } });
+document.getElementById('accPlakZet').addEventListener('click', () => {
+  const meld = document.getElementById('accMeld'); meld.hidden = false;
+  try {
+    const naam = document.getElementById('accNaam').value.trim() || 'Eigen account';
+    zetAccount(naam, leesHiscores(document.getElementById('accTxt').value), 'geplakt');
+    meld.textContent = `${naam} geladen uit de geplakte hiscores.`; document.getElementById('accPlak').hidden = true;
+  } catch (e) { meld.textContent = 'Dit lijkt geen hiscores-tekst: plak alle regels met getallen en komma’s.'; }
+});
+document.getElementById('accReset').addEventListener('click', () => { zetAccount(null, {...STANDAARD_LEVELS}, null); const m = document.getElementById('accMeld'); m.hidden = false; m.textContent = 'Terug op de standaardlevels.'; });
+accKnop();
+
+function teken(heelPaneel = true) {
+  knoppen();
+  if (heelPaneel) velden();
+  document.documentElement.style.setProperty('--st', `var(--${P.stijl})`);
+  const m = huidigMonster(), s = P.stijl, p = P.stijlen[s];
+  const r = S.bereken(s, p, m);
+  const kph = S.killsPerUur(r.dps, m.lp, sInst());
+  chips(r);
+  tekenGear(r);
+  tekenBuffs(r);
+  if (!heelPaneel) velden();
+  if (document.activeElement !== zoek) zoek.value = m.versie ? `${m.naam} (${m.versie})` : m.naam;
+  const bb = document.getElementById('bossbg'), bf = IKON && IKON.bosses[m.naam];
+  if (bf) { if (bb.getAttribute('src') !== 'iconen/' + bf) bb.src = 'iconen/' + bf; bb.hidden = false; } else bb.hidden = true;
+  const pg = document.getElementById('pagebg'), lr = lairVan(m.naam);
+  pg.classList.toggle('aan', !!lr); if (lr) pg.style.setProperty('--lair', `url("iconen/${lr}")`);
+  document.getElementById('mnaam').textContent = m.versie ? `${m.naam} (${m.versie})` : m.naam;
+  const zw = m.zwakteLijst.length ? 'zwak tegen ' + m.zwakteLijst.join(', ') : 'geen zwakte';
+  document.getElementById('minfo').textContent = `combat ${m.combat}, Defence ${m.defence}, ${zw}`;
+  document.getElementById('fDps').textContent = nl(r.dps);
+  document.getElementById('fKph').textContent = r.dps ? nl(kph, kph < 10 ? 1 : 0) : '-';
+  document.getElementById('fAd').textContent = nl(r.ad);
+  document.getElementById('fHit').textContent = nl(r.hk.h * 100) + '%';
+  const kv = S.killVerdeling(r, m.lp, 600, zaad(m.naam + m.lp));
+  document.getElementById('fKt').innerHTML = kv ? `Kill meestal in <b>${tijdTxt(kv.p10)} tot ${tijdTxt(kv.p90)}</b> · ${nl(kv.binnen(120) * 100)}% kans binnen 2 min` : '';
+  // Inkomende schade
+  const bes = P.bescherm !== false;
+  document.getElementById('bescherm').checked = bes;
+  const ik = S.inkomend(p, m, {bescherming: bes});
+  document.getElementById('inkom').hidden = !ik;
+  if (ik) {
+    const perKill = r.dps ? ik.dps * m.lp / r.dps : Infinity;
+    const eten = isFinite(perKill) ? Math.max(0, perKill - ik.lp * 0.5) : Infinity;
+    document.getElementById('iDps').textContent = nl(ik.dps);
+    document.getElementById('iKill').textContent = isFinite(perKill) ? nl(perKill) : '-';
+    document.getElementById('iEten').textContent = isFinite(eten) ? nl(Math.ceil(eten / 750)) + ' / ' + nl(Math.ceil(eten / 1400)) : '-';
+    document.getElementById('iEtenTxt').textContent = 'eten per kill (tuna 750 / swordfish 1.400)';
+    document.getElementById('iHit').textContent = nl(ik.h * 100) + '%';
+    const stl = {melee: 'melee', ranged: 'ranged', magic: 'magic', necromancy: 'necromancy'}[ik.stijl] || ik.stijl;
+    document.getElementById('iTxt').textContent = `Hij valt aan met ${stl}: max ${nl(m.aanvalMax)} per ${nl(m.aanvalTicks * 0.6, 1)} s, accuracy ${nl(m.aanvalAcc)}. Jouw armour ${nl(ik.armour)} (gear ${nl(ik.worn)} + Defence ${D.levels.Defence}), affinity ${ik.aff}${bes ? ', protect-prayer halveert zijn schade' : ''}. Gemiddelde hit = helft van de max (aanname); specials die je ontwijkt tellen niet mee. Eten: wat je LP (${nl(ik.lp)}) niet opvangt, met een halve balk als buffer.`;
+  }
+  const w = [];
+  if (r.hk.ruw < 0.01) w.push('Trefkans onder 1%: al je aanvallen missen. Kies een andere stijl of een hoger wapentier.');
+  else if (r.hk.h < 0.5) w.push(`Lage trefkans: van elke hit komt maar ${nl(r.hk.h * 100)}% aan. Een hoger wapentier of de zwakte van het monster helpt het meest.`);
+  if (s === 'melee' && r.p.tier > p.level) w.push(`Je wapen telt als tier ${p.level}: Melee-schade is begrensd door je Strength-level.`);
+  if (s === 'magic') { const sp = S.spreuk(p.spreuk); if (sp && sp[1] < r.p.tier) w.push(`Je spreuk (${sp[1]}) is lager dan je wapentier: het wapen telt als tier ${sp[1]}.`); }
+  if (/dragon/i.test(m.naam) && !/anti-dragon|dragonfire/i.test(Object.values(p.gear || {}).join(' '))) w.push(`${m.naam} spuwt dragonfire: neem een anti-dragon shield of antifire mee (zit niet in de schade, wel nodig om te overleven).`);
+  const wa = document.getElementById('waarsch'); wa.hidden = !w.length; wa.textContent = w.join(' ');
+
+  // Vergelijking
+  const rijen = ST.map(st => { const q = S.bereken(st, P.stijlen[st], m); return {st, q, kph: S.killsPerUur(q.dps, m.lp, sInst())}; });
+  const max = Math.max(1, ...rijen.map(x => x.q.dps));
+  const best = rijen.reduce((a, b) => b.q.dps > a.q.dps ? b : a);
+  document.getElementById('vkop').textContent = best.q.dps ? `${S.STIJLEN[best.st].naam} doet hier het meest: ${nl(best.q.dps)} per seconde` : 'Geen stijl raakt dit monster';
+  document.getElementById('cmp').innerHTML = rijen.map(x => `<button type="button" class="row" data-s="${x.st}" aria-pressed="${x.st === s}">
+    <b>${S.STIJLEN[x.st].naam}</b>
+    <span><span class="bar"><span style="width:${x.q.dps / max * 100}%;background:var(--${x.st})"></span></span><span class="sub">${nl(x.q.hk.h * 100)}% trefkans, affinity ${x.q.hk.aff}, level ${P.stijlen[x.st].level}, tier ${x.q.p.tier}</span></span>
+    <span class="num">${nl(x.q.dps)}</span><span class="sub kph">${nl(x.kph, x.kph < 10 ? 1 : 0)} kills/u</span></button>`).join('');
+
+  // Rekensom
+  const sp = s === 'magic' ? S.spreuk(p.spreuk) : null;
+  const q = r.p;
+  const som = [
+    ['Ability damage', `level ${q.level}${q.boost ? ' + ' + q.boost : ''}, tier ${q.tier}${sp ? ', spreuk ' + sp[1] : ''}, ${q.wapen === '2h' ? 'tweehandig' : q.wapen === 'dual' || s === 'necro' ? 'main + off-hand' : 'main hand'}${q.bonus ? ', bonus ' + nl(q.bonus, 1) : ''}`, nl(r.ad)],
+    ['Accuracy', `f(level) + 2,5 x f(tier)${q.accStraf ? ' - ' + q.accStraf + ' (armour)' : ''}${q.accBonus ? ' + ' + q.accBonus + '%' : ''}${q.salve ? ' x salve' : ''}`, nl(r.hk.acc)],
+    ['Armour monster', `${nl(m.armour)} + f(Defence ${m.defence})`, nl(r.hk.arm)],
+    ['Affinity', s === 'necro' ? 'middelste van melee, ranged en magic' : 'van het monster voor deze stijl of zwakte', r.hk.aff],
+    ['Trefkans', `affinity x accuracy / armour${p.hitBonus ? ' + ' + p.hitBonus + '%' : ''}, max 100%`, nl(r.hk.h * 100, 1) + '%'],
+    ['Balk per tick', `Revolution: ${r.rev.balk.length} abilities, gemiddeld`, nl(r.rev.perTick, 1) + '%'],
+    ['Critical strike', `10% kans op +${nl(r.kr.schade * 100)}%`, 'x ' + nl(r.kr.factor, 3)],
+    ['Buffs', (r.buf && r.buf.namen.length ? r.buf.namen.join(', ') : 'geen') + `, potion +${q.boost || 0}, accuracy +${q.boostAcc || 0}`, 'x ' + nl((1 + (r.buf ? r.buf.dmgPct : 0) / 100) * (1 + (r.buf ? r.buf.vuln : 0) / 100), 2)],
+    ['Extra en ijking', `extra ${p.extraSchade || 0}%, ijking`, 'x ' + nl((1 + (p.extraSchade || 0) / 100) * r.ijk, 2)],
+    ['Schade per seconde', 'AD x balk / 0,6 s x trefkans x crit x extra', nl(r.dps)],
+    ['Kills per uur', `3600 x ${P.eff}% / (${nl(m.lp)} / ${nl(r.dps)} + ${P.over} s)`, nl(kph, 1)],
+  ];
+  document.getElementById('som').innerHTML = som.map(([a, b, c]) => `<tr><td>${esc(a)}</td><td class="sub">${esc(b)}</td><td class="r">${esc(c)}</td></tr>`).join('');
+  document.getElementById('ijkTxt').textContent = p.ijk !== 1
+    ? `${S.STIJLEN[s].naam} is geijkt: het model maal ${nl(p.ijk, 2)}.`
+    : `Nog niet geijkt. Volgens het model duurt een ${m.naam} ${r.dps ? nl(m.lp / r.dps, 1) + ' s' : 'eeuwig'}.`;
+  tekenLoadouts(m);
+  const ikT = S.inkomend(p, m, {bescherming: P.bescherm !== false});
+  const zichtbaar = id => !document.getElementById(id).hidden;
+  if (zichtbaar('p-kl')) tekenKlaar(m, r, kv, ikT);
+  if (zichtbaar('p-ro')) tekenRotatie(m, r);
+  if (zichtbaar('p-tr')) tekenTrip(m, r, S.killVerdeling(r, m.lp, 1500, zaad(m.naam + m.lp)), ikT);
+  if (zichtbaar('p-dr')) tekenDrops(m, kph);
+  if (!document.getElementById('p-lv').hidden) tekenLevels();
+  if (!document.getElementById('p-up').hidden && document.getElementById('upLijst').innerHTML) tekenUpgrades();
+  S.bewaarProfiel(P);
+}
+
+document.getElementById('ijkZet').addEventListener('click', () => {
+  const t = +document.getElementById('ijkS').value; if (!(t > 0)) return;
+  const m = huidigMonster(), p = P.stijlen[P.stijl];
+  const zonder = S.bereken(P.stijl, {...p, ijk: 1}, m);
+  if (!zonder.dps) return;
+  p.ijk = Math.round((m.lp / t) / zonder.dps * 100) / 100;
+  teken();
+});
+document.getElementById('ijkWeg').addEventListener('click', () => { P.stijlen[P.stijl].ijk = 1; teken(); });
+const over = document.getElementById('sOver'), eff = document.getElementById('sEff');
+over.value = P.over; eff.value = P.eff;
+over.addEventListener('change', () => { P.over = Math.max(0, +over.value || 0); teken(false); });
+eff.addEventListener('change', () => { P.eff = Math.min(100, Math.max(10, +eff.value || 80)); teken(false); });
+document.getElementById('voet').textContent = `Data uit de kennisbank (wiki-stand ${D.stand}), gemaakt ${D.gemaakt}. ${D.monsters.length} monsters. Standaardlevels: hiscores van redjohndeere, 9 december 2026; laad bovenaan je eigen account.`;
+function tab(t) {
+  if (t === 'lv') setTimeout(tekenLevels, 0);
+  if (t === 'up') setTimeout(tekenUpgrades, 0);
+  if (['kl', 'ro', 'tr', 'dr'].includes(t)) setTimeout(() => teken(false), 0);
+  document.querySelectorAll('#tabs [role=tab]').forEach(b => { const aan = b.dataset.t === t; b.setAttribute('aria-selected', aan); b.tabIndex = aan ? 0 : -1; document.getElementById('p-' + b.dataset.t).hidden = !aan; });
+}
+document.getElementById('tabs').addEventListener('click', e => { const b = e.target.closest('[role=tab]'); if (b) { P.tab = b.dataset.t; tab(P.tab); S.bewaarProfiel(P); } });
+document.getElementById('tabs').addEventListener('keydown', e => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+  const bs = [...document.querySelectorAll('#tabs [role=tab]')], i = bs.findIndex(b => b.getAttribute('aria-selected') === 'true');
+  const n = bs[(i + (e.key === 'ArrowRight' ? 1 : bs.length - 1)) % bs.length]; n.focus(); n.click();
+});
+tab(P.tab || 'lo');
+teken();
+}
+</script>
+</body>
+</html>
